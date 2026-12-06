@@ -19,9 +19,7 @@ def sha256(path):
 
 files = [p for p in SITE.rglob("*") if p.is_file() and not any(x.startswith("._") for x in p.parts)]
 packages = sorted(p for p in files if p.suffix == ".tgz")
-with (SITE / "research/data/associations.csv").open(newline="") as handle:
-    associations = list(csv.DictReader(handle))
-conversion = json.loads((ROOT / "checks/data_conversion.json").read_text())
+cohorts = json.loads((ROOT / "src/data/cohorts.json").read_text())
 active_packages = json.loads((ROOT / "checks/active_packages.json").read_text())
 manifest = {
     "name": "knhanes_atlas",
@@ -30,17 +28,15 @@ manifest = {
     "application_sha256": sha256(SITE / "app.json"),
     "homepage_sha256": sha256(SITE / "index.html"),
     "loader_sha256": sha256(SITE / "loader.js"),
-    "publications": {"figures": 20, "tables": 17,
+    "publications": {"figures": len(json.loads((SITE / "research/publications.json").read_text())["figures"]),
+                     "tables": len(json.loads((SITE / "research/publications.json").read_text())["tables"]),
                      "catalog_sha256": sha256(SITE / "research/publications.json")},
     "runtime_sha256": sha256(SITE / "shinylive/webr/R.wasm"),
     "package_archives": [{"file": str(p.relative_to(SITE)), "sha256": sha256(p)} for p in packages],
     "active_package_archives": active_packages,
     "startup_package_bytes": sum((SITE / "shinylive/webr" / p).stat().st_size for p in active_packages),
-    "vibration_phenotype_files": len(list((SITE / "data/voe").glob("*.rds"))),
-    "study_results": {"pairs": len({row["pair_id"] for row in associations}),
-                      "coefficient_contrasts": len(associations),
-                      "evaluated_models": conversion["rows"]["models"],
-                      "fitted_models": conversion["models_fitted"]},
+    "cohorts": [{k: c[k] for k in ("id", "name", "design", "pairs", "coefficients", "exposures",
+                 "phenotypes", "pair_BY", "pair_bonferroni", "version")} for c in cohorts],
 }
 (SITE / "build.json").write_text(json.dumps(manifest, indent=2) + "\n")
 files = [p for p in SITE.rglob("*") if p.is_file() and not any(x.startswith("._") for x in p.parts)]

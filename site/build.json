@@ -1,14 +1,14 @@
 {
   "name": "knhanes_atlas",
-  "built_utc": "2026-10-27T02:13:54.177392+00:00",
+  "built_utc": "2026-12-06T09:20:30.048418+00:00",
   "format": "Shinylive for R",
-  "application_sha256": "1466a7c3e6195f919d6da1e9bd086b494b626e78ed4b801619f0d32bc51b7c50",
-  "homepage_sha256": "456751b47628bf6656fc13f58d726cfb2a07f3c99d2dedb3ebd0d7abc529f56e",
+  "application_sha256": "7bc2b9aa953edafb4133583def82b12050c004bc3a28423f03e8149cb8d2747c",
+  "homepage_sha256": "e63cd695443e0c616c052a9a7f089de32b8ddb6ca5a49ccd1ebc14ddf45eadcb",
   "loader_sha256": "923c9a311352ccb83fb8f12a7690b5fba135c6bac287c705d686a193f3016ce1",
   "publications": {
     "figures": 20,
-    "tables": 17,
-    "catalog_sha256": "c8966348f0f88fc71e5abb51c916ed9d4c32e2d2d77ae63bf7317f96231f6eb2"
+    "tables": 16,
+    "catalog_sha256": "d76e0bcecd1399b8535f693254fb26c65f3d5f468a8255096bfb6251787ca490"
   },
   "runtime_sha256": "5df459fb222d332e358cf08e4019c0e114398579ed8c62242bfcceeda81222ba",
   "package_archives": [
@@ -417,11 +417,42 @@
     "packages/vroom/vroom_1.7.1.9000.tgz"
   ],
   "startup_package_bytes": 55821934,
-  "vibration_phenotype_files": 298,
-  "study_results": {
-    "pairs": 24008,
-    "coefficient_contrasts": 26078,
-    "evaluated_models": 1536512,
-    "fitted_models": 1535744
-  }
+  "cohorts": [
+    {
+      "id": "knhanes",
+      "name": "KNHANES",
+      "design": "Cross-sectional",
+      "pairs": 59060,
+      "coefficients": 81528,
+      "exposures": 591,
+      "phenotypes": 177,
+      "pair_BY": 10501,
+      "pair_bonferroni": 5199,
+      "version": "daee3919137be397"
+    },
+    {
+      "id": "charls",
+      "name": "CHARLS",
+      "design": "Longitudinal",
+      "pairs": 85872,
+      "coefficients": 108406,
+      "exposures": 2422,
+      "phenotypes": 70,
+      "pair_BY": 814,
+      "pair_bonferroni": 318,
+      "version": "b7126be34fdea4f7"
+    },
+    {
+      "id": "elsa",
+      "name": "ELSA",
+      "design": "Longitudinal",
+      "pairs": 229124,
+      "coefficients": 308644,
+      "exposures": 4148,
+      "phenotypes": 95,
+      "pair_BY": 7824,
+      "pair_bonferroni": 3270,
+      "version": "1d974153807995ba"
+    }
+  ]
 }

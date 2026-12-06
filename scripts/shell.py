@@ -54,11 +54,11 @@ class AboutPanel(HTMLParser):
 panel = AboutPanel()
 panel.feed((ROOT / "work/ui.html").read_text())
 about = "".join(panel.parts)
-assert "The KNHANES Phenome–Exposome Atlas" in about
+assert "The Exposome–Phenome Atlases of KNHANES, CHARLS and ELSA" in about
 about = about.replace("data-atlas-src=", "src=")
 about = about.replace(' role="main"', '')
 about = re.sub(r'<a href="#" onclick="[^"]*">', '<a href="#downloads">', about)
-cover = SITE / "research/figures/10_研究流程.png"
+cover = SITE / "research/figures/Figure_Extended_1.png"
 with cover.open("rb") as handle:
     handle.seek(16)
     width, height = struct.unpack(">II", handle.read(8))
@@ -66,17 +66,16 @@ about = about.replace('class="study-flowchart"',
                       f'class="study-flowchart" width="{width}" height="{height}" fetchpriority="high"')
 
 tabs = ["Browse By Phenotype", "Browse By Exposure", "Browse by Exposure Group",
-        "E Catalog", "P Catalog", "Vibration of effects"]
+        "E Catalog", "P Catalog"]
 nav = '<a href="#about" aria-current="page">About</a>'
 nav += "".join(f'<a href="#atlas-loading" data-atlas-tab="{escape(tab)}">{escape(tab)}</a>' for tab in tabs)
 nav += '<a href="#downloads">Downloads</a>'
-names = ["associations", "exposures", "phenotypes", "joint", "network",
-         "exposure_profiles", "phenotype_profiles", "vibration"]
-results = "".join(f'<li><a href="research/data/{name}.csv" download>{name.replace("_", " ")}</a></li>' for name in names)
+cohorts = json.loads((ROOT / "src/data/cohorts.json").read_text())
+results = "".join(f'<li><a href="research/data/{c["id"]}_associations.csv.gz" download>{c["name"]} associations (CSV, gzip)</a></li>' for c in cohorts)
 catalog = json.loads((SITE / "research/publications.json").read_text())
 publication_version = sha256((SITE / "research/publications.json").read_bytes()).hexdigest()[:16]
 figure_links = ''
-for group in ['Main figures', 'Extended Data figures', 'Supplementary figures']:
+for group in ['Main figures', 'Extended Data figures', 'Supplementary figures', 'Cross-cohort figures']:
     figure_links += f'<h3>{group}</h3><div class="figure-gallery">'
     for item in catalog['figures']:
         if item['group'] != group:

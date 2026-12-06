@@ -1,6 +1,6 @@
 # knhanes_atlas
 
-KNHANES 2007–2024 在线交互图谱。保留现有 Shiny 界面，用浏览器运行 R，无需购买 R 服务器。
+KNHANES（横断面）、CHARLS 与 ELSA（纵向）暴露—表型关联在线交互图谱。保留原 Shiny 界面，用浏览器运行 R，无需 R 服务器。页面顶部可切换队列。
 
 **网站：** https://zjy666223.github.io/knhanes_atlas/
 
@@ -20,16 +20,13 @@ http://127.0.0.1:8848/knhanes_atlas/
 
 本次 GitHub Pages 实测：首页约 2.3 秒显示，首次交互约 44 秒可用，缓存后约 12 秒。加载期间可阅读研究内容或直接下载文件；结果来自本次浏览器测试，具体速度随网络和设备变化。
 
-## 已核验
+## 当前内容（2026-12-06 更新）
 
-- 19 项图形输出，以及表型、暴露、分组、目录和效应振动页面。
-- 下拉搜索、表格搜索/排序/翻页、三类分享链接。
-- 按中文稿 v3 排列的 20 张图、Table 1 与补充表 1–16，支持图件预览、原图下载、完整表格搜索/分页、各表 Excel 下载及完整工作簿下载。
-- 9 组浏览器 CSV 下载与本机 R 输出逐列一致。
-- 149 个表型数据分块完整保留全部模型记录，包括失败状态和分类参考组。
-- 轻量首页、手机宽度、提前选择栏目、返回首页、阅读位置，以及启动失败时的重试和直接下载。
-
-原网站文件没有修改，没有重新拟合研究模型。仅转换结果存储方式，并适配浏览器下载和路径。
+- KNHANES：analysis_2 最新图谱，59,060 对、81,528 个系数，BY 显著 10,501 对、Bonferroni 5,199 对；暴露相关网络与基础模型比较来自 analysis_2。
+- CHARLS：主模型（调整基线表型），85,872 对，BY 814 对、Bonferroni 318 对；ΔR² 来自单暴露方差结果；模型比较为不调整基线的完整模型。
+- ELSA：主模型（调整基线表型），229,124 对，BY 7,824 对、Bonferroni 3,270 对；模型比较同上；无 ΔR²。
+- 图件：analysis_2/03_图片 的 19 张图与多队列重复关联图；表格：Supplementary_Tables_KNHANES.xlsx 全部 16 张表。
+- 旧版效应振动模块与旧结果文件已移除，未重新拟合任何模型。
 
 ## 文件位置
 
@@ -51,10 +48,11 @@ GitHub Pages 网址可直接供审稿人访问，不要求访问者安装 R。�
 
 ## 重新构建
 
-图表预览入口：`research/index.html`。编号、图题和图注由 `research/publications.json` 统一提供；表格在选中时加载，包含各工作表的全部数据区。下载的原图和完整工作簿与投稿文件一致，单表 Excel 逐单元格核对数值和显示格式。
+在 R（data.table、readxl、writexl、jsonlite）与 pdftoppm 可用时，设置 `ATLAS_SOURCE` 为三个图谱所在文件夹，依次运行：
 
-更新稿件图表时，在已有 Codex Python 依赖环境中运行 `scripts/sync-publications.py <稿件项目目录>`，再运行 `python3 -B scripts/publication-ui.py`。转换程序使用现有工作簿并顺序导出各表，不重新拟合模型。可用 `--skip-excel` 复用已核验的单表下载文件。随后运行 `scripts/export.R` 与 `scripts/manifest.py` 生成页面和构建记录。完整构建会保留已同步的投稿图件与目录。
-
-双击 `02_构建.command`。需要本机现有 R 环境，以及同级 `04_源码网站`、`01_网站` 文件夹。日志写入 `checks/`。
+1. `Rscript scripts/cohorts.R`：生成 `site/data/cohorts/*.rds`、`src/data/cohorts.json` 和 `site/research/data/*_associations.csv.gz`。
+2. `Rscript scripts/research.R` 与 `python3 -B scripts/publication-ui.py`：生成图表目录与研究页。
+3. `python3 -B scripts/bundle.py`：写入 `site/app.json`。
+4. 在 `src/` 中渲染界面到 `work/ui.html` 后运行 `python3 -B scripts/shell.py` 与 `python3 -B scripts/manifest.py`。
 
 `01_预览.command` 的终端在本地查看期间需保持运行。发布到 GitHub Pages 后，不依赖这台电脑在线。

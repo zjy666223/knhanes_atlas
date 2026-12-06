@@ -1,8 +1,5 @@
-# PE Browser App
-# Developed using Posit Shiny
-# Chirag Patel
-# chirag@hms.harvard
-# 12/30/24
+# Exposome–Phenome Atlas browser for KNHANES, CHARLS and ELSA
+# Adapted from the PE Browser App by Chirag Patel (Posit Shiny, 12/30/24)
 
 library(dplyr)
 library(tidyr)
@@ -16,36 +13,40 @@ library(reactable)
 library(igraph)
 library(ggridges)
 
-
-# KNHANES adaptation: retain the upstream Shiny UI and server workflow.
-source("R/data.R", local=TRUE)
 source("R/style.R", local=TRUE)
-source("R/vibration.R", local=TRUE)
 source("R/browser.R", local=TRUE)
 
-overview_text <- "This atlas presents associations between 335 exposure indicators and 149 quantitative phenotypes in Korean adults aged 19 years and older, using KNHANES 2007–2024. Browse 24,008 exposure–phenotype pairs and 26,078 coefficient contrasts from survey-weighted analyses."
-
+cohorts <- jsonlite::fromJSON("data/cohorts.json")
+cohort_choices <- setNames(cohorts$id, paste0(cohorts$name, " (", cohorts$design, ")"))
 figure_files <- jsonlite::fromJSON("data/figures.json")
 table_files <- jsonlite::fromJSON("data/tables.json")
+fmt <- function(x) format(x, big.mark=",", scientific=FALSE, trim=TRUE)
+flow <- figure_files[figure_files$id == "extended-1",]
+flow_src <- paste0("research/", flow$preview, "?v=", substr(flow$preview_sha256, 1, 16))
+
+cohort_table <- tags$table(class="cohort-summary",
+  tags$thead(tags$tr(lapply(c("Cohort","Design","Period","Exposures","Phenotypes","Pairs","Coefficients","BY q < 0.05 pairs","Bonferroni pairs"), tags$th))),
+  tags$tbody(lapply(seq_len(nrow(cohorts)), function(i) with(cohorts[i,], tags$tr(
+    tags$td(name), tags$td(design), tags$td(period), tags$td(fmt(exposures)), tags$td(fmt(phenotypes)),
+    tags$td(fmt(pairs)), tags$td(fmt(coefficients)), tags$td(fmt(pair_BY)), tags$td(fmt(pair_bonferroni)))))))
 
 ## ui
-ui <- navbarPage("KNHANES Atlas", id = "main_nav",
+ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
+    header = div(class="cohort-bar", selectInput("cohort", "Cohort", choices=cohort_choices, selected="knhanes", width="280px")),
     tabPanel("About",
       mainPanel(width=10,
-        h1("The KNHANES Phenome–Exposome Atlas"),
-        a(href="research/figures/10_研究流程.png?v=6e392381aff280c5", target="_blank",
-          img(`data-atlas-src`="research/figures/10_研究流程.png?v=6e392381aff280c5", class="study-flowchart",
-            alt="Figure 1. KNHANES 2007–2024 study workflow: dataset preparation, core atlas and vibration of effects, health applications, measurement extensions and external evaluation.")),
-        p(a("View Figure 1 at full resolution",href="research/figures/10_研究流程.png?v=6e392381aff280c5",target="_blank")),
-        h2("Overview"), p(overview_text),
-        p("The study follows 140,372 participant records through adult eligibility and measurement harmonization to 100,556 contributing adults. It examines association robustness, exposure complementarity, insulin-resistance indices, physiological ageing, subjective memory and external evaluation in NHANES, CHARLS and ELSA."),
+        h1("The Exposome–Phenome Atlases of KNHANES, CHARLS and ELSA"),
+        a(href=flow_src, target="_blank",
+          img(`data-atlas-src`=flow_src, class="study-flowchart", alt="KNHANES atlas construction workflow (Extended Data Figure 1).")),
+        h2("Overview"),
+        p("This site presents three exposure–phenotype association atlases: a cross-sectional atlas of Korean adults (KNHANES) and two longitudinal atlases of middle-aged and older adults in China (CHARLS) and England (ELSA). Each atlas tests every eligible exposure against every quantitative phenotype in a single-exposure model and corrects for multiple testing with the Benjamini–Yekutieli (BY) and Bonferroni procedures."),
+        cohort_table,
         h2("Using the atlas"),
-        p("Choose a phenotype, exposure or exposure group from the navigation bar. Search the selector, switch plot tabs, sort and search the summary table, or download the results. Exposure and phenotype catalogs describe the available variables."),
-        p("The Vibration of effects module explores the sensitivity of all 24,008 pairs to alternative adjustment sets, covering 26,078 coefficient contrasts and 1,535,744 fitted models. Select an association to inspect model estimates, covariate contributions and robustness."),
+        p("Choose a cohort at the top of the page, then browse by phenotype, exposure or exposure group. Search the selectors, switch plot tabs, sort and search the summary tables, or download the results. The exposure and phenotype catalogs list all analysed variables of the selected cohort."),
         h2("Analysis definitions"),
-        p("Models incorporate survey weights, strata and primary sampling units. Coefficients describe standardized outcomes; continuous exposures use the log10 scale, ordinal exposures retain rank scores, and categorical exposures retain their reference comparisons."),
-        p("Bonferroni and Benjamini–Yekutieli (BY) correction use the original 26,078 coefficient tests. Pair-level ΔR² is the additional survey-weighted variance explained by the full exposure term. The R² distribution counts each pair once, using its overall-exposure significance family of 24,008 tests."),
-        p("Effect-size boxplots summarize absolute standardized coefficients by exposure group. Model comparison displays base-model and fully adjusted coefficients."),
+        tags$ul(lapply(seq_len(nrow(cohorts)), function(i) tags$li(tags$b(cohorts$name[i]), ": ", cohorts$model[i], ". ", cohorts$sig_note[i]))),
+        p("Phenotypes are standardized, so coefficients are in phenotype standard deviations per exposure contrast. In the longitudinal atlases each participant contributes the earliest eligible exposure measurement and the next valid phenotype measurement. Model comparison plots show the comparison model on the x axis and the main model on the y axis. ΔR² is the additional variance explained by the exposure beyond covariates; it is not available for ELSA."),
+        p("Variable labels and categories of CHARLS and ELSA follow the variable catalogues of those atlases."),
         h2("Data and software"),
         p(a("ZJR analysis software", href="https://github.com/zjy666223/ZJR")),
         p(a("Data and figure downloads", href="#", onclick="$('a[data-value=\"Downloads\"]').tab('show');return false;"))
@@ -53,70 +54,64 @@ ui <- navbarPage("KNHANES Atlas", id = "main_nav",
     ),
     tabPanel("Browse By Phenotype",
         sidebarPanel(
-            selectInput("pvarname", h3("By Phenotype"), choices=setNames(p_variables$pvarname,p_variables$pvardesc_selector), selected="p_bmi"),
+            selectInput("pvarname", h3("By Phenotype"), choices=NULL),
             actionButton("copy_pheno_link", "Copy Link to This Phenotype", icon = icon("link"))
         ),
         mainPanel(
             h1(textOutput("pvariable_description")),
             h2("Category:", textOutput("pvariable_subcategory")),
             tabsetPanel(type = "tabs",
-                tabPanel("-log(P) vs. Exposure Group", plotOutput("by_phenotype_manhattan_plot", height="520px")),
-                tabPanel("Effect Sizes", plotOutput("by_phenotype_effect_size",height = "600px"), p("Absolute standardized coefficients by exposure group; categorical contrasts retain their original reference levels.")),
+                tabPanel("-log(P) vs. Exposure Group", plotOutput("by_phenotype_manhattan_plot", height="560px")),
+                tabPanel("Effect Sizes", plotOutput("by_phenotype_effect_size", height = "700px"), p("Absolute standardized coefficients by exposure group.")),
                 tabPanel("R^2", plotOutput("by_phenotype_r2_plot")),
                 tabPanel("-log(P) vs. Effect Size", plotOutput("by_phenotype_volcano_plot"),
-                         p("Points in the background depict summary stats for the entire category")),
+                         p("Points in the background depict summary stats for the entire phenotype category")),
                 tabPanel("Globe", plotOutput("by_phenotype_globe_plot"),
-                        p("Nodes are exposure measurements associated with the phenotype. Edges show partial correlations with |r| > 0.25 and Bonferroni P < 0.05; up to 100 strongest edges are displayed."),
+                        p("Nodes are exposure measurements associated with the phenotype (Bonferroni). Edges show exposure correlations with |r| > 0.25 and Bonferroni P < 0.05; up to 100 strongest edges are displayed. Available for KNHANES."),
                         h3("Globe Abbreviation Legend"),
                          DTOutput("by_phenotype_globe_legend_table")),
                 tabPanel("Model comparison", plotOutput("by_phenotype_estimate_plot"))
             ),
             h3("Summary Statistics"),
             reactableOutput("by_phenotype_table"),
-            ## download button
             downloadButton("by_phenotype_table_download", "Download Summary Statistics"),
-            ## put in correlations here
-            h3("Similar Phenotypes"), p("Association-profile Pearson correlation; coefficients with nominal P ≥ 0.10 set to zero, with at least 20 shared coefficients."),
-            ## put in multivariate model
+            h3("Similar Phenotypes"), p("Association-profile Pearson correlation; coefficients with P ≥ 0.10 set to zero, with at least 20 shared coefficients."),
             reactableOutput("exposure_corr_table")
         )
     ),
 
     tabPanel("Browse By Exposure",
              sidebarPanel(
-                 selectInput("evarname", h3("By Exposure"), choices=setNames(e_variables$evarname,e_variables$evardesc_selector), selected="e_blood_mercury"),
+                 selectInput("evarname", h3("By Exposure"), choices=NULL),
                  actionButton("copy_expo_link", "Copy Link to This Exposure", icon = icon("link"))
              ),
              mainPanel(
                h1(textOutput("evariable_description")),
                h2("Category:", textOutput("evariable_subcategory")),
                tabsetPanel(type = "tabs",
-                           tabPanel("-log(P) vs. Effect Size", plotOutput("by_exposure_volcano_plot"),p("Points in the background depict summary stats for the entire category")),
-                           tabPanel("ES Histogram", plotOutput("by_exposure_context_plot"), p("Coefficients with BY q < 0.05")),
+                           tabPanel("-log(P) vs. Effect Size", plotOutput("by_exposure_volcano_plot"),p("Points in the background depict summary stats for the entire exposure category")),
+                           tabPanel("ES Histogram", plotOutput("by_exposure_context_plot", height="700px"), p("Coefficients with BY q < 0.05")),
                            tabPanel("R^2", plotOutput("by_exposure_r2_plot")),
                            tabPanel("Model comparison", plotOutput("by_exposure_estimate_plot"))
                ),
                h3("Summary Statistics"),
                reactableOutput("by_exposure_table"),
-               ## download button
                downloadButton("by_exposure_table_download", "Download Summary Statistics"),
-               ## put in correlations here
                h3("Similar Exposures"), p("Association-profile similarity. Profiles are defined for each exposure contrast."),
-               ## put in multivariate model
                reactableOutput("phenotype_corr_table")
              )
     ),
 
     tabPanel("Browse by Exposure Group",
                sidebarPanel(
-               selectInput("egroup", h3("By Group"), choices=setNames(e_category_strs$cat_subcat,e_category_strs$cat_subcat), selected="Environmental chemicals"),
+               selectInput("egroup", h3("By Group"), choices=NULL),
                actionButton("copy_group_link", "Copy Link to This Group", icon = icon("link"))
              ),
              mainPanel(
                h1(textOutput("egroup_description")),
                tabsetPanel(type="tabs",
                            tabPanel("-log(P) vs. Effect Size", plotOutput("by_exposure_group_volcano_plot")),
-                           tabPanel("ES Histogram", plotOutput("by_exposure_group_context_plot")),
+                           tabPanel("ES Histogram", plotOutput("by_exposure_group_context_plot", height="700px")),
                            tabPanel("R^2", plotOutput("by_exposure_group_r2_plot")),
                            tabPanel("Model comparison", plotOutput("by_exposure_group_estimate_plot"))
                 ),
@@ -136,594 +131,314 @@ ui <- navbarPage("KNHANES Atlas", id = "main_nav",
              h1("Phenome Catalog"),
              reactableOutput("p_catalog_table")
            )
-  )
-,
-  vibration_ui(),
+  ),
   tabPanel("Downloads", mainPanel(
     h1("Results, figures and tables"),
     h3("Summary results"),
-    tags$ul(lapply(c("associations", "exposures", "phenotypes", "joint", "network", "exposure_profiles", "phenotype_profiles", "vibration"), function(x)
-      tags$li(a(gsub("_", " ", x), href=paste0("research/data/",x,".csv"), download=NA)))),
+    tags$ul(lapply(seq_len(nrow(cohorts)), function(i)
+      tags$li(a(paste(cohorts$name[i], "associations (CSV, gzip)"), href=paste0("research/data/", cohorts$id[i], "_associations.csv.gz"), download=NA)))),
     p(a("Browse all figures and tables", href="research/index.html", target="_blank")),
     h3("Study figures"),
     selectInput("figure", "Select a figure", choices=setNames(seq_len(nrow(figure_files)),figure_files$title)),
     uiOutput("figure_preview"),
-    # Publication tables begin
-    h3("Study tables"),
-    p(a("Download complete workbook", href="research/tables/Supplementary_Tables_KNHANES.xlsx?v=cd2a8b4a6b670d0e", download="Supplementary_Tables_KNHANES.xlsx")),
+    h3("KNHANES study tables"),
+    p(a("Download complete workbook", href="research/tables/Supplementary_Tables_KNHANES.xlsx", download="Supplementary_Tables_KNHANES.xlsx")),
     selectInput("publication_table", "Select a table", choices=setNames(seq_len(nrow(table_files)), paste(table_files$label, table_files$title, sep=" · "))),
-    uiOutput("publication_table_preview"),
-    # Publication tables end
-    h3("Joint exposure models"), reactableOutput("joint_table")
+    uiOutput("publication_table_preview")
   ))
-
 )
 
 ui <- tagList(tags$head(includeCSS("www/study.css")), includeScript("www/browser.js"), ui)
 
 ### table and figure functions
 
-## for exposure or phenotypes
 plot_adjusted_r2_cdf <- function(to_plot) {
   p <- ggplot(to_plot, aes(r2_adjusted_vs_base, color=sig_levels))
   p <- p + stat_ecdf() + scale_x_continuous(labels=scales::label_percent()) + study_sig_color()
   p <- p + study_theme() + xlab("Additional variance explained (ΔR²)") + ylab("Cumulative proportion of pairs")
-  p <- p + theme(legend.position = "bottom")
-  p
+  p + theme(legend.position = "bottom")
 }
-
 
 plot_volcano <- function(to_plot, bg=NULL) {
+  validate(need(nrow(to_plot) > 0, "No associations for this selection."))
   p <- ggplot(to_plot, aes(estimate, -log10(p.value), color=sig_levels))
-  p <- p + geom_point(shape = 1, size = 1) # color = "black")
-  if(!is.null(bg)) {
-    p <- p + geom_point(data=bg, aes(estimate, -log10(p.value)), alpha=.01)
-  }
+  if(!is.null(bg)) p <- p + geom_point(data=bg, aes(estimate, -log10(p.value)), inherit.aes=FALSE, color="grey60", alpha=.03, size=.6)
+  p <- p + geom_point(shape = 1, size = 1)
   p <- p + scale_x_continuous() + study_sig_color()
-  p <- p + study_theme() + xlab("Standardized coefficient β (original contrast)") + ylab("−log10 coefficient P (capped at 20)")
-  p
+  p + study_theme() + xlab("Standardized coefficient β (original contrast)") + ylab("−log10 coefficient P (capped at 20)")
 }
 
-plot_estimates <- function(to_plot) {
+plot_estimates <- function(to_plot, info) {
+  to_plot <- to_plot |> filter(!is.na(estimate_alt))
   validate(need(nrow(to_plot)>0, "No model comparison available for this selection."))
-  p <- ggplot(to_plot, aes(x=estimate_unadjusted, y=estimate))
-  p <- p + geom_point(shape = 1, size = 1.7, color = study_colors[["blue"]]) + scale_x_continuous() + scale_y_continuous()
-  p <- p + geom_abline(linetype="dashed")
-  p <- p + xlab("Base-model coefficient β") + ylab("Fully adjusted coefficient β")
-  p <- p + study_theme()
-  p
+  p <- ggplot(to_plot, aes(x=estimate_alt, y=estimate))
+  p <- p + geom_point(shape = 1, size = 1.7, color = study_colors[["blue"]]) + geom_abline(linetype="dashed")
+  p + xlab(paste0(info$comparison_x, " β")) + ylab(paste0(info$comparison_y, " β")) + study_theme()
 }
-
 
 reactable_tibble <- function(meta_obj) {
   meta_obj |> transmute(p_description=pvardesc, e_description=evardesc, comparison,
-    effect.size=estimate, ci_low, ci_high, r.squared=rsq_adjusted_base_diff,
-    p.value=p, BY=q, Bonferroni=bonferroni_p, sig_levels,
-    total_sample_size=total_n, n_surveys=nobs, I2=i.squared.uwls,
-    exposure_id=evarname, phenotype_id=pvarname, pair_id, contrast, years)
+    effect.size=estimate, ci_low, ci_high, r.squared=r2,
+    p.value, BY=q, Bonferroni=bonferroni_p, sig_levels=as.character(sig_levels),
+    total_sample_size=n, n_years, exposure_id=evarname, phenotype_id=pvarname, pair_id)
 }
 
 reactable_summary_stats <- function(meta_obj) {
   display <- reactable_tibble(meta_obj)
-  reactable(display, defaultSorted=list(r.squared="desc"), searchable=TRUE,
+  has_r2 <- any(!is.na(display$r.squared))
+  reactable(display, defaultSorted=if (has_r2) list(r.squared="desc") else list(p.value="asc"), searchable=TRUE,
     defaultPageSize=10, showPageSizeOptions=TRUE, pageSizeOptions=c(10,25,50),
-    striped=FALSE, highlight=FALSE, bordered=FALSE, compact=TRUE,
-    defaultColDef=colDef(minWidth=85), columns=list(
+    compact=TRUE, defaultColDef=colDef(minWidth=85), columns=list(
       p_description=colDef(name="Phenotype",minWidth=145),
       e_description=colDef(name="Exposure",minWidth=170),
       comparison=colDef(name="Contrast",minWidth=125),
       effect.size=colDef(name="β",format=colFormat(digits=3)),
       ci_low=colDef(name="95% CI low",format=colFormat(digits=3)),
       ci_high=colDef(name="95% CI high",format=colFormat(digits=3)),
-      r.squared=colDef(name="ΔR²",format=colFormat(digits=4)),
+      r.squared=colDef(name="ΔR²",format=colFormat(digits=4),show=has_r2),
       p.value=colDef(name="P",cell=function(v) format(v,digits=3,scientific=TRUE)),
       BY=colDef(name="BY q",cell=function(v) format(v,digits=3,scientific=TRUE)),
       Bonferroni=colDef(show=FALSE),sig_levels=colDef(name="Significance",minWidth=110),
       total_sample_size=colDef(name="N",format=colFormat(separators=TRUE)),
-      n_surveys=colDef(name="Years"),I2=colDef(name="I² (%)",format=colFormat(digits=1)),
-      exposure_id=colDef(show=FALSE),phenotype_id=colDef(show=FALSE),
-      pair_id=colDef(show=FALSE),contrast=colDef(show=FALSE),years=colDef(show=FALSE)))
+      n_years=colDef(name="Years",show=any(!is.na(display$n_years))),
+      exposure_id=colDef(show=FALSE),phenotype_id=colDef(show=FALSE),pair_id=colDef(show=FALSE)))
 }
 
-
-
-plot_manhattan <- function(to_plot) {
+plot_manhattan <- function(to_plot, has_r2) {
   PCAP <- 20
-  ## order in terms of number found; or R2.
-  enewsubcategory_order <- to_plot |> filter(sig_levels == 'Bonf.<0.05') |> group_by(enewsubcategory) |> summarize(med_r2=mean(rsq_adjusted_base_diff)) |> arrange(-med_r2) |> mutate(group_number = row_number())
-
-  to_plot <- to_plot |> left_join(enewsubcategory_order |> select(enewsubcategory, group_number))
-  eplot_order <- to_plot |> select(evarname ,enewsubcategory, group_number) |> unique() |> arrange(group_number) |> mutate(order_number = row_number())
-
-  xaxis_labels <- eplot_order |> group_by(group_number,enewsubcategory) |> summarize(med_x=round(median(order_number)), min_x=min(order_number), max_x=max(order_number))
-  to_plot <- to_plot |> left_join(eplot_order |> select(evarname,order_number))
-  p <- ggplot(to_plot |> arrange(order_number), aes(order_number, -log10(p.value)))
-  p <- p + geom_point(aes(color=sig_levels), shape=20) + study_sig_color()
-  p <- p + scale_y_continuous(limits=c(0, PCAP+1))
-  p <- p + scale_x_continuous(breaks = xaxis_labels$med_x,  labels = stringr::str_wrap(xaxis_labels$enewsubcategory, 20))
-  p <- p + geom_vline(data=xaxis_labels, aes(xintercept=max_x), linetype='dotted', col = 'black') + study_theme()
-  #p <- p + theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1), legend.position = "bottom")
-  p <- p + theme(axis.text.x = element_blank(), legend.position = "bottom")
-  p1 <- p + xlab("") + ylab("−log10 P (capped at 20)")
-
-  p <- ggplot(to_plot |> arrange(order_number), aes(order_number, rsq_adjusted_base_diff))
-  p <- p + geom_point(aes(color=sig_levels), shape=20) + study_sig_color()
-  p <- p + scale_x_continuous(breaks = xaxis_labels$med_x,  labels = stringr::str_wrap(xaxis_labels$enewsubcategory, 20))
-  p <- p + geom_vline(data=xaxis_labels, aes(xintercept=max_x), linetype='dotted', col = 'black') + study_theme()
-  p <- p + theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1), legend.position = "bottom")
-  p2 <- p + xlab("") + ylab("ΔR²")
+  validate(need(nrow(to_plot) > 0, "No associations for this selection."))
+  order <- to_plot |> group_by(ecategory) |> summarize(score=mean(-log10(p.value))) |> arrange(-score) |> mutate(group_number=row_number())
+  to_plot <- to_plot |> left_join(order |> select(ecategory, group_number), by="ecategory")
+  eplot_order <- to_plot |> distinct(evarname, ecategory, group_number) |> arrange(group_number) |> mutate(order_number = row_number())
+  xaxis_labels <- eplot_order |> group_by(group_number, ecategory) |> summarize(med_x=round(median(order_number)), max_x=max(order_number), .groups="drop")
+  to_plot <- to_plot |> left_join(eplot_order |> select(evarname, order_number), by="evarname")
+  base <- function(y) ggplot(to_plot |> arrange(order_number), aes(order_number, {{y}})) +
+    geom_point(aes(color=sig_levels), shape=20) + study_sig_color() +
+    scale_x_continuous(breaks = xaxis_labels$med_x, labels = stringr::str_wrap(xaxis_labels$ecategory, 20)) +
+    geom_vline(data=xaxis_labels, aes(xintercept=max_x+.5), linetype='dotted', col='black') + study_theme() + xlab("")
+  p1 <- base(-log10(p.value)) + scale_y_continuous(limits=c(0, PCAP+1)) + ylab("−log10 P (capped at 20)")
+  if (!has_r2) return(p1 + theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1, size=8)))
+  p1 <- p1 + theme(axis.text.x = element_blank())
+  p2 <- base(r2) + ylab("ΔR²") + theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1, size=8))
   legend <- cowplot::get_legend(p1 + theme(legend.position="top"))
-  panels <- cowplot::plot_grid(p1 + theme(legend.position="none"),
-    p2 + theme(legend.position="none"), nrow=2, rel_heights=c(1,1.4))
+  panels <- cowplot::plot_grid(p1 + theme(legend.position="none"), p2 + theme(legend.position="none"), nrow=2, rel_heights=c(1,1.4))
   combined <- gridExtra::arrangeGrob(legend, panels, ncol=1,
     heights=grid::unit.c(sum(legend$height), grid::unit(1,"npc")-sum(legend$height)))
   cowplot::ggdraw() + cowplot::draw_grob(grid::grobTree(combined))
 }
 
-plot_effect_size <- function(to_plot) {
-  # distribution
-  pvarname_lcl <- unique(to_plot$pvarname)[1]
-  p <- ggplot(to_plot |> filter(!is.na(sig_levels)) |> mutate(sig_levels = factor(sig_levels, levels=c("> BY & Bonf.", "BY<0.05", "Bonf.<0.05"))),
-              aes(y=exposure_level, x=I(abs(estimate)), fill=sig_levels))
-  p <- p + geom_violin(orientation = "y", scale = "width", width = 0.5)
-  #p <- p + geom_histogram(orientation = "y", width = 0.5)
-  p <- p + xlab("Absolute Value Effect Size [1 Unit of Phenotype (original units)]") + ylab("Quantile of Exposure") + ylab("Percentile of Exposure")
-  p <- p + study_sig_fill()
-  p <- p + study_theme() + coord_flip() + theme(legend.position = "bottom")
-  p
-}
 plot_effect_size_box <- function(to_plot) {
-
-  to_plot <- to_plot |>
-    filter(!is.na(sig_levels)) |>
-    mutate(
-      sig_levels = factor(sig_levels, levels = c("> BY & Bonf.", "BY<0.05", "Bonf.<0.05")),
-      exposure_level = factor(exposure_level)
-    )
-
-
-  p <- ggplot(to_plot, aes(x = exposure_level, y = abs(estimate), fill = sig_levels)) +
-    # notch = TRUE can help show if medians differ significantly
-    geom_boxplot(outlier.size = 1, alpha = 0.8) +
-
-    # Flip the coordinates to make it horizontal
-    coord_flip() +
-
-    xlab("Exposure group") +
-    ylab("Absolute standardized coefficient |β|") +
-    study_sig_fill() +
-    study_theme() +
-    theme(legend.position = "bottom")
-
-  return(p)
+  validate(need(nrow(to_plot) > 0, "No associations for this selection."))
+  ggplot(to_plot, aes(x = factor(ecategory), y = abs(estimate), fill = sig_levels)) +
+    geom_boxplot(outlier.size = 1, alpha = 0.8) + coord_flip() +
+    xlab("Exposure group") + ylab("Absolute standardized coefficient |β|") +
+    study_sig_fill() + study_theme() + theme(legend.position = "bottom")
 }
 
-globe_data <- function(exposure_tibble) {
-  ids <- unique(exposure_tibble$evarname)
-  edges <- ee |> filter(variable_x %in% ids, variable_y %in% ids,
-    abs(estimate)>.25, p_bonferroni<.05) |> arrange(desc(abs(estimate))) |> head(100)
-  nodes <- network_nodes |> filter(node_id %in% c(edges$xvarname, edges$yvarname)) |>
-    mutate(abbr=sprintf("E%02d",row_number()),
-      category=unname(domain_names[category]))
-  list(edges=edges,nodes=nodes)
+plot_context <- function(to_plot, focus) {
+  validate(need(any(to_plot$cat_subcat == focus), "No coefficients with BY q < 0.05 for this selection."))
+  to_plot <- to_plot |> mutate(col=ifelse(cat_subcat == focus, 'red', 'black'),
+    cat_subcat=fct_relevel(factor(cat_subcat), focus, after = 0))
+  ggplot(to_plot, aes(y=cat_subcat, x=estimate, fill=col)) +
+    geom_density_ridges(scale = 2.1, alpha=.85, color="#78909A", linewidth=.3) + scale_x_continuous() +
+    study_theme() + ylab("") + xlab("Standardized coefficient β") + study_context_fill() + theme(legend.position = "none")
 }
 
-exposome_globe_plot <- function(exposure_tibble) {
-  d <- globe_data(exposure_tibble)
-  validate(need(nrow(d$edges)>0,"No partial correlations meet the selected thresholds."))
-  g <- graph_from_data_frame(d$edges |> select(xvarname,yvarname,estimate), directed=FALSE,
-    vertices=d$nodes |> select(node_id,everything()))
+globe_data <- function(d, ids) {
+  edges <- d$edges |> filter(variable_x %in% ids, variable_y %in% ids) |> arrange(desc(abs(estimate))) |> head(100)
+  nodes <- d$nodes |> filter(node_id %in% c(edges$xvarname, edges$yvarname)) |> mutate(abbr=sprintf("E%02d",row_number()))
+  list(edges=edges, nodes=nodes)
+}
+
+exposome_globe_plot <- function(gd) {
+  validate(need(nrow(gd$edges)>0,"No exposure correlations meet the selected thresholds."))
+  g <- graph_from_data_frame(gd$edges |> select(xvarname,yvarname,estimate), directed=FALSE,
+    vertices=gd$nodes |> select(node_id,everything()))
+  cats <- sort(unique(V(g)$category))
+  pal <- setNames(grDevices::hcl.colors(max(length(cats), 2), "Dark 3")[seq_along(cats)], cats)
   E(g)$color <- ifelse(E(g)$estimate>0,study_colors[["red"]],study_colors[["blue"]])
-  coords <- layout_in_circle(g)
   par(mar=c(0,0,0,0))
-  plot(g, layout=coords, vertex.size=10, vertex.color=MASTER_COLORS[V(g)$category],
+  plot(g, layout=layout_in_circle(g), vertex.size=10, vertex.color=pal[V(g)$category],
     vertex.label=V(g)$abbr, vertex.label.cex=.7, vertex.label.color=study_colors[["ink"]],
-    vertex.label.family="sans", edge.curved=FALSE,
-    edge.width=sqrt(abs(E(g)$estimate))*4)
-  legend("bottomleft",legend=c("Positive","Negative"),
-    col=study_colors[c("red","blue")],lty=1,lwd=2,bty="n",cex=.85)
+    vertex.label.family="sans", edge.curved=FALSE, edge.width=sqrt(abs(E(g)$estimate))*4)
+  legend("bottomleft",legend=c("Positive","Negative"), col=study_colors[c("red","blue")],lty=1,lwd=2,bty="n",cex=.85)
+  legend("bottomright",legend=names(pal), fill=pal, bty="n", cex=.75)
 }
-
 
 write_summary_csv <- function(x, file) {
-  formatted <- x |> mutate(across(where(is.double),
-    ~ifelse(is.na(.x), NA_character_, sprintf("%.17g", .x))))
+  formatted <- x |> mutate(across(where(is.double), ~ifelse(is.na(.x), NA_character_, sprintf("%.17g", .x))))
   readr::write_csv(formatted, file, na="")
 }
 
+cap_p <- function(x) x |> mutate(p.value = ifelse(p.value < 1e-20, 1e-20, p.value))
+
 # server logic
 server <- function(input, output, session) {
-    vibration_server(input, output, session)
-    # Parse URL query parameters to set dropdowns and navigate to the right tab
+    pending <- reactiveVal(NULL)
+    info <- reactive(as.list(cohorts[cohorts$id == input$cohort,]))
+    D <- reactive({
+      req(input$cohort %in% cohorts$id)
+      i <- info()
+      withProgress(message=paste("Loading", i$name, "atlas"), value=.3, load_cohort(i$id, i$version))
+    })
+
+    # Parse URL query parameters: ?cohort=elsa&phenotype=p_bmi
     observe({
       query <- parseQueryString(input$atlas_url_search)
-      if (!is.null(query$phenotype) && query$phenotype %in% p_variables$pvarname) {
-        updateSelectInput(session, "pvarname", selected = query$phenotype)
-        updateNavbarPage(session, "main_nav", selected = "Browse By Phenotype")
-      }
-      if (!is.null(query$exposure) && query$exposure %in% e_variables$evarname) {
-        updateSelectInput(session, "evarname", selected = query$exposure)
-        updateNavbarPage(session, "main_nav", selected = "Browse By Exposure")
-      }
-      if (!is.null(query$group) && query$group %in% e_category_strs$cat_subcat) {
-        updateSelectInput(session, "egroup", selected = query$group)
-        updateNavbarPage(session, "main_nav", selected = "Browse by Exposure Group")
-      }
+      if (!is.null(query$cohort) && query$cohort %in% cohorts$id) updateSelectInput(session, "cohort", selected=query$cohort)
+      pending(query)
     }) |> bindEvent(input$atlas_url_search, once = TRUE)
 
-    # Copy link buttons - show modal with selectable link
-    observeEvent(input$copy_pheno_link, {
-      base_url <- input$atlas_site_url
-      link <- paste0(base_url, "?phenotype=", input$pvarname)
-      showModal(modalDialog(
-        title = "Shareable Link",
-        tags$input(type = "text", value = link, id = "share_link_text",
-                   style = "width:100%; padding:8px; font-size:14px;", readonly = "readonly"),
-        tags$script(HTML("document.getElementById('share_link_text').select();")),
-        footer = modalButton("Close"),
-        easyClose = TRUE
-      ))
+    observeEvent(D(), {
+      d <- D()
+      q <- pending()
+      sel_p <- if (!is.null(q$phenotype) && q$phenotype %in% d$pvars$pvarname) q$phenotype else if ("p_bmi" %in% d$pvars$pvarname) "p_bmi" else d$pvars$pvarname[1]
+      top_e <- d$assoc |> filter(pair_sig_levels == "Bonf.<0.05") |> count(evarname, sort=TRUE)
+      sel_e <- if (!is.null(q$exposure) && q$exposure %in% d$evars$evarname) q$exposure else if (nrow(top_e)) top_e$evarname[1] else d$evars$evarname[1]
+      sel_g <- if (!is.null(q$group) && q$group %in% d$groups) q$group else d$groups[1]
+      updateSelectInput(session, "pvarname", choices=setNames(d$pvars$pvarname, d$pvars$pvardesc_selector), selected=sel_p)
+      updateSelectInput(session, "evarname", choices=setNames(d$evars$evarname, d$evars$evardesc_selector), selected=sel_e)
+      updateSelectInput(session, "egroup", choices=d$groups, selected=sel_g)
+      if (!is.null(q)) {
+        if (!is.null(q$phenotype)) updateNavbarPage(session, "main_nav", selected = "Browse By Phenotype")
+        if (!is.null(q$exposure)) updateNavbarPage(session, "main_nav", selected = "Browse By Exposure")
+        if (!is.null(q$group)) updateNavbarPage(session, "main_nav", selected = "Browse by Exposure Group")
+        pending(NULL)
+      }
     })
 
-    observeEvent(input$copy_expo_link, {
-      base_url <- input$atlas_site_url
-      link <- paste0(base_url, "?exposure=", input$evarname)
-      showModal(modalDialog(
-        title = "Shareable Link",
-        tags$input(type = "text", value = link, id = "share_link_text",
-                   style = "width:100%; padding:8px; font-size:14px;", readonly = "readonly"),
-        tags$script(HTML("document.getElementById('share_link_text').select();")),
-        footer = modalButton("Close"),
-        easyClose = TRUE
-      ))
-    })
+    P_rows <- reactive({ d <- D(); req(input$pvarname %in% d$pvars$pvarname); d$assoc |> filter(pvarname == input$pvarname) })
+    E_rows <- reactive({ d <- D(); req(input$evarname %in% d$evars$evarname); d$assoc |> filter(evarname == input$evarname) })
+    G_rows <- reactive({ d <- D(); req(input$egroup %in% d$groups); d$assoc |> filter(ecategory == input$egroup) })
+    BY_rows <- reactive(D()$assoc |> filter(q < 0.05))
 
-    observeEvent(input$copy_group_link, {
-      base_url <- input$atlas_site_url
-      link <- paste0(base_url, "?group=", URLencode(input$egroup, reserved = TRUE))
-      showModal(modalDialog(
-        title = "Shareable Link",
-        tags$input(type = "text", value = link, id = "share_link_text",
-                   style = "width:100%; padding:8px; font-size:14px;", readonly = "readonly"),
+    share <- function(param, value) {
+      link <- paste0(input$atlas_site_url, "?cohort=", input$cohort, "&", param, "=", URLencode(value, reserved = TRUE))
+      showModal(modalDialog(title = "Shareable Link",
+        tags$input(type = "text", value = link, id = "share_link_text", style = "width:100%; padding:8px; font-size:14px;", readonly = "readonly"),
         tags$script(HTML("document.getElementById('share_link_text').select();")),
-        footer = modalButton("Close"),
-        easyClose = TRUE
-      ))
-    })
+        footer = modalButton("Close"), easyClose = TRUE))
+    }
+    observeEvent(input$copy_pheno_link, share("phenotype", input$pvarname))
+    observeEvent(input$copy_expo_link, share("exposure", input$evarname))
+    observeEvent(input$copy_group_link, share("group", input$egroup))
 
+    r2_plot <- function(rows) {
+      validate(need(isTRUE(info()$has_r2), paste0("ΔR² is not available for ", info()$name, ".")))
+      to_plot <- rows |> distinct(pair_id, .keep_all=TRUE) |> transmute(r2_adjusted_vs_base=r2, sig_levels=pair_sig_levels)
+      plot_adjusted_r2_cdf(to_plot)
+    }
+
+    ## phenotype
+    output$pvariable_description <- renderText({ d <- D(); d$pvars$pvardesc[d$pvars$pvarname == input$pvarname][1] })
+    output$pvariable_subcategory <- renderText({ d <- D(); d$pvars$pcategory[d$pvars$pvarname == input$pvarname][1] })
     output$by_phenotype_volcano_plot <- renderPlot({
-        pvarn <- input$pvarname
-        pcat <- p_variables |> filter(pvarname == pvarn) |> pull(pcategory)
-
-        #to_plot <- tbl(pool, "adjusted_meta_2") |> filter(pvarname == pvarn) |> select(estimate, p.value, sig_levels) |> collect()
-        to_plot <-adjusted_meta_2 |> filter(pvarname == pvarn) |> select(estimate, p.value, sig_levels)
-        to_plot <- to_plot |> mutate(p.value = ifelse(p.value < 1e-20, 1e-20, p.value))
-        #bg <- tbl(pool, "adjusted_meta_2") |> filter(pcategory == pcat) |> select(estimate, p.value, sig_levels) |> collect()
-        bg <- adjusted_meta_2 |> filter(pcategory == pcat) |> select(estimate, p.value, sig_levels) #|> collect()
-        bg <- bg |> mutate(p.value = ifelse(p.value < 1e-20, 1e-20, p.value))
-        plot_volcano(to_plot, bg)
+      rows <- P_rows()
+      bg <- D()$assoc |> filter(pcategory == rows$pcategory[1]) |> select(estimate, p.value)
+      plot_volcano(cap_p(rows), cap_p(bg))
     })
-
-    output$by_phenotype_manhattan_plot <- renderPlot({
-      pvarn <-input$pvarname
-      pcat <- p_variables |> filter(pvarname == pvarn) |> pull(pcategory)
-      #to_plot <- tbl(pool, "adjusted_meta_2") |> filter(pvarname == pvarn) |> collect()
-      to_plot <- adjusted_meta_2 |> filter(pvarname == pvarn)
-      to_plot <- to_plot |> mutate(p.value = ifelse(p.value < 1e-20, 1e-20, p.value))
-      plot_manhattan(to_plot)
-    })
-
-
+    output$by_phenotype_manhattan_plot <- renderPlot(plot_manhattan(cap_p(P_rows()), isTRUE(info()$has_r2)))
+    output$by_phenotype_effect_size <- renderPlot(plot_effect_size_box(P_rows()))
+    output$by_phenotype_r2_plot <- renderPlot(r2_plot(P_rows()))
+    output$by_phenotype_estimate_plot <- renderPlot(plot_estimates(P_rows(), info()))
     output$by_phenotype_globe_plot <- renderPlot({
-      pvarn <-input$pvarname
-      #exposures_to_plot <- tbl(pool, "adjusted_meta_2") |> filter(pvarname == pvarn, sig_levels == "Bonf.<0.05")|> select(evarname)
-      exposures_to_plot <- adjusted_meta_2 |> filter(pvarname == pvarn, sig_levels == "Bonf.<0.05")|> select(evarname)
-      validate(need(nrow(exposures_to_plot) > 0, "No exposures pass the Bonferroni significance threshold for this phenotype."))
-      exposome_globe_plot(exposure_tibble = exposures_to_plot)
+      d <- D()
+      validate(need(!is.null(d$edges), paste0("Exposure correlation networks are not available for ", info()$name, ".")))
+      ids <- P_rows() |> filter(sig_levels == "Bonf.<0.05") |> pull(evarname) |> unique()
+      validate(need(length(ids) > 0, "No exposures pass the Bonferroni threshold for this phenotype."))
+      exposome_globe_plot(globe_data(d, ids))
     })
     output$by_phenotype_globe_legend_table <- renderDT({
-      selected <- adjusted_meta_2 |> filter(pvarname==input$pvarname,sig_levels=="Bonf.<0.05") |> select(evarname)
-      legend <- globe_data(selected)$nodes |> select(Abbreviation=abbr,Exposure=label,Category=category)
+      d <- D(); req(!is.null(d$edges))
+      ids <- P_rows() |> filter(sig_levels == "Bonf.<0.05") |> pull(evarname) |> unique()
+      legend <- globe_data(d, ids)$nodes |> select(Abbreviation=abbr, Exposure=label, Category=category)
       datatable(legend, rownames=FALSE, class="compact", options=list(pageLength=10))
     })
-    output$by_phenotype_effect_size <-renderPlot({
-      pvarn <-input$pvarname
-      pcat <- p_variables |> filter(pvarname == pvarn) |> pull(pcategory)
-      #es <- tbl(pool, "pe_quantile_ns") |> filter(pvarname == pvarn) |> collect()
-      es <- pe_quantile_ns |> filter(pvarname == pvarn) #|> collect()
-      plot_effect_size_box(es)
-    })
-
-    output$by_phenotype_r2_plot <- renderPlot({
-        pvarn <- input$pvarname
-        #to_plot <- tbl(pool, "adjusted_meta_2") |> filter(pvarname==pvarn) |> distinct(pair_id,.keep_all=TRUE) |> transmute(rsq_adjusted_base_diff,rsq_adjusted_diff=NA_real_,sig_levels=pair_sig_levels) |> collect()
-        to_plot <- adjusted_meta_2 |> filter(pvarname==pvarn) |> distinct(pair_id,.keep_all=TRUE) |> transmute(rsq_adjusted_base_diff,rsq_adjusted_diff=NA_real_,sig_levels=pair_sig_levels) #|> collect()
-        to_plot <- to_plot |> rename(r2_adjusted_vs_base=rsq_adjusted_base_diff, r2_adjusted_vs_unadjusted=rsq_adjusted_diff)
-        plot_adjusted_r2_cdf(to_plot)
-    })
-
-    output$by_phenotype_estimate_plot <- renderPlot({
-        pvarn <- input$pvarname
-        #to_plot <- tbl(pool, "expos_wide") |> filter(pvarname == pvarn) |> select(estimate_2,estimate_1) |> rename(estimate=estimate_2, estimate_unadjusted=estimate_1) |> collect()
-        to_plot <- expos_wide |> filter(pvarname == pvarn) |> select(estimate_2,estimate_1) |> rename(estimate=estimate_2, estimate_unadjusted=estimate_1) #|> collect()
-        plot_estimates(to_plot)
-    })
-
-    output$by_phenotype_table <- renderReactable({
-      reactable_summary_stats(adjusted_meta_2 |> filter(pvarname == input$pvarname))
-    })
-
+    output$by_phenotype_table <- renderReactable(reactable_summary_stats(P_rows()))
     output$by_phenotype_table_download <- downloadHandler(
-      ## to implement
-      filename = function() {
-        pvarn <- input$pvarname
-        paste("by_pheno-", pvarn, '-', Sys.Date(), ".csv", sep="")
-      },
-      content = function(file) {
-        pvarn <- input$pvarname
-        #to_react <- tbl(pool, "adjusted_meta_2") |> filter(pvarname == pvarn) |> reactable_tibble()
-        to_react <-  adjusted_meta_2 |> filter(pvarname == pvarn) |> reactable_tibble()
-        write_summary_csv(x=to_react, file)
-      }
-    )
-
-    output$pvariable_description <- renderText({
-        pvarn <- input$pvarname
-        #ret <- tbl(pool, "p_variable_domain") |> filter(Variable.Name == pvarn) |> pull(pvardesc)
-        ret <- p_variable_domain |> filter(Variable.Name == pvarn) |> pull(pvardesc)
-        ret[1]
-    })
-
-    output$pvariable_category <- renderText({
-      pvarn <- input$pvarname
-      #ret <- tbl(pool, "p_variable_domain") |> filter(Variable.Name == pvarn) |> pull(pcategory)
-      ret <- p_variable_domain |> filter(Variable.Name == pvarn) |> pull(pcategory)
-      ret[1]
-    })
-
-    output$evariable_description <- renderText({
-        evarn <- input$evarname
-        #ret <- tbl(pool, "e_variable_domain") |> filter(Variable.Name == evarn) |> pull(evardesc)
-        ret <- e_variable_domain |> filter(Variable.Name == evarn) |> pull(evardesc)
-        ret[1]
-    })
-
-    output$evariable_category <- renderText({
-      evarn <- input$evarname
-      #ret <- tbl(pool, "e_variable_domain") |> filter(Variable.Name == evarn) |> pull(ecategory)
-      ret <- e_variable_domain |> filter(Variable.Name == evarn) |> pull(ecategory)
-      ret[1]
-    })
-
-    output$pvariable_subcategory <- renderText({
-      pvarn <- input$pvarname
-      ret <- p_variables |> filter(pvarname == pvarn) |> pull(cat_subcat)
-      ret[1]
-    })
-
-    output$evariable_subcategory <- renderText({
-      evarn <- input$evarname
-      ret <- e_variables |> filter(evarname == evarn) |> pull(cat_subcat)
-      ret[1]
-    })
-
-    output$by_exposure_volcano_plot <- renderPlot({
-        evarn <- input$evarname
-        ecat <- e_variables |> filter(evarname == evarn) |> pull(ecategory)
-        #to_plot <- tbl(pool, "adjusted_meta_2") |> filter(evarname == evarn) |> select(estimate, p.value, sig_levels) |> collect()
-        to_plot <- adjusted_meta_2 |> filter(evarname == evarn) |> select(estimate, p.value, sig_levels) #|> collect()
-        to_plot <- to_plot |> mutate(p.value = ifelse(p.value < 1e-20, 1e-20, p.value))
-        #bg <- tbl(pool, "adjusted_meta_2") |> filter(ecategory == ecat) |> select(estimate, p.value, sig_levels) |> collect()
-        bg <- adjusted_meta_2 |> filter(ecategory == ecat) |> select(estimate, p.value, sig_levels) #|> collect()
-        bg <- bg |> mutate(p.value = ifelse(p.value < 1e-20, 1e-20, p.value))
-        plot_volcano(to_plot, bg)
-    })
-
-    output$by_exposure_r2_plot <- renderPlot({
-      evarn <- input$evarname
-      #to_plot <- tbl(pool, "adjusted_meta_2") |> filter(evarname==evarn) |> distinct(pair_id,.keep_all=TRUE) |> transmute(rsq_adjusted_base_diff,rsq_adjusted_diff=NA_real_,sig_levels=pair_sig_levels) |> collect()
-      to_plot <- adjusted_meta_2 |> filter(evarname==evarn) |> distinct(pair_id,.keep_all=TRUE) |> transmute(rsq_adjusted_base_diff,rsq_adjusted_diff=NA_real_,sig_levels=pair_sig_levels) #|> collect()
-      to_plot <- to_plot |> rename(r2_adjusted_vs_base=rsq_adjusted_base_diff, r2_adjusted_vs_unadjusted=rsq_adjusted_diff)
-      plot_adjusted_r2_cdf(to_plot)
-    })
-
-
-    output$by_exposure_table <- renderReactable({
-      reactable_summary_stats(adjusted_meta_2 |> filter(evarname == input$evarname))
-    })
-
-
-    output$by_exposure_table_download <- downloadHandler(
-      ## to implement
-      filename = function() {
-        evarn <- input$evarname
-        paste("by_expo-", evarn, '-', Sys.Date(), ".csv", sep="")
-      },
-      content = function(file) {
-        evarn <- input$evarname
-        #to_react <- tbl(pool, "adjusted_meta_2") |> filter(evarname == evarn) |> reactable_tibble()
-        to_react <- adjusted_meta_2 |> filter(evarname == evarn) |> reactable_tibble()
-        write_summary_csv(x=to_react, file)
-      }
-    )
-
-    output$by_exposure_estimate_plot <- renderPlot({
-      evarn <- input$evarname
-      #to_plot <- tbl(pool, "expos_wide") |> filter(evarname == evarn) |> select(estimate_2,estimate_1) |> rename(estimate=estimate_2, estimate_unadjusted=estimate_1) |> collect()
-      to_plot <- expos_wide |> filter(evarname == evarn) |> select(estimate_2,estimate_1) |> rename(estimate=estimate_2, estimate_unadjusted=estimate_1) #|> collect()
-      plot_estimates(to_plot)
-    })
-
-    output$by_exposure_context_plot <- renderPlot({
-      evarn <- input$evarname
-      #m <- tbl(pool, "adjusted_meta_2") |> filter(pval_BY < 0.05) |> filter(ecategory != 'allergy')
-      m <- adjusted_meta_2 |> filter(pval_BY < 0.05) |> filter(ecategory != 'allergy')
-      validate(need(any(m$evarname == evarn), "No coefficients with BY q < 0.05 for this exposure."))
-      e_estimate <- m |> filter(evarname == evarn) |> select(estimate,sig_levels) #|> collect()
-      vardesc <- e_variables |> filter(evarname == evarn)  |> pull(evardesc)
-      vardesc <- vardesc[1]
-      other_estimates <- m |> filter(evarname != evarn) |> select(ecategory, esubcategory,estimate, sig_levels) |> collect()
-      other_estimates <- other_estimates |> mutate(cat_subcat=ifelse(!is.na(esubcategory), paste(ecategory, esubcategory, sep="-"), ecategory ))
-      other_estimates <- other_estimates |> select(-c(ecategory, esubcategory))
-      to_plot <- e_estimate |> mutate(cat_subcat=vardesc) |> rbind(other_estimates)
-      to_plot <- to_plot |> mutate(col=ifelse(cat_subcat == vardesc, 'red', 'black'))
-      to_plot <- to_plot |> mutate(cat_subcat=fct_relevel(cat_subcat, vardesc, after = 0 ))
-      p <- ggplot(to_plot, aes(y=cat_subcat, x=estimate, fill=col))
-      p <- p + geom_density_ridges(scale = 2.1, alpha=.85, color="#78909A", linewidth=.3) + scale_x_continuous()
-      p <- p + study_theme() + ylab("") + xlab("Standardized coefficient β") + study_context_fill()
-      p <- p + theme(legend.position = "none")
-      p
-    })
-
+      filename = function() paste0(input$cohort, "-by_pheno-", input$pvarname, "-", Sys.Date(), ".csv"),
+      content = function(file) write_summary_csv(reactable_tibble(P_rows()), file))
     output$exposure_corr_table <- renderReactable({
-      to_react <- exposure_correlation |> filter(x==input$pvarname) |>
-        left_join(p_variables,by=c("y"="pvarname")) |>
-        select(Phenotype=pvardesc,Category=pcategory,Correlation=r,Shared=n_shared)
-      reactable(to_react |> arrange(desc(Correlation)), searchable=TRUE,
-        columns=list(Correlation=colDef(format=colFormat(digits=3))))
+      d <- D(); req(input$pvarname %in% d$pvars$pvarname)
+      x <- d$psim |> filter(x == input$pvarname) |> left_join(d$pvars, by=c("y"="pvarname")) |>
+        select(Phenotype=pvardesc, Category=pcategory, Correlation=r, Shared=n_shared) |> arrange(desc(Correlation))
+      reactable(x, searchable=TRUE, columns=list(Correlation=colDef(format=colFormat(digits=3))))
     })
 
+    ## exposure
+    output$evariable_description <- renderText({ d <- D(); d$evars$evardesc[d$evars$evarname == input$evarname][1] })
+    output$evariable_subcategory <- renderText({ d <- D(); d$evars$ecategory[d$evars$evarname == input$evarname][1] })
+    output$by_exposure_volcano_plot <- renderPlot({
+      rows <- E_rows()
+      bg <- D()$assoc |> filter(ecategory == rows$ecategory[1]) |> select(estimate, p.value)
+      plot_volcano(cap_p(rows), cap_p(bg))
+    })
+    output$by_exposure_r2_plot <- renderPlot(r2_plot(E_rows()))
+    output$by_exposure_estimate_plot <- renderPlot(plot_estimates(E_rows(), info()))
+    output$by_exposure_context_plot <- renderPlot({
+      rows <- E_rows() |> filter(q < 0.05)
+      validate(need(nrow(rows) > 0, "No coefficients with BY q < 0.05 for this exposure."))
+      desc <- paste0("Selected exposure (", input$evarname, ")")
+      other <- BY_rows() |> filter(evarname != input$evarname) |> transmute(cat_subcat=ecategory, estimate)
+      plot_context(bind_rows(rows |> transmute(cat_subcat=desc, estimate), other), desc)
+    })
+    output$by_exposure_table <- renderReactable(reactable_summary_stats(E_rows()))
+    output$by_exposure_table_download <- downloadHandler(
+      filename = function() paste0(input$cohort, "-by_expo-", input$evarname, "-", Sys.Date(), ".csv"),
+      content = function(file) write_summary_csv(reactable_tibble(E_rows()), file))
     output$phenotype_corr_table <- renderReactable({
-      own <- profile_rows |> filter(exposure_id==input$evarname)
-      to_react <- phenotype_correlation |> filter(x %in% own$profile_id) |>
-        left_join(profile_rows |> select(y=profile_id,Exposure=label),by="y") |>
-        left_join(own |> select(x=profile_id,Selected=label),by="x") |>
-        select(Exposure,Selected,Correlation=r,Shared=n_shared) |> arrange(desc(Correlation))
-      reactable(to_react,searchable=TRUE,columns=list(Correlation=colDef(format=colFormat(digits=3))))
+      d <- D(); req(input$evarname %in% d$evars$evarname)
+      own <- d$profiles |> filter(evarname == input$evarname)
+      prof <- d$profiles |> left_join(d$evars |> select(evarname, evardesc), by="evarname") |>
+        transmute(profile_id, label=paste0(evardesc, " [", comparison, "]"))
+      x <- d$esim |> filter(x %in% own$profile_id) |>
+        left_join(prof |> rename(y=profile_id, Exposure=label), by="y") |>
+        left_join(own |> transmute(x=profile_id, Selected=comparison), by="x") |>
+        select(Exposure, Selected, Correlation=r, Shared=n_shared) |> arrange(desc(Correlation))
+      reactable(x, searchable=TRUE, columns=list(Correlation=colDef(format=colFormat(digits=3))))
     })
 
-    output$egroup_description <- renderText({
-      input$egroup
-    })
-
-    output$by_exposure_group_volcano_plot <- renderPlot({
-      cat_sub <- input$egroup
-      category_and_sub <- e_category_strs |> filter(cat_subcat == cat_sub)
-      subcategory_str <- category_and_sub |> pull(esubcategory)
-      ecategory_str <- category_and_sub |> pull(ecategory)
-      #to_plot <- tbl(pool, "adjusted_meta_2") |> filter(ecategory == ecategory_str)
-      to_plot <- adjusted_meta_2 |> filter(ecategory == ecategory_str)
-      if(!is.na(subcategory_str)) {
-        to_plot <- to_plot |> filter(esubcategory == subcategory_str)
-      }
-      to_plot <- to_plot |> select(estimate, p.value, sig_levels) #|> collect()
-      to_plot <- to_plot |> mutate(p.value = ifelse(p.value < 1e-20, 1e-20, p.value))
-      plot_volcano(to_plot)
-    })
-
-
-    output$by_exposure_group_table <- renderReactable({
-      reactable_summary_stats(adjusted_meta_2 |> filter(ecategory == input$egroup))
-    })
-
-    output$by_exposure_group_table_download <- downloadHandler(
-      filename = function() {
-        cat_sub <- input$egroup
-        paste("by_expo_group-", cat_sub, '-', Sys.Date(), ".csv", sep="")
-      },
-      content = function(file) {
-        cat_sub <- input$egroup
-        category_and_sub <- e_category_strs |> filter(cat_subcat == cat_sub)
-        subcategory_str <- category_and_sub |> pull(esubcategory)
-        ecategory_str <- category_and_sub |> pull(ecategory)
-        #to_react <- tbl(pool, "adjusted_meta_2") |> filter(ecategory == ecategory_str)
-        to_react <- adjusted_meta_2 |> filter(ecategory == ecategory_str)
-        if(!is.na(subcategory_str)) {
-          to_react <- to_react |> filter(esubcategory == subcategory_str)
-        }
-
-        write_summary_csv(x=to_react |> reactable_tibble(), file)
-      }
-    )
-
-    output$by_exposure_group_r2_plot <- renderPlot({
-      cat_sub <- input$egroup
-      category_and_sub <- e_category_strs |> filter(cat_subcat == cat_sub)
-      subcategory_str <- category_and_sub |> pull(esubcategory)
-      ecategory_str <- category_and_sub |> pull(ecategory)
-      #to_plot <- tbl(pool, "adjusted_meta_2") |> filter(ecategory == ecategory_str)
-      to_plot <- adjusted_meta_2 |> filter(ecategory == ecategory_str)
-      if(!is.na(subcategory_str)) {
-        to_plot <- to_plot |> filter(esubcategory == subcategory_str)
-      }
-      to_plot <- to_plot |> distinct(pair_id,.keep_all=TRUE) |> transmute(rsq_adjusted_base_diff,rsq_adjusted_diff=NA_real_,sig_levels=pair_sig_levels)
-      to_plot <- to_plot |> rename(r2_adjusted_vs_base=rsq_adjusted_base_diff, r2_adjusted_vs_unadjusted=rsq_adjusted_diff)
-      plot_adjusted_r2_cdf(to_plot)
-    })
-
-    output$by_exposure_group_estimate_plot <- renderPlot({
-      cat_sub <- input$egroup
-      category_and_sub <- e_category_strs |> filter(cat_subcat == cat_sub)
-      subcategory_str <- category_and_sub |> pull(esubcategory)
-      ecategory_str <- category_and_sub |> pull(ecategory)
-      #to_plot <- tbl(pool, "expos_wide") |> filter(ecategory == ecategory_str)
-      to_plot <- expos_wide |> filter(ecategory == ecategory_str)
-      if(!is.na(subcategory_str)) {
-        to_plot <- to_plot |> filter(esubcategory == subcategory_str)
-      }
-      to_plot <- to_plot |> select(estimate_2,estimate_1) |> rename(estimate_unadjusted=estimate_1, estimate=estimate_2) |> collect()
-      plot_estimates(to_plot)
-    })
-
+    ## exposure group
+    output$egroup_description <- renderText(input$egroup)
+    output$by_exposure_group_volcano_plot <- renderPlot(plot_volcano(cap_p(G_rows())))
+    output$by_exposure_group_r2_plot <- renderPlot(r2_plot(G_rows()))
+    output$by_exposure_group_estimate_plot <- renderPlot(plot_estimates(G_rows(), info()))
     output$by_exposure_group_context_plot <- renderPlot({
-      cat_sub <- input$egroup
-      #to_plot <- tbl(pool, "adjusted_meta_2") |> filter(pval_BY < 0.05) |> collect() |>
-      #  mutate(cat_subcat=ifelse(!is.na(esubcategory), paste(ecategory, esubcategory, sep="-"), ecategory ))
+      req(input$egroup %in% D()$groups)
+      plot_context(BY_rows() |> transmute(cat_subcat=ecategory, estimate), input$egroup)
+    })
+    output$by_exposure_group_table <- renderReactable(reactable_summary_stats(G_rows()))
+    output$by_exposure_group_table_download <- downloadHandler(
+      filename = function() paste0(input$cohort, "-by_expo_group-", input$egroup, "-", Sys.Date(), ".csv"),
+      content = function(file) write_summary_csv(reactable_tibble(G_rows()), file))
 
-      to_plot <- adjusted_meta_2 |> filter(pval_BY < 0.05)  |>
-        mutate(cat_subcat=ifelse(!is.na(esubcategory), paste(ecategory, esubcategory, sep="-"), ecategory ))
-
-
-      to_plot <- to_plot |> mutate(col=ifelse(cat_subcat == cat_sub, 'red', 'black'))
-      to_plot <- to_plot |> mutate(cat_subcat=fct_relevel(cat_subcat, cat_sub, after = 0 ))
-      p <- ggplot(to_plot, aes(y=cat_subcat, x=estimate, fill=col))
-      p <- p + geom_density_ridges(scale = 2.1, alpha=.85, color="#78909A", linewidth=.3) + scale_x_continuous()
-      p <- p + study_theme() + ylab("") + xlab("Standardized coefficient β") + study_context_fill()
-      p <- p + theme(legend.position = "none")
-      p
-
+    ## catalogs
+    output$e_catalog_table <- renderReactable({
+      reactable(D()$evars |> select(ID=evarname, Category=ecategory, Description=evardesc),
+        filterable = TRUE, searchable = TRUE, pageSizeOptions = c(50, 100, 200), showPageSizeOptions = TRUE)
+    })
+    output$p_catalog_table <- renderReactable({
+      reactable(D()$pvars |> select(ID=pvarname, Category=pcategory, Description=pvardesc),
+        filterable = TRUE, searchable = TRUE, pageSizeOptions = c(50, 100, 200), showPageSizeOptions = TRUE)
     })
 
-  output$e_catalog_table <- renderReactable({
-    #am2 <- tbl(pool, "adjusted_meta_2") |> select(evarname, enewsubcategory, evardesc) |> collect() |> unique()
-    am2 <- adjusted_meta_2 |> select(evarname, enewsubcategory, evardesc) |> unique()
-    reactable(am2 |> rename(ID=evarname, Category=enewsubcategory, Description=evardesc), filterable = TRUE, searchable = TRUE, pageSizeOptions = c(50, 100, 200), showPageSizeOptions = TRUE)
-  })
-
-  output$p_catalog_table <- renderReactable({
-    #am2 <- tbl(pool, "adjusted_meta_2") |> select(pvarname, pnewsubcategory, pvardesc) |> collect() |> unique()
-    am2 <- adjusted_meta_2 |> select(pvarname, pnewsubcategory, pvardesc) |> unique()
-    reactable(am2 |> rename(ID=pvarname, Category=pnewsubcategory, Description=pvardesc), filterable = TRUE, searchable = TRUE, pageSizeOptions = c(50, 100, 200), showPageSizeOptions = TRUE)
-  })
-
-  output$figure_preview <- renderUI({
-    req(input$figure)
-    f <- figure_files[as.integer(input$figure),]
-    href <- paste0("research/", f$file, "?v=", substr(f$sha256, 1, 16))
-    label <- if (grepl("\\.pdf$", f$source_file, ignore.case=TRUE)) "Download PDF" else "Download PNG"
-    tagList(p(a(label, href=href, download=f$source_file), " · ", a("Open full resolution", href=href, target="_blank")),
-      a(href=href, target="_blank", img(`data-atlas-src`=paste0("research/", f$preview, "?v=", substr(f$preview_sha256, 1, 16)), alt=f$title, style="max-width:100%;height:auto;")),
-      lapply(f$legend[[1]], p))
-  })
-  # Publication table server begin
-  output$publication_table_preview <- renderUI({
-    req(input$publication_table)
-    t <- table_files[as.integer(input$publication_table),]
-    tagList(p(a("Download Excel", href=paste0("research/", t$file, "?v=", substr(t$sha256, 1, 16)), download=t$source_file), " · ",
-      a("Open table preview", href=paste0("research/index.html?v=c8966348f0f88fc7#", t$id), target="_blank")),
-      tags$iframe(`data-atlas-src`=paste0("research/index.html?embedded=1&v=c8966348f0f88fc7#", t$id), title=t$label,
-        style="width:100%;height:800px;border:0;", loading="lazy"))
-  })
-  # Publication table server end
-  output$joint_table <- renderReactable({
-    x <- readr::read_csv("data/joint.csv",show_col_types=FALSE)
-    reactable(x,searchable=TRUE,defaultSorted=list(delta_r2="desc"),
-      defaultColDef=colDef(format=colFormat(digits=4)))
-  })
-
+    ## downloads
+    output$figure_preview <- renderUI({
+      req(input$figure)
+      f <- figure_files[as.integer(input$figure),]
+      href <- paste0("research/", f$file, "?v=", substr(f$sha256, 1, 16))
+      label <- if (grepl("\\.pdf$", f$source_file, ignore.case=TRUE)) "Download PDF" else "Download PNG"
+      tagList(p(a(label, href=href, download=f$source_file), " · ", a("Open full resolution", href=href, target="_blank")),
+        a(href=href, target="_blank", img(`data-atlas-src`=paste0("research/", f$preview, "?v=", substr(f$preview_sha256, 1, 16)), alt=f$title, style="max-width:100%;height:auto;")))
+    })
+    output$publication_table_preview <- renderUI({
+      req(input$publication_table)
+      t <- table_files[as.integer(input$publication_table),]
+      tagList(p(a("Download Excel", href=paste0("research/", t$file, "?v=", substr(t$sha256, 1, 16)), download=t$source_file), " · ",
+        a("Open table preview", href=paste0("research/index.html#", t$id), target="_blank")),
+        tags$iframe(`data-atlas-src`=paste0("research/index.html?embedded=1#", t$id), title=t$label,
+          style="width:100%;height:800px;border:0;", loading="lazy"))
+    })
 }
 
 shinyApp(ui, server)
-
-
-

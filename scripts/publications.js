@@ -107,7 +107,7 @@
       if (node.hash === `#${item.id}`) node.setAttribute('aria-current', 'page');
       else node.removeAttribute('aria-current');
     });
-    document.title = `${item.label} · KNHANES Atlas`;
+    document.title = `${item.label} · Exposome–Phenome Atlas`;
     title.textContent = `${item.label}. ${item.title}`;
     main.classList.toggle('table-view', item.kind === 'table');
     main.setAttribute('aria-busy', 'true');
