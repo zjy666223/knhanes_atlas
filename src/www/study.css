@@ -21,3 +21,28 @@ img{max-width:100%}
 table.cohort-summary{border-collapse:collapse;margin:8px 0 18px;font-size:14px}
 table.cohort-summary th,table.cohort-summary td{border-bottom:1px solid #D9E5E9;padding:5px 10px;text-align:right}
 table.cohort-summary th:first-child,table.cohort-summary td:first-child,table.cohort-summary td:nth-child(2),table.cohort-summary td:nth-child(3){text-align:left}
+/* Interactive plots */
+.shiny-plot-output{position:relative}
+.atlas-tip{position:absolute;z-index:20;display:none;pointer-events:none;max-width:340px;padding:10px 12px;background:rgba(255,255,255,.97);
+  border:1px solid #D5DCE3;border-radius:8px;box-shadow:0 6px 22px rgba(31,45,58,.16);font-size:12.5px;line-height:1.4;color:#1F2D3A}
+.atlas-tip .tt-title{font-weight:700;font-size:13.5px;margin-bottom:2px}
+.atlas-tip .tt-sub{color:#5B6875}
+.atlas-tip .tt-contrast{color:#5B6875;font-style:italic;margin-bottom:6px}
+.atlas-tip table{width:100%;border-collapse:collapse}
+.atlas-tip td{padding:1px 0;vertical-align:top}
+.atlas-tip td:first-child{color:#5B6875;padding-right:12px;white-space:nowrap}
+.atlas-tip .tt-sig{display:inline-block;margin-top:6px;padding:1px 8px;border-radius:10px;font-size:11.5px;font-weight:600;background:#EEF1F4;color:#5B6875}
+.atlas-tip .tt-sig.sig-2,.sig-badge.by{background:#E3EFF8;color:#2F7EB5}
+.atlas-tip .tt-sig.sig-3,.sig-badge.bonf{background:#FCE7E3;color:#C4402B}
+.atlas-tip .tt-action{margin-top:6px;color:#2F7EB5;font-size:11.5px}
+.plot-hint{margin:10px 0 0;color:#5B6875;font-size:13px}
+.plot-note{color:#5B6875;font-size:13px;margin-top:6px}
+.tab-content{padding-top:6px}
+.sig-badge{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;font-weight:600;background:#EEF1F4;color:#5B6875;white-space:nowrap}
+.stat-cards{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
+.stat-card{background:#fff;border:1px solid #E1E6EB;border-radius:8px;padding:8px 10px}
+.stat-card .stat-value{font-size:20px;font-weight:700;color:#1F2D3A;line-height:1.2}
+.stat-card .stat-label{font-size:12px;color:#5B6875}
+.stat-card.by .stat-value{color:#2F7EB5}
+.stat-card.bonf .stat-value{color:#E0533D}
+.shiny-plot-output[style*="height:auto"]{min-height:360px}

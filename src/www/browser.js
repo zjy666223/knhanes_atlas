@@ -61,6 +61,39 @@
     }
   });
   document.addEventListener('DOMContentLoaded', () => {
+    // Hover cards for interactive plots; positions arrive in CSS pixels of the plot image.
+    const tipFor = host => {
+      let tip = host.querySelector(':scope > .atlas-tip');
+      if (!tip) { tip = document.createElement('div'); tip.className = 'atlas-tip'; host.append(tip); }
+      return tip;
+    };
+    const installTips = () => {
+      if (!window.Shiny?.addCustomMessageHandler || window.atlasTipsReady) return;
+      window.atlasTipsReady = true;
+      window.Shiny.addCustomMessageHandler('atlas_tip', message => {
+        const host = document.getElementById(message.id);
+        if (!host) return;
+        const tip = tipFor(host);
+        if (!message.html) { tip.style.display = 'none'; host.style.cursor = ''; return; }
+        tip.innerHTML = message.html;
+        tip.style.display = 'block';
+        host.style.cursor = 'pointer';
+        const pad = 14;
+        let left = message.left + pad;
+        if (left + tip.offsetWidth > host.clientWidth) left = Math.max(0, message.left - tip.offsetWidth - pad);
+        let top = message.top - 10;
+        if (top + tip.offsetHeight > host.clientHeight) top = Math.max(0, host.clientHeight - tip.offsetHeight);
+        tip.style.left = `${left}px`;
+        tip.style.top = `${top}px`;
+      });
+      window.Shiny.addCustomMessageHandler('atlas_scroll_top', message => window.scrollTo({top: 0, behavior: 'smooth'}));
+    };
+    if (window.jQuery) window.jQuery(document).on('shiny:connected', installTips);
+    installTips();
+    document.addEventListener('mouseleave', event => {
+      const host = event.target.closest?.('.shiny-plot-output');
+      if (host && event.target === host) { const tip = host.querySelector(':scope > .atlas-tip'); if (tip) tip.style.display = 'none'; host.style.cursor = ''; }
+    }, true);
     new MutationObserver(resolveAssets).observe(document.body, {childList: true, subtree: true});
     if (window.jQuery) window.jQuery(document).on('shiny:connected', connect);
     connect();

@@ -52,8 +52,8 @@
     "phenotypes": 95,
     "pair_BY": 7824,
     "pair_bonferroni": 3270,
-    "has_r2": false,
+    "has_r2": true,
     "has_globe": false,
-    "version": "dc4ab937b9ff759d"
+    "version": "1cee724121dd1503"
   }
 ]

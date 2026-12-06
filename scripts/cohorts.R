@@ -225,8 +225,13 @@ ec[, comparison := fcase(term %in% c('sin','cos'), paste0('Circular term (', ter
   grepl('^level', term), paste0(contrast_label, ' vs ', reference_label),
   contrast_label %in% names(xmap), xmap[contrast_label],
   nzchar(reference_label), paste0(contrast_label, ' vs ', reference_label), default=contrast_label)]
+er2 <- rd(P('ELISA纵向/05_单暴露及多暴露联合解释方差/02_中间文件/02_单暴露结果.csv.gz'),
+  select=c('pair_id','exposure_id','phenotype_id','delta_r2'))
+stopifnot(nrow(er2) == nrow(eq), !anyDuplicated(er2$pair_id))
+ec <- merge(ec, er2[, .(pair_id, evarname=exposure_id, pvarname=phenotype_id, r2=delta_r2)], by=c('pair_id','evarname','pvarname'), all.x=TRUE)
+stopifnot(!anyNA(ec$r2))
 assoc <- ec[, .(pair_id, evarname, pvarname, comparison, estimate=beta, ci_low, ci_high, p.value=p,
-  q=pair_q, bonferroni_p=pair_bonferroni_p, pair_q, pair_bonferroni_p, n, n_years=NA_integer_, r2=NA_real_, estimate_alt)]
+  q=pair_q, bonferroni_p=pair_bonferroni_p, pair_q, pair_bonferroni_p, n, n_years=NA_integer_, r2, estimate_alt)]
 el <- P('ELISA纵向/04_多重检验校正/02_中间文件/10_汇总表')
 evars <- rd(file.path(el, '暴露汇总.csv.gz'), select=c('variable_id','label','domain'))[, .(evarname=variable_id, evardesc=label, ecategory=domain)]
 pvars <- rd(file.path(el, '表型汇总.csv.gz'), select=c('variable_id','label','domain'))[, .(pvarname=variable_id, pvardesc=label, pcategory=domain)]
