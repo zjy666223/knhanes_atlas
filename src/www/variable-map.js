@@ -163,7 +163,7 @@
     const legend = el.querySelector('.vm-legend');
     const cohort = () => data.cohorts.find(c => c.id === state.cohort);
     const bySize = (a, b) => b.n - a.n || a.name.localeCompare(b.name);
-    const nested = () => state.kind === 'exposures' && cohort().exposures.every(g => g.super);
+    const nested = () => cohort()[state.kind].every(g => g.super);
     const vtype = () => state.kind === 'exposures' ? 'exposure' : 'phenotype';
     // Blocks: Science domains holding their groups (exposures), or one block of all groups (phenotypes).
     // Each group gets its color here, so the treemap, list and legend always agree.
@@ -280,7 +280,7 @@
         const max = Math.max(...shown.flatMap(b => b.groups.map(g => g.n)));
         crumb.innerHTML = state.domain
           ? `<button type="button" class="vm-link" data-back>← All domains</button><strong><span class="dot" style="background:${shown[0].hue}"></span>${esc(state.domain)}</strong><span class="muted">${shown[0].groups.length} groups</span>`
-          : `<strong>${allGroups().length} groups</strong>${nested() ? `<span class="muted">in ${bs.length} Science exposome domains</span>` : ''}`;
+          : `<strong>${allGroups().length} groups</strong>${nested() ? `<span class="muted">in ${bs.length} Science domains</span>` : ''}`;
         list.innerHTML = shown.map(b => (b.name && !state.domain ? `<li class="vm-dh" data-domain-name="${esc(b.name)}"><span><span class="dot" style="background:${b.hue}"></span>${esc(b.name)}</span><span class="cnt">${fmt(b.n)}</span></li>` : '') +
           b.groups.map(g => groupRow(g, max)).join('')).join('');
       }
@@ -288,7 +288,7 @@
     function drawLegend() {
       if (!nested()) { legend.innerHTML = ''; legend.hidden = true; return; }
       legend.hidden = false;
-      legend.innerHTML = `<span class="muted">Science exposome domains</span>` + blocks().map(b =>
+      legend.innerHTML = `<span class="muted">Science domains</span>` + blocks().map(b =>
         `<button type="button" data-legend="${esc(b.name)}" aria-pressed="${state.domain === b.name}"><span class="dot" style="background:${b.hue}"></span>${esc(b.name)} <span class="muted">${fmt(b.n)}</span></button>`).join('');
     }
     function render() {

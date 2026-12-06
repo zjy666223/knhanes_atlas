@@ -1,0 +1,96 @@
+id	name	science	group
+p_adla	五项ADL困难数	生物响应	Daily activity limitations
+p_adlfive	五项ADL替代定义	生物响应	Daily activity limitations
+p_adltot6	六项ADL困难数	生物响应	Daily activity limitations
+p_adlwa	Wallace三项ADL数	生物响应	Daily activity limitations
+p_autondx3	CASP自主三项	生物响应	Mental health
+p_autondx5	CASP自主五项	生物响应	Mental health
+p_bmi	实测BMI	生物响应	Anthropometry
+p_casp12	CASP12项总分	生物响应	Mental health
+p_casp12a	CASP12项替代总分	生物响应	Mental health
+p_casp19	CASP19项总分	生物响应	Mental health
+p_cesd	CESD8抑郁总分	生物响应	Mental health
+p_chr10sec	十次起坐时间	生物响应	Physical performance
+p_chr5sec	五次起坐时间	生物响应	Physical performance
+p_chrnum	完成起坐次数	生物响应	Physical performance
+p_chronic7	七种慢性病数量	生物响应	Disease burden
+p_cntrlndx5	CASP控制五项	生物响应	Mental health
+p_cntrlndx6	CASP控制六项	生物响应	Mental health
+p_crp	C反应蛋白	生物响应	Blood & inflammation
+p_dbp	舒张压	生物响应	Blood pressure & pulse
+p_dlrc	延迟词语回忆	生物响应	Cognition
+p_ferritin	铁蛋白	生物响应	Iron status
+p_fibrinogen	纤维蛋白原	生物响应	Blood & inflammation
+p_gait_speed	通常步行速度	生物响应	Physical performance
+p_glucose	空腹血糖	内部化学环境	Blood glucose
+p_grip_dominant	优势手握力	生物响应	Physical performance
+p_grip_left	左手握力	生物响应	Physical performance
+p_grip_max	最大握力	生物响应	Physical performance
+p_grip_right	右手握力	生物响应	Physical performance
+p_haemoglobin	血红蛋白	生物响应	Blood & inflammation
+p_hba1c	糖化血红蛋白	生物响应	Glycemic indices
+p_hdl	HDL胆固醇	内部化学环境	Lipids
+p_height	实测身高	生物响应	Anthropometry
+p_iadla	三项IADL困难数	生物响应	Daily activity limitations
+p_iadlfour	四项IADL困难数	生物响应	Daily activity limitations
+p_iadltot1_e	七项IADL困难数	生物响应	Daily activity limitations
+p_iadltot2_e	九项IADL困难数	生物响应	Daily activity limitations
+p_iadlza	五项IADL困难数	生物响应	Daily activity limitations
+p_ifs_memtotb	IFS记忆简版指数	生物响应	Cognition
+p_igf1	胰岛素样生长因子1	内部化学环境	Hormones
+p_imrc	即时词语回忆	生物响应	Cognition
+p_ldl	LDL胆固醇	内部化学环境	Lipids
+p_leg_closed	闭眼单腿站立时间	生物响应	Physical performance
+p_leg_open	睁眼单腿站立时间	生物响应	Physical performance
+p_lnlys	四项孤独量表均分	生物响应	Mental health
+p_lnlys3	三项孤独量表均分	生物响应	Mental health
+p_lnlys5	五项孤独量表均分	生物响应	Mental health
+p_lsatsc	生活满意度量表均分	生物响应	Mental health
+p_lsatsc3	生活满意度三点均分	生物响应	Mental health
+p_map	平均动脉压	生物响应	Blood pressure & pulse
+p_mch	平均红细胞血红蛋白	生物响应	Blood & inflammation
+p_nagi10	十项移动困难数	生物响应	Daily activity limitations
+p_nagi8	八项移动困难数	生物响应	Daily activity limitations
+p_ncorrect	字母搜索正确数	生物响应	Cognition
+p_nmissed	字母搜索遗漏数	生物响应	Cognition
+p_nonhdl	非HDL胆固醇	内部化学环境	Lipids
+p_nrowclm	字母搜索完成数	生物响应	Cognition
+p_orient	时间定向总分	生物响应	Cognition
+p_plsrndx2	CASP愉悦两项	生物响应	Mental health
+p_plsrndx4	CASP愉悦四项	生物响应	Mental health
+p_pulse	静息心率	生物响应	Blood pressure & pulse
+p_pulse_pressure	脉压	生物响应	Blood pressure & pulse
+p_sbp	收缩压	生物响应	Blood pressure & pulse
+p_slfrlndx2	CASP自我实现两项	生物响应	Mental health
+p_slfrlndx4	CASP自我实现四项	生物响应	Mental health
+p_tc	总胆固醇	内部化学环境	Lipids
+p_tc_hdl	总胆固醇HDL比	内部化学环境	Lipids
+p_tg_hdl	甘油三酯HDL比	内部化学环境	Lipids
+p_tr20	词语回忆总分	生物响应	Cognition
+p_triglycerides	甘油三酯	内部化学环境	Lipids
+p_verbf	动物命名流畅性	生物响应	Cognition
+p_vitamin_d	25羟维生素D	内部化学环境	Nutrient biomarkers
+p_waist	腰围	生物响应	Anthropometry
+p_wbc	白细胞计数	生物响应	Blood & inflammation
+p_weight	实测体重	生物响应	Anthropometry
+p_whtr	腰高比	生物响应	Anthropometry
+p_gad7	GAD7焦虑总分	生物响应	Mental health
+p_cfmeind	记忆功能指数	生物响应	Cognition
+p_fallnum	两年跌倒次数	生物响应	Disease burden
+p_ghq12	GHQ12心理困扰总分	生物响应	Mental health
+p_ifs_execnn	IFS执行功能指数	生物响应	Cognition
+p_ifs_nright	IFS数算答对数	生物响应	Cognition
+p_numer_e	数算测验得分	生物响应	Cognition
+p_cfaccur	字母搜索准确率	生物响应	Cognition
+p_cfexind	执行功能指数	生物响应	Cognition
+p_cfind	综合认知指数	生物响应	Cognition
+p_fev1_fvc_old	同次吹气FEV1/FVC	生物响应	Lung function
+p_fev1_old	第一秒用力呼气量（旧仪器）	生物响应	Lung function
+p_fvc_old	用力肺活量（旧仪器）	生物响应	Lung function
+p_hip	臀围	生物响应	Anthropometry
+p_pef_old	呼气峰流量（旧仪器）	生物响应	Lung function
+p_sitting_height	实测坐高	生物响应	Anthropometry
+p_whr	腰臀比	生物响应	Anthropometry
+p_fev1_modern	第一秒用力呼气量（新仪器）	生物响应	Lung function
+p_fvc_modern	用力肺活量（新仪器）	生物响应	Lung function
+p_series_common3	数列公共三题答对数	生物响应	Cognition

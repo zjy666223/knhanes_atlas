@@ -56,29 +56,6 @@ category_en <- c(
   '认知'='Cognition', '铁代谢'='Iron metabolism', '听觉功能'='Hearing', '睡眠生理'='Sleep physiology',
   # top-level domains used when no subdomain is recorded
   '社会'='Social', '生活方式'='Lifestyle', '物理化学环境'='Physical and chemical environment', '生态系统'='Ecosystem', '生物响应'='Biological response')
-category_en <- c(category_en,
-  # CHARLS Science subdomains (exposure groups)
-  '感知空气环境'='Perceived air environment', '物理化学/环境生物接触'='Physical, chemical and biological environmental contact',
-  '居住与社区建成环境'='Residential and community built environment', '居住建筑与基础设施'='Housing structure and infrastructure',
-  '社区人口与设施可及性'='Community population and facility access', '主动烟草行为'='Active tobacco use',
-  '作息与睡眠行为'='Daily routine and sleep', '健康与医疗行为'='Health and medical behaviours',
-  '劳动时间与作息'='Working hours and routine', '医疗服务利用'='Health service use',
-  '医疗预防与治疗行为'='Medical prevention and treatment behaviours', '数字设备使用'='Digital device use',
-  '治疗与辅助器具使用'='Treatment and assistive device use', '疫情防护行为'='Pandemic protective behaviours',
-  '预防检查行为'='Preventive check-up behaviour', '饮酒行为'='Drinking behaviour', '饮食与营养摄入'='Diet and nutrient intake',
-  '主观生存预期'='Subjective life expectancy', '亲友感染背景'='Infection among relatives and friends',
-  '亲属健康背景'="Relatives' health history", '既往健康经历'='Past health experience',
-  '社区群体健康负担'='Community health burden', '代际资源交换'='Intergenerational resource exchange',
-  '住房财富与产权'='Housing wealth and ownership', '健康素养与医疗指导'='Health literacy and medical guidance',
-  '劳动保障'='Labour protection', '医疗可及性与照护资源'='Health care access and care resources',
-  '家庭社会历史'='Family social history', '家庭组成与关系'='Family composition and relationships',
-  '家庭迁移与居住经历'='Family migration and residential history',
-  '就业职业经历与养老制度'='Employment, occupation and pension schemes',
-  '感知家庭关系质量'='Perceived family relationship quality', '教育与社会经历'='Education and social experience',
-  '照护资源与支持'='Care resources and support', '疫情社会与服务环境'='Pandemic social and service environment',
-  '社会参与与网络'='Social participation and networks', '社区健康管理服务'='Community health management services',
-  '社区制度与社会经济背景'='Community institutions and socioeconomic context',
-  '经济资源/产权/社会保障'='Economic resources, property and social security')
 stopifnot(!anyDuplicated(names(category_en)))
 # Exposome domains of Vermeulen et al., Science 2020 (names as in the KNHANES atlas).
 science_en <- c('社会'='Social', '生活方式'='Lifestyle', '生态系统'='Ecosystems', '物理化学环境'='Physical\u2013chemical',

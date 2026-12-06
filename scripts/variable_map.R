@@ -5,6 +5,7 @@ cohorts <- jsonlite::fromJSON(file.path(root, 'src/data/cohorts.json'))
 groups <- function(id, label, group, super=NULL) {
   d <- data.frame(id=id, label=label, group=group, super=if (is.null(super)) '' else super)
   d <- d[order(d$group, d$label), ]
+  stopifnot(all(tapply(d$super, d$group, function(x) length(unique(x))) == 1))
   lapply(split(d, factor(d$group, levels=unique(d$group))), function(g)
     list(name=g$group[1], super=g$super[1], vars=unname(Map(c, g$id, g$label))))
 }
@@ -12,10 +13,10 @@ out <- lapply(seq_len(nrow(cohorts)), function(i) {
   x <- readRDS(file.path(root, 'site/data/cohorts', paste0(cohorts$id[i], '.rds')))
   e <- x$evars; p <- x$pvars
   stopifnot(nrow(e) == cohorts$exposures[i], nrow(p) == cohorts$phenotypes[i],
-    !anyNA(e$ecategory), !anyNA(p$pcategory), !anyDuplicated(e$evarname), !anyDuplicated(p$pvarname))
+    !anyNA(e$ecategory), !anyNA(p$pcategory), !anyNA(e$esuper), !anyNA(p$psuper), !anyDuplicated(e$evarname), !anyDuplicated(p$pvarname))
   list(id=cohorts$id[i], name=cohorts$name[i],
     exposures=unname(groups(e$evarname, e$evardesc, e$ecategory, e$esuper)),
-    phenotypes=unname(groups(p$pvarname, p$pvardesc, p$pcategory)))
+    phenotypes=unname(groups(p$pvarname, p$pvardesc, p$pcategory, p$psuper)))
 })
 path <- file.path(root, 'site/data/variable_map.json')
 jsonlite::write_json(list(cohorts=out), path, auto_unbox=TRUE)

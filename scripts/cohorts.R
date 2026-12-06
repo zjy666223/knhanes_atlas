@@ -21,6 +21,8 @@ load_map <- function(...) {
   stopifnot(all(lengths(p) == 2))
   setNames(vapply(p, `[`, '', 2), vapply(p, `[`, '', 1))
 }
+# Group tables aligning CHARLS and ELSA with the KNHANES Science scheme (written by scripts/regroup.py).
+groups_tsv <- function(f) fread(file.path(root, 'scripts/labels', f), encoding='UTF-8', sep='\t')
 has_cjk <- function(x) grepl('[　-〿㐀-鿿＀-￯]', x, perl=TRUE)
 # CHARLS category labels were stored as GBK bytes read as Latin-1.
 demojibake <- function(x) {
@@ -154,6 +156,9 @@ tmp <- tempfile(fileext='.xlsx'); stopifnot(file.copy(P('analysis_2/Supplementar
 s2 <- as.data.table(read_excel(tmp, 'Table S2')); s3 <- as.data.table(read_excel(tmp, 'Table S3'))
 evars <- s2[, .(evarname, evardesc, ecategory=enewsubcategory, esuper=super_ecat_name)]
 pvars <- s3[, .(pvarname, pvardesc, pcategory)]
+k_internal <- c('Lipids', 'Glucose & insulin', 'Hormones', 'Iron & folate', 'Kidney chemistry')
+stopifnot(all(k_internal %in% pvars$pcategory))
+pvars[, psuper := fifelse(pcategory %in% k_internal, 'Internal chemical environment', 'Biological exposure and response')]
 stopifnot(all(assoc$evarname %in% evars$evarname), all(assoc$pvarname %in% pvars$pvarname))
 cor_all <- as.data.table(readRDS(P('analysis_2/05_暴露相关性分析/相关中间文件/05_全局结果.rds'))$correlations)
 edges <- cor_all[status == 'ok' & abs(r) > 0.25 & p_bonferroni < 0.05,
@@ -203,9 +208,17 @@ fix <- as.data.table(jsonlite::fromJSON(file.path(cl, '08_科学终核.json'))$c
 sci[fix, on='id', `:=`(science_top_category=i.new_top, science_subdomain=i.new_subdomain)]
 evars <- evars[evarname %in% assoc$evarname]
 stopifnot(!anyDuplicated(sci$id), all(evars$evarname %in% sci$id))
-sci <- sci[id %in% evars$evarname][, `:=`(sub_en=to_en(science_subdomain), top_en=to_science(science_top_category))]
-evars[sci, on=.(evarname=id), `:=`(ecategory=i.sub_en, esuper=i.top_en)]
+# Subdomains are merged into KNHANES-style groups; working hours move from Lifestyle to Social.
+cg <- groups_tsv('charls_exposure_groups.tsv')
+sci <- merge(sci[id %in% evars$evarname], cg, by.x='science_subdomain', by.y='subdomain', all.x=TRUE)
+stopifnot(!anyNA(sci$group))
+evars[sci, on=.(evarname=id), `:=`(ecategory=i.group, esuper=to_science(i.science))]
 stopifnot(!anyNA(evars$ecategory), !anyNA(evars$esuper))
+# Phenotypes: Science domain (internal chemical environment or biological response) and organ-system group.
+pvars <- pvars[pvarname %in% assoc$pvarname]
+pg <- groups_tsv('charls_phenotype_groups.tsv')
+stopifnot(setequal(pg$id, pvars$pvarname))
+pvars[pg, on=.(pvarname=id), `:=`(pcategory=i.group, psuper=to_science(i.science))]
 evars[, evardesc := translate(evardesc, load_map('charls_exposures.tsv'), 'CHARLS exposures')]
 pvars[, pvardesc := translate(pvardesc, load_map('charls_phenotypes.tsv'), 'CHARLS phenotypes')]
 stopifnot(all(assoc$evarname %in% evars$evarname), all(assoc$pvarname %in% pvars$pvarname))
@@ -256,8 +269,19 @@ evars[, ecategory := to_en(ecategory)]; pvars[, pcategory := to_en(pcategory)]
 # Science exposome domain of each exposure from the same catalogue.
 sd <- rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','Science分类'))
 setnames(sd, c('id','science'))
-evars[sd, on=.(evarname=id), esuper := to_science(i.science)]
-stopifnot(!anyNA(evars$esuper))
+evars <- evars[evarname %in% assoc$evarname]
+stopifnot(all(evars$evarname %in% sd$id))
+# Subdomains are merged into KNHANES-style groups. Medications, housing facilities, area context and
+# preventive screening take the KNHANES Science domains (Lifestyle, Ecosystems, Ecosystems, Lifestyle).
+sg <- merge(rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','子域')), groups_tsv('elsa_exposure_groups.tsv'),
+  by.x='子域', by.y='subdomain', all.x=TRUE)[id %in% evars$evarname]
+stopifnot(!anyNA(sg$group))
+evars[sg, on=.(evarname=id), `:=`(ecategory=i.group, esuper=to_science(i.science))]
+stopifnot(!anyNA(evars$esuper), !anyNA(evars$ecategory))
+pvars <- pvars[pvarname %in% assoc$pvarname]
+pg <- groups_tsv('elsa_phenotype_groups.tsv')
+stopifnot(setequal(pg$id, pvars$pvarname))
+pvars[pg, on=.(pvarname=id), `:=`(pcategory=i.group, psuper=to_science(i.science))]
 # English exposure labels from the catalogue column 变量 (cut at 80 characters in the source).
 fe <- rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','变量'))
 setnames(fe, c('id','en'))

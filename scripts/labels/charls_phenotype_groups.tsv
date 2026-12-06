@@ -1,0 +1,71 @@
+id	name	science	group
+p_immediate_recall	首次即时词语回忆	生物响应	Cognition
+p_episodic_memory_single	单轮词语情景记忆均分	生物响应	Cognition
+p_time_orientation	时间定向	生物响应	Cognition
+p_delayed_recall_single	延迟词语回忆（单轮程序）	生物响应	Cognition
+p_cognition21_single	综合认知总分（单轮）	生物响应	Cognition
+p_mental_intactness11	精神完整性总分	生物响应	Cognition
+p_serial7	连续减七正确数	生物响应	Cognition
+p_pain15_count	十五共同部位疼痛数	生物响应	Health burden & ageing
+p_iadl_count	工具性日常活动困难数	生物响应	Daily activity limitations & disability
+p_cesd10	抑郁症状CESD10	生物响应	Mental health
+p_multimorbidity14_count	十四类慢病数量	生物响应	Health burden & ageing
+p_adl_count	基本日常活动困难数	生物响应	Daily activity limitations & disability
+p_bun	尿素氮	内部化学环境	Kidney chemistry
+p_mobility9_count	九项活动困难数	生物响应	Daily activity limitations & disability
+p_frailty32	32项衰弱指数（协调版）	生物响应	Health burden & ageing
+s_agricultural_health_absence_days	过去一年农业劳动因健康问题缺工天数	生物响应	Health burden & ageing
+p_disability5_count	五类残疾数量	生物响应	Daily activity limitations & disability
+p_grip_relative	体重标准化握力	生物响应	Physical performance
+p_total_cholesterol	总胆固醇	内部化学环境	Lipids
+p_non_hdl	非HDL胆固醇	内部化学环境	Lipids
+s_employed_sick_leave_days	过去一年受雇工作病假天数	生物响应	Health burden & ageing
+p_health_continuous_coalesce_dcfbe50cc	需就医的跌倒次数	生物响应	Health burden & ageing
+p_hba1c	糖化血红蛋白	生物响应	Glycemic indices
+p_ldl	低密度脂蛋白胆固醇	内部化学环境	Lipids
+p_balance_full_tandem	串联站立时间（30秒截顶）	生物响应	Physical performance
+p_peak_flow	最大呼气峰流速	生物响应	Lung function
+p_object_naming	物品命名得分	生物响应	Cognition
+p_hemoglobin	血红蛋白	生物响应	Blood & inflammation
+p_wbc	白细胞计数	生物响应	Blood & inflammation
+p_chair_stand_time	五次坐站时间	生物响应	Physical performance
+p_creatinine	肌酐	内部化学环境	Kidney chemistry
+p_place_orientation	空间定向得分	生物响应	Cognition
+p_grip_left	左手最大握力	生物响应	Physical performance
+p_tg_hdl_ratio	甘油三酯HDL比	内部化学环境	Lipids
+p_knee_height	膝高	生物响应	Anthropometry
+p_balance_semi_tandem	半串联站立保持时间	生物响应	Physical performance
+p_gait_speed	通常步行速度	生物响应	Physical performance
+p_platelets	血小板计数	生物响应	Blood & inflammation
+p_pulse	静息脉率	生物响应	Blood pressure & pulse
+p_hdl	高密度脂蛋白胆固醇	内部化学环境	Lipids
+p_triglycerides	甘油三酯	内部化学环境	Lipids
+p_tc_hdl_ratio	总胆固醇HDL比	内部化学环境	Lipids
+p_grip_right	右手最大握力	生物响应	Physical performance
+p_bmi	体质指数BMI	生物响应	Anthropometry
+p_glucose	血糖	内部化学环境	Blood glucose
+p_arm_length	上臂长度	生物响应	Anthropometry
+p_mean_arterial_pressure	估计平均动脉压	生物响应	Blood pressure & pulse
+p_height	身高	生物响应	Anthropometry
+p_three_word_delayed	延迟三词回忆	生物响应	Cognition
+p_proxy_decline_signs	代理认知下降征象数	生物响应	Cognition
+p_waist	腰围	生物响应	Anthropometry
+p_grip	最大握力	生物响应	Physical performance
+p_dbp	舒张压	生物响应	Blood pressure & pulse
+p_number_series_start	数列推理起始题得分	生物响应	Cognition
+p_pulse_pressure	脉压	生物响应	Blood pressure & pulse
+p_weight	体重	生物响应	Anthropometry
+p_sbp	收缩压	生物响应	Blood pressure & pulse
+p_waist_height_ratio	腰围身高比	生物响应	Anthropometry
+p_uric_acid	尿酸	内部化学环境	Kidney chemistry
+p_three_command	三步指令得分	生物响应	Cognition
+p_crp	C反应蛋白	生物响应	Blood & inflammation
+p_cystatin_c	胱抑素C	生物响应	Kidney function
+p_mcv	平均红细胞体积	生物响应	Blood & inflammation
+p_delayed_recall_multi	延迟词语回忆（三轮学习）	生物响应	Cognition
+p_three_word_immediate	即时三词回忆	生物响应	Cognition
+p_proxy_iqcode	代理认知变化均分	生物响应	Cognition
+p_hematocrit	红细胞压积	生物响应	Blood & inflammation
+p_kdm_acceleration_internal	KDM年龄加速（基线残差）	生物响应	Health burden & ageing
+p_mmse_total	MMSE认知总分	生物响应	Cognition
+s_selfemployed_sick_leave_days	过去一年自营劳动因病缺工天数	生物响应	Health burden & ageing
