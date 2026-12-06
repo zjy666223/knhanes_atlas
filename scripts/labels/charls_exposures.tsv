@@ -1,0 +1,1656 @@
+单次葡萄酒饮用量：How Many Liang of Wine Did You Drink the Last Time You Drank LY	Wine amount per drinking occasion (liang, last time)
+啤酒饮用频率	Beer drinking frequency
+早期轮 da069：Did You Drink Alcoholic Beverages Ever	Early waves da069: ever drank alcoholic beverages
+早期轮 da069：Whether Drank Alcoholic Beverages in the Past and Frequency	Early waves da069: past drinking and frequency
+早期轮 da071：The Age for Starting Drinking	Early waves da071: age started drinking
+晨起饮酒：Taking A Drink First Thing In the Morning Ever LY	Morning drinking: ever had a drink first thing in the morning (last year)
+最近一次啤酒饮用量	Beer amount on last drinking occasion
+最近一次烈酒饮用量	Spirits amount on last drinking occasion
+烈酒饮用频率	Spirits drinking frequency
+葡萄酒或米酒饮用频率	Wine or rice wine drinking frequency
+过去一年饮酒频率	Drinking frequency in the past year
+饮用啤酒	Drinks beer
+饮用白酒等烈酒	Drinks baijiu or other spirits
+饮用葡萄酒或米酒	Drinks wine or rice wine
+饮酒细分频率	Detailed drinking frequency
+2020轮 db002：Anyone Ever Helped	2020 wave db002: anyone ever helped
+2020轮 db004：Anyone Ever Helped	2020 wave db004: anyone ever helped
+2020轮 db008：Anyone Ever Helped	2020 wave db008: anyone ever helped
+2020轮 db010：Anyone Ever Helped	2020 wave db010: anyone ever helped
+2020轮 db013：Anyone Ever Helped	2020 wave db013: anyone ever helped
+2020轮 db015：Anyone Ever Helped	2020 wave db015: anyone ever helped
+2020轮 db017：Anyone Ever Helped	2020 wave db017: anyone ever helped
+2020轮 db019：Anyone Ever Helped	2020 wave db019: anyone ever helped
+2020轮 db021：Anyone Ever Helped	2020 wave db021: anyone ever helped
+2020轮 db023：Anyone Ever Helped	2020 wave db023: anyone ever helped
+2020轮 db035：照护者最大值：Helper[1] Living in Your Home	2020 wave db035: caregiver maximum: helper living in your home
+2020轮 db048：Change of Received Care Because of Pademic	2020 wave db048: change in care received because of the pandemic
+单个照护者最高日照护时长	Maximum daily care hours from a single caregiver
+当前照护者关系：Y/N Children Him/herself Taking the Time	Current caregiver: child providing care in person
+当前照护者关系：其他亲属	Current caregiver: other relative
+当前照护者关系：其他照护者（2018菜单）	Current caregiver: other caregiver (2018 list)
+当前照护者关系：其他照护者（2020起菜单）	Current caregiver: other caregiver (2020+ list)
+当前照护者关系：子女	Current caregiver: child
+当前照护者关系：子女及其配偶或孙辈	Current caregiver: child, child's spouse or grandchild
+当前照护者关系：子女配偶	Current caregiver: child's spouse
+当前照护者关系：本人或配偶兄弟姐妹及其配偶和子女	Current caregiver: siblings (own or spouse's), their spouses or children
+当前照护者关系：父母或配偶父母	Current caregiver: parent or parent-in-law
+当前照护者关系：配偶	Current caregiver: spouse
+早期轮 db010：Whether Need Help Dress	Early waves db010: needs help dressing
+早期轮 db011：Whether Need Help  Bathe	Early waves db011: needs help bathing
+早期轮 db012：Whether Need Help  Eat	Early waves db012: needs help eating
+早期轮 db013：Whether Need Help  Get in or Out of Bed	Early waves db013: needs help getting in or out of bed
+早期轮 db014：Whether Need Help Use The Toilet	Early waves db014: needs help using the toilet
+早期轮 db016：Does Anyone Help You Prepare Hot Meals	Early waves db016: anyone helps prepare hot meals
+早期轮 db017：Does Anyone Help You Prepare Hot Meals	Early waves db017: anyone helps prepare hot meals
+早期轮 db018：Does Anyone Help You Shop for Groceries?	Early waves db018: anyone helps shop for groceries
+早期轮 db019：Does Anyone Help You Take Medications?	Early waves db019: anyone helps take medications
+早期轮 db020：Does Anyone Help You Take Medications?	Early waves db020: anyone helps take medications
+早期轮 db023：照护者最大值：Number of Helpers (Grandson, Granddaughter)	Early waves db023: caregiver maximum: number of grandchild helpers
+早期轮 db025：Is Spouse Living In Your Home	Early waves db025: spouse living in your home
+早期轮 db025：照护者最大值：Is Paid Helper Living In Your Home	Early waves db025: caregiver maximum: paid helper living in your home
+早期轮 db026：Is Spouse Paid to Help You	Early waves db026: spouse paid to help
+早期轮 db033：Answer Helper	Early waves db033: helper answered
+早期轮 db035：Whether Need Help Make Telephone Calls	Early waves db035: needs help making telephone calls
+早期轮 db039：Do You Able to Work for 8 Hours A Day or Only A Small Amount of Time	Early waves db039: able to work 8 hours a day
+最频繁照护者帮助天数	Days of help from the most frequent caregiver
+未来可获得照护	Care available in future
+未来照护者关系：其他亲属	Future caregiver: other relative
+未来照护者关系：其他照护者（2018菜单）	Future caregiver: other caregiver (2018 list)
+未来照护者关系：其他照护者（2020起菜单）	Future caregiver: other caregiver (2020+ list)
+未来照护者关系：养老院人员	Future caregiver: nursing home staff
+未来照护者关系：子女及其配偶或孙辈	Future caregiver: child, child's spouse or grandchild
+未来照护者关系：居家养老服务机构人员	Future caregiver: home-care agency staff
+未来照护者关系：志愿者或志愿机构人员	Future caregiver: volunteer
+未来照护者关系：本人或配偶兄弟姐妹及其配偶和子女	Future caregiver: siblings (own or spouse's), their spouses or children
+未来照护者关系：照护者最大值：Number of Future Helpers (Grandson, Granddaughter)	Future caregiver: maximum number of grandchild helpers
+未来照护者关系：父母或配偶父母	Future caregiver: parent or parent-in-law
+未来照护者关系：社区帮助	Future caregiver: community help
+未来照护者关系：配偶	Future caregiver: spouse
+未来照护者关系：雇佣照护者	Future caregiver: paid caregiver
+辅助器具：catheter urine collection bag	Assistive device: catheter urine collection bag
+辅助器具：manual wheelchair	Assistive device: manual wheelchair
+辅助器具：toilet series	Assistive device: toilet aids
+辅助器具：walking stick	Assistive device: walking stick
+Lending Channel：Formal Commercial Bank	Lending channel: formal commercial bank
+Lending Channel：Other	Lending channel: other
+Lending Channel：Rural Credit Union Funds	Lending channel: rural credit union
+Lending Channel：Town/Village Bank	Lending channel: town/village bank
+Lending Channel：Underground Bank	Lending channel: underground bank
+Pawn：Contracted land	Collateral: contracted land
+Pawn：Rural Housing	Collateral: rural housing
+Pawn：Zhaijidi	Collateral: homestead land
+下表是关于2010年你们村/社区燃料使用的情况，请填写有关项目	Community fuel use in 2010
+下表是关于你们村/社区住户2010年饮用水的情况，请填写有关项目Howmanyhouseholdsinyourvillage/communi	Community household drinking water in 2010
+与三年前相比，你们村/社区住户从金融机构获得贷款情况如何	Community access to bank loans compared with three years ago
+专科医院：从村委会/社区办公室到这家医疗机构有多远	Specialty hospital: distance from community office
+专科医院：使用这种交通工具，去这家医疗机构单程一般花多少时间	Specialty hospital: one-way travel time
+专科医院：使用这种交通工具，去这家医疗机构的单程交通成本一般是多少	Specialty hospital: one-way travel cost
+专科医院：这家机构是公立的还是私立的	Specialty hospital: public or private
+中医院：从村委会/社区办公室到这家医疗机构有多远	TCM hospital: distance from community office
+中医院：使用这种交通工具，去这家医疗机构单程一般花多少时间	TCM hospital: one-way travel time
+中医院：使用这种交通工具，去这家医疗机构的单程交通成本一般是多少	TCM hospital: one-way travel cost
+乒乓球室：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Table tennis room: community facilities
+乒乓球室：请填写如下关于社区活动场所的表	Table tennis room: community activity venues
+乒乓球桌：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Table tennis table: community facilities
+乒乓球桌：请填写如下关于社区活动场所的表	Table tennis table: community activity venues
+乡镇卫生院：从村委会/社区办公室到这家医疗机构有多远	Township health centre: distance from community office
+乡镇卫生院：你们村/社区是否有	Township health centre: available in community
+乡镇卫生院：使用这种交通工具，去这家医疗机构单程一般花多少时间	Township health centre: one-way travel time
+乡镇卫生院：使用这种交通工具，去这家医疗机构的单程交通成本一般是多少	Township health centre: one-way travel cost
+乡镇卫生院：去这家医疗机构最常用的交通工具是什么	Township health centre: usual mode of transport
+书画协会：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Calligraphy and painting association: community facilities
+从村/居委会办公室到你们村/社区居民最常去的公交车站有多远	Distance from community office to the most used bus stop
+从村/居委会办公室到你们村/社区居民最常去的火车站有多远	Distance from community office to the most used railway station
+他们到你们村以外工作，主要去哪些省呢	Main provinces where migrant villagers work
+你们居委会是从村委会改建的吗	Residents' committee converted from a village committee
+你们村/社区2010年的最低温度是多少	Community lowest temperature in 2010
+你们村/社区中居民把家中房屋向外出租的比例大致是	Community share of households renting out housing
+你们村/社区企业主要生产什么工业产品	Main industrial products of community enterprises
+你们村/社区其他少数民族一共有几户	Community number of other ethnic minority households
+你们村/社区在冬天是否有集中供暖	Community central heating in winter
+你们村/社区少数民族执行的计划生育政策怎么样	Community family planning policy for ethnic minorities
+你们村/社区是否有公共厕所	Community public toilets
+你们村/社区是否有超生罚款的政策	Community fines for excess births
+你们村/社区最近三年总的死亡人数是多少	Community deaths in the past three years
+你们村/社区有下水道系统吗	Community sewer system
+你们村/社区有多少16岁以上的成年人	Community number of adults aged over 16
+你们村/社区有多少40岁以上从未结婚的老光棍	Community number of never-married men aged over 40
+你们村/社区有多少65岁以上的人	Community number of people aged over 65
+你们村/社区有多少80岁以上的老人	Community number of people aged over 80
+你们村/社区有少数民族吗	Community has ethnic minorities
+你们村/社区有百分之多少的家庭住的是商品房	Community share of households in commercial housing
+你们村/社区汉族现在执行的是哪种政策	Community current family planning policy for Han
+你们村/社区的住户需要看病时，会去哪些类型的医疗机构	Community types of health facilities used
+你们村/社区的占地面积是多少	Community land area
+你们村/社区的厕所主要是哪种类型	Community main toilet type
+你们村/社区的成年人中，初中文化程度的比例是多少	Community share of adults with middle school education
+你们村/社区的成年人中，小学文化程度的比例是多少	Community share of adults with primary education
+你们村/社区的成年人中，文盲或半文盲的比例是多少	Community share of illiterate or semi-literate adults
+你们村/社区的成年人中，本科学历的比例有多少	Community share of adults with a bachelor's degree
+你们村/社区的成年人中，硕士或以上学历的比例有多少	Community share of adults with a master's degree or higher
+你们村/社区的成年人中，高中文化程度的比例是多少	Community share of adults with high school education
+你们村/社区的生活垃圾如何处理	Community household waste disposal
+你们村/社区的路主要是以下哪种类型	Community main road type
+你们村/社区过去五年有没有发生过重大的自然灾害	Community major natural disaster in the past five years
+你们村/社区，二手房均价是多少	Community average price of second-hand housing
+你们村/社区，大米现在平均每斤多少钱	Community price of rice
+你们村/社区，新房的均价是多少	Community average price of new housing
+你们村/社区，水现在多少钱一吨	Community price of water
+你们村/社区，煤炭现在平均多少钱一斤	Community price of coal
+你们村/社区，电现在多少钱一度	Community price of electricity
+你们村/社区，管道天然气现在多少钱一立方米	Community price of piped natural gas
+你们村/社区，罐装液化气现在多少钱一罐	Community price of bottled LPG
+你们村/社区，里脊肉现在平均每斤多少钱	Community price of pork tenderloin
+你们村/社区，面粉现在平均每斤多少钱	Community price of flour
+你们村/社区，鸡蛋现在平均每斤多少钱	Community price of eggs
+你们村2010年人均宅基地面积是多少	Village homestead area per person in 2010
+你们村临近的村镇有工业污染排放吗	Industrial pollution in neighbouring villages
+你们村农地被转包或者出租的比例大致是百分之多少	Village share of farmland subcontracted or rented out
+你们村在2005年以来曾经进行过土地开发或者农用地整理吗	Village land development or consolidation since 2005
+你们村在2005年以来曾进行过村庄建设用地整理吗	Village construction land consolidation since 2005
+你们村在2010年从信用社获得贷款的农户占本村总农户数的比例是多少	Village share of farm households with credit union loans in 2010
+你们村在上世纪七十年代大约有几名赤脚医生	Village number of barefoot doctors in the 1970s
+你们村在上世纪六七十年代一共接纳了大约多少名知青	Village number of sent-down youths in the 1960s–70s
+你们村是否已经被纳入城镇规划区之内	Village included in urban planning area
+你们村是否租用大型农机进行农耕或收割	Village rents large farm machinery
+你们村是否进行过改水改厕工程	Village water and toilet improvement project
+你们村最近5年内是否进行了农地确权	Village farmland rights certification in the past five years
+你们村有几个大姓	Village number of major surnames
+你们村有大姓吗	Village has major surnames
+你们村村民转包、出租农地的租金大致是每年多少钱	Village annual rent for subcontracted farmland
+你们村的村民是否已经领到土地承包经营权证	Villagers received land contract certificates
+你们村的村民是否已经领到房屋所有权证	Villagers received housing ownership certificates
+你们村的村民是否已经领到林权证	Villagers received forest rights certificates
+你们村的村民是否已经领到集体建设用地使用权证	Villagers received collective construction land certificates
+你们村的知青主要是来自哪里	Origin of sent-down youths in the village
+你们社区/村参加城镇居民医疗保险的人每年交保费多少	Community annual premium for urban resident medical insurance
+你们社区有百分之多少的家户雇佣保姆在家照料老人的	Community share of households hiring live-in carers for older people
+你们社区有老年保健服务中心吗	Community elderly health service centre
+你们社区这个老年保健服务中心有多大面积	Community elderly health service centre area
+你村/社区的主要地形属于哪一类	Community main terrain type
+你村有固定电话的农户比例是百分之多少	Village share of households with landline phones
+你村有手机的农户比例是百分之多少	Village share of households with mobile phones
+你村有电冰箱的农户比例是百分之多少	Village share of households with refrigerators
+你村有电视机的农户比例是百分之多少	Village share of households with televisions
+便利店：下面是有关公共设施的使用问题	Convenience store: public facility use
+其中多少人后来没有回城，而是在在本地结婚安家了	Sent-down youths who settled and married locally
+其中，多少人是非农业户口	Community number with non-agricultural hukou
+其中，女性占多大百分比	Community share of women
+其中，有本地户口的常住人口总数是多少	Community resident population with local hukou
+其中，水田面积是多少亩	Village paddy field area (mu)
+其中，没有本地户口的外来人口总数是多少	Community migrant population without local hukou
+其他娱乐设施：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Other entertainment facilities: community facilities
+其他娱乐设施：请填写如下关于社区活动场所的表	Other entertainment facilities: community activity venues
+养老院：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Nursing home: community facilities
+农贸市场：下面是有关公共设施的使用问题	Farmers' market: public facility use
+刚开始执行计划生育政策的时候，你们村/社区汉族具体实行的是哪种政策	Initial family planning policy for Han in the community
+初中：下面是有关公共设施的使用问题	Middle school: public facility use
+到2010年年底你们村有多少亩耕地	Village cultivated land at end of 2010 (mu)
+助老助残组织：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Elderly and disability aid organisation: community facilities
+助老助残组织：请填写如下关于社区活动场所的表	Elderly and disability aid organisation: community activity venues
+医疗、保险和健康状况Year年份Howmanyhouseholdsinyourvillage/communityparticipatedin	Community households participating in health insurance
+去年年底，在你们村/社区居住不满半年的流动人口总数是多少	Community floating population resident under six months
+受访者的普通话程度：Cannotspeak不会--1--2--3--4--5--6--7--	Respondent Mandarin proficiency
+变化之前本村/社区的面积多大	Community area before boundary change
+变化成哪种政策	Family planning policy after change
+后来具体执行的计划生育政策曾经发生过变化吗	Change in family planning policy
+图书室：下面是有关公共设施的使用问题	Library: public facility use
+土地联产承包责任制以来，本村或村小组是否发生过土地调整	Land reallocation since the household responsibility system
+在上世纪70年代早期，你们村/社区是否实行过	Community policy in the early 1970s
+在你们村/社区有工业污染排放吗	Industrial pollution in the community
+在你们村/社区，租两居的房子平均每月多少钱	Community monthly rent for a two-bedroom home
+在你们村雇一个男工一天要多少钱	Village daily wage for a male labourer
+在家住的保姆，除去17PARTDENTERPRISESANDWAGE企业及工资包吃住之外，一般的月工资多少元	Monthly wage of a live-in carer
+在那之前你们村前有几所小学	Village number of primary schools before merger
+基本信息year2010	Community basic information (2010)
+外出打工19PARTEMIGRATION外出务工及迁移情况的男性主要做什么工作	Main jobs of male migrant workers
+外出打工或经商的人中，在其他省工作的比例是多少	Share of migrants working in other provinces
+外出打工或经商的人中，在本县其他乡镇工作的比例是多少	Share of migrants working in other towns of the county
+外出打工或经商的人中，在本市/地区其他县工作的比例是多少	Share of migrants working in other counties of the prefecture
+外出打工或经商的人中，在本省其他市/地区工作的比例是多少	Share of migrants working in other prefectures of the province
+外出打工的女性主要做什么工作	Main jobs of female migrant workers
+外出打工的女性的月平均工资有多少	Average monthly wage of female migrant workers
+外出打工的男性的月平均工资有多少	Average monthly wage of male migrant workers
+小学：下面是有关公共设施的使用问题	Primary school: public facility use
+就业服务中心：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Employment service centre: community facilities
+就业服务中心：请填写如下关于社区活动场所的表	Employment service centre: community activity venues
+居委会主任：请填写以下关于村/社区干部的年龄和教育程度的表	Residents' committee director: age and education
+已报告循环项任一：请告诉我你们村最主要的三种农作物的一些情况	Any reported item: main crops of the village
+已报告循环项均值：Percentage	Reported items mean: percentage
+已报告循环项均值：你们村姓该大姓的户数	Reported items mean: households with a major surname
+已报告循环项均值：平均标准是多少钱	Reported items mean: average benefit amount
+已报告循环项均值：年您村/社区有多少户人家领取了	Reported items mean: households receiving benefits
+已报告循环项均值：请告诉我你们村最主要的三种农作物的一些情况	Reported items mean: main crops of the village
+已报告循环项均值：请填写下面的表Year年份ThenumberofThenumberofpeoplewhojointhepeoplewhoarearmy参军人	Reported items mean: number joining the army
+已报告循环项均值：请填写超生罚款的政策变动changes变动Year年Amountforpenalty超生罚款金额	Reported items mean: fine for excess births
+已报告循环项均值：请提供1945年以来你们村/社区曾出现过的最大规模的三次自然灾害/流行病的信息	Reported items mean: three largest disasters or epidemics since 1945
+平均失业补助标准是什么	Average unemployment benefit level
+平均失业补助标准是多少钱	Average unemployment benefit amount
+平均奖励标准是多少钱	Average reward amount
+平均补助标准是多少钱	Average subsidy amount
+年以来的土地开发或农用地整理中，新增耕地的面积为多少亩	New farmland from land development (mu)
+年以来通过村庄整理减少的建设用地为多少亩	Construction land reduced by village consolidation (mu)
+年以来，一共有多少户人家永久性地迁出了本村/社区	Households permanently moved out of the community
+年份Howmanyhouseholdsinyourvillage/communityparticipatedinRuralCooperati	Community households in the rural cooperative medical scheme
+年你们村/社区下雪的天数是多少	Community number of snowy days
+年你们村/社区人均纯收入/人均可支配收入是多少	Community per capita net or disposable income
+年你们村工业总收入是多少	Village total industrial income
+年你们村有多少户在本村从事非农业工作	Village households in local non-farm work
+年你们村的农业总收入是多少	Village total agricultural income
+年在本地企业工作的职工中，有多少人是男性	Number of male workers in local enterprises
+年年底，你们村的耕地面积是多少	Village cultivated land at year end
+年底，你们村/社区有多少家个体户	Community number of self-employed businesses
+年底，你们村/社区有多少家企业	Community number of enterprises
+年底，你们村/社区有本地户口但不在本地常住的人口有多少人	Community residents with local hukou living elsewhere
+年底，在你们村/社区居住半年以上的常住人口总数是多少	Community population resident over six months
+年底，大概有多少人在这些本地企业工作	Number of workers in local enterprises
+年您村/社区有多少65岁以上老人领取到了这份补助	Community number of people aged over 65 receiving the subsidy
+年您村/社区有多少80岁以上老人得到补贴	Community number of people aged over 80 receiving the subsidy
+年您村/社区有多少人领取了失业补助	Community number receiving unemployment benefit
+年您村/社区有多少人领取了最低生活保障金	Community number receiving minimum living allowance
+年您村/社区有多少人领取到了这种保险	Community number receiving this insurance
+年您村/社区有多少户人家领取了退耕还林补贴	Community households receiving grain-for-green subsidy
+年您村/社区有多少户人家领取独生子女父母奖励金	Community households receiving one-child parent reward
+年您村有多少户人家领取了农业补贴	Village households receiving agricultural subsidy
+年本地企业的员工平均每月工作多少天	Monthly working days in local enterprises
+年本地企业给女性的平均工资是多少	Average wage for women in local enterprises
+年本地企业给男性的平均工资是多少	Average wage for men in local enterprises
+年，你们村的公共财政支出是多少	Village public expenditure
+年，你们村的净投资总额是多少	Village total net investment
+年，你们村的总收入是多少	Village total income
+年，到你们村以外务工、经商超过3个月的总人数是多少	Villagers working outside the village over three months
+年，在你们村雇一个女工一天要多少钱	Village daily wage for a female labourer
+幼儿园：下面是有关公共设施的使用问题	Kindergarten: public facility use
+影院剧院：下面是有关公共设施的使用问题	Cinema or theatre: public facility use
+总的来看，你们村多大比例的农作物采用了农用机械帮助进行耕种收割	Village share of crops using farm machinery
+您村/实行了退耕还林补贴吗	Community grain-for-green subsidy
+您村/社区实行了失业补助吗	Community unemployment benefit
+您村/社区实行了最低生活保障金吗	Community minimum living allowance
+您村/社区实行了独生子女父母奖励金吗	Community one-child parent reward
+您村/社区有对80岁以上老人26PARTGSOCIALPOLICY社会保障政策的补助吗	Community subsidy for people aged over 80
+您村/社区给65岁以上老人发放补助吗	Community subsidy for people aged over 65
+您村实施农村社会养老保险了吗	Village rural social pension insurance
+您村实施新型农村社会养老保险了吗	Village new rural social pension insurance
+敬老院：下面是有关公共设施的使用问题	Elderly care home: public facility use
+整年来看，平均每天供电多少小时	Average daily hours of electricity supply
+最初超生罚款多少钱	Initial fine for excess births
+最近一次征地的货币补偿是每亩多少钱	Compensation per mu in the latest land requisition
+最近的工业污染源距离你们村多远	Distance to the nearest industrial pollution source
+有多少家庭是这种少数民族	Households of this ethnic minority
+有多少老人在使用这个中心	Number of older people using the centre
+有多少路公交车能到达你们村/社区	Number of bus routes reaching the community
+本村/社区曾经发生过边界变化吗	Community boundary change
+村/社区内部马路的整洁程度：Verydirty很乱--1--2--3--4--5--6--7--	Community road cleanliness (interviewer rating)
+村/社区的建筑格局：Verydisorganized很乱--1--2--3--4--5--6--7--	Community building layout (interviewer rating)
+村/社区的拥挤程度：Verycrowded拥挤--1--2--3--4--5--6--7--	Community crowding (interviewer rating)
+村/社区经济状况：Poor很穷--1--2--3--4--5--6--7--	Community economic condition (interviewer rating)
+村主任：请填写以下关于村/社区干部的年龄和教育程度的表	Village head: age and education
+村会计：请填写以下关于村/社区干部的年龄和教育程度的表	Village accountant: age and education
+村支书：请填写以下关于村/社区干部的年龄和教育程度的表	Village party secretary: age and education
+村诊所：How Many	Village clinic: number
+村诊所：从村委会/社区办公室到这家医疗机构有多远	Village clinic: distance from community office
+村诊所：使用这种交通工具，去这家医疗机构单程一般花多少时间	Village clinic: one-way travel time
+村诊所：使用这种交通工具，去这家医疗机构的单程交通成本一般是多少	Village clinic: one-way travel cost
+村诊所：去这家医疗机构最常用的交通工具是什么	Village clinic: usual mode of transport
+村诊所：这家机构是公立的还是私立的	Village clinic: public or private
+棋牌活动室：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Chess and card room: community facilities
+棋牌活动室：请填写如下关于社区活动场所的表	Chess and card room: community activity venues
+残疾人行动便利程度Nohandicappedaccess没有残疾人设施--1--2--3--4--5--6--7--	Community disability access (interviewer rating)
+派出所：下面是有关公共设施的使用问题	Police station: public facility use
+游泳池：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Swimming pool: community facilities
+社区卫生中心：从村委会/社区办公室到这家医疗机构有多远	Community health centre: distance from community office
+社区卫生中心：你们村/社区是否有	Community health centre: available in community
+社区卫生中心：使用这种交通工具，去这家医疗机构单程一般花多少时间	Community health centre: one-way travel time
+社区卫生中心：使用这种交通工具，去这家医疗机构的单程交通成本一般是多少	Community health centre: one-way travel cost
+社区卫生站：使用这种交通工具，去这家医疗机构单程一般花多少时间	Community health station: one-way travel time
+社区第1位主要致死疾病（近3年死亡人数）：影响老年人健康的前三种主要疾病依次是哪三种	Community leading cause of death, rank 1 (deaths in past three years)
+社区第2位主要致死疾病（近3年死亡人数）：影响老年人健康的前三种主要疾病依次是哪三种	Community leading cause of death, rank 2 (deaths in past three years)
+社区第3位主要致死疾病（近3年死亡人数）：影响老年人健康的前三种主要疾病依次是哪三种	Community leading cause of death, rank 3 (deaths in past three years)
+社区过去5年发生冰雪灾害	Community snow or ice disaster in the past five years
+社区过去5年发生地震	Community earthquake in the past five years
+社区过去5年发生干旱	Community drought in the past five years
+社区过去5年发生洪水	Community flood in the past five years
+社区过去5年干旱次数	Community number of droughts in the past five years
+社区过去5年洪水次数	Community number of floods in the past five years
+租用大型农机的价格多少钱一天	Daily rental price of large farm machinery
+篮球场：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Basketball court: community facilities
+篮球场：请填写如下关于社区活动场所的表	Basketball court: community activity venues
+综合医院：Does Your V/C Have	General hospital: available in community
+综合医院：从村委会/社区办公室到这家医疗机构有多远	General hospital: distance from community office
+综合医院：使用这种交通工具，去这家医疗机构单程一般花多少时间	General hospital: one-way travel time
+综合医院：使用这种交通工具，去这家医疗机构的单程交通成本一般是多少	General hospital: one-way travel cost
+综合医院：去这家医疗机构最常用的交通工具是什么	General hospital: usual mode of transport
+综合医院：这家机构是什么级别的	General hospital: hospital grade
+老年协会：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Senior citizens' association: community facilities
+老年协会：请填写如下关于社区活动场所的表	Senior citizens' association: community activity venues
+老年活动中心：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Senior activity centre: community facilities
+老年活动中心：请填写如下关于社区活动场所的表	Senior activity centre: community activity venues
+自从2000年以来你们村/社区曾经被征地吗	Community land requisitioned since 2000
+舞蹈锻炼组织：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Dance and exercise group: community facilities
+舞蹈锻炼组织：请填写如下关于社区活动场所的表	Dance and exercise group: community activity venues
+药店：How Many	Pharmacy: number
+药店：从村委会/社区办公室到这家医疗机构有多远	Pharmacy: distance from community office
+药店：使用这种交通工具，去这家医疗机构单程一般花多少时间	Pharmacy: one-way travel time
+药店：使用这种交通工具，去这家医疗机构的单程交通成本一般是多少	Pharmacy: one-way travel cost
+该村/社区有可以通车的马路吗	Community has roads accessible by vehicle
+请问以下哪些情况下家庭能够获得新的宅基地	Conditions for obtaining new homestead land
+请问你这里是居委会还是村委会	Residents' committee or village committee
+超市：下面是有关公共设施的使用问题	Supermarket: public facility use
+超生罚款的政策是否发生过变化	Change in fines for excess births
+过去20年中，你们村的小学是否曾经被撤销、合并过	Village primary school closed or merged in the past 20 years
+这些大型农机来自哪里	Source of large farm machinery
+这些宅基地的来源是什么	Source of homestead land
+这种化肥的价格是多少	Price of fertiliser
+这里小麦种的价格是多少	Price of wheat seed
+这里秧苗的价格是多少	Price of rice seedlings
+这里稻种的价格是多少	Price of rice seed
+邮局：下面是有关公共设施的使用问题	Post office: public facility use
+银行：下面是有关公共设施的使用问题	Bank: public facility use
+露天健身器材：基础设施和活动场所Otherentertainmentfacilities其他娱乐设施1	Outdoor fitness equipment: community facilities
+露天健身器材：请填写如下关于社区活动场所的表	Outdoor fitness equipment: community activity venues
+高中：下面是有关公共设施的使用问题	High school: public facility use
+每日进餐频次等级	Daily meal frequency
+使用互联网	Uses the internet
+使用微信	Uses WeChat
+使用微信朋友圈	Uses WeChat Moments
+使用移动支付	Uses mobile payment
+台式电脑上网	Internet via desktop computer
+平板电脑上网	Internet via tablet
+手机上网	Internet via mobile phone
+早期轮 da057：所报告最大等级：How Often Do Activities LM of Used the Internet	Early waves da057: internet use frequency (highest reported)
+暴露项：2020轮 da042：Activities with Internet: Chatting	2020 wave da042: internet activity: chatting
+暴露项：2020轮 da042：Activities with Internet: Money Management	2020 wave da042: internet activity: money management
+暴露项：2020轮 da042：Activities with Internet: Others, Please Specify	2020 wave da042: internet activity: other
+暴露项：2020轮 da042：Activities with Internet: Playing Games	2020 wave da042: internet activity: playing games
+暴露项：2020轮 da042：Activities with Internet: Reading News	2020 wave da042: internet activity: reading news
+暴露项：2020轮 da042：Activities with Internet: Watching Videos	2020 wave da042: internet activity: watching videos
+暴露项：早期轮 da056：Chatting	Early waves da056: internet activity: chatting
+暴露项：早期轮 da056：Money Management	Early waves da056: internet activity: money management
+暴露项：早期轮 da056：Others, Please Specify	Early waves da056: internet activity: other
+暴露项：早期轮 da056：Playing Games	Early waves da056: internet activity: playing games
+暴露项：早期轮 da056：Reading News	Early waves da056: internet activity: reading news
+暴露项：早期轮 da056：Watching Videos	Early waves da056: internet activity: watching videos
+笔记本电脑上网	Internet via laptop
+以月报告的个人工资	Personal wage reported monthly
+家庭收入满足开支程度	Household income adequacy for expenses
+报告的个人年工资收入	Reported personal annual wage income
+自评经济生活水平	Self-rated living standard
+获得工资或奖金收入	Receives wage or bonus income
+领取养老金收入	Receives pension income
+上一期回答的最高学历是否包括成人教育	Highest education in previous wave included adult education
+为什么会结束第一次婚姻	Reason first marriage ended
+为什么第一个户口所在地与目前户口所在地不一样	Reason first hukou location differs from current
+今年上半年，有天是没有和一起住的，这在多大程度上是因为新冠疫情造成的	Days living apart from family in the first half-year due to COVID-19
+从上次访问以来您结过几次婚	Number of marriages since last interview
+从上次访问以来，您参加过成人教育	Adult education since last interview
+从未2	Never (item 2)
+从第一个户口开始，您的户口类型或户口所在地发生过什么变化	Changes in hukou type or location since first hukou
+参保的是哪个社会养老保险	Type of social pension insurance enrolled
+在居住地址居住的类型是	Type of residence at address
+如果BA005	Item BA005 follow-up
+家庭住宅2	Household residence (item 2)
+岁以前，您主要住在农村还是城镇	Lived mainly in rural or urban area in childhood
+已报告循环项任一：自从以来，您参加过成人教育	Any reported item: adult education since last interview
+已报告循环项任一：自从以来，您参加过职业技术培训吗	Any reported item: vocational training since last interview
+已报告循环项类别：居住地址的类型是	Reported item category: type of residence address
+已报告循环项类别：时，您在居住地址BB000	Reported item category: residence address (BB000)
+常住地址的类型是	Type of usual residence address
+您上一个户口所在地是	Previous hukou location
+您从几岁开始上小学/私塾	Age started primary school
+您从成人教育中获得了学位或文凭吗	Degree or diploma from adult education
+您从最高学历BD001	Highest education (BD001)
+您住在其他县/市或其他市的原因是	Reason for living in another county or city
+您信仰哪个宗教	Religion
+您几岁读完书	Age finished schooling
+您出生地的类型是什么	Type of birthplace
+您到目前为止结过几次婚	Number of marriages to date
+您在之后又上过几年级学	Additional school grades completed afterwards
+您在常住地所在县/市/区以外的地方一共住了多长时间	Total time lived outside the county of usual residence
+您在本县/市以外的地方一共住了多长时间	Total time lived outside this county or city
+您小学读到	Primary school grade reached
+您成人教育一共读了几年	Years of adult education
+您拿到的第一个户口的类型是	Type of first hukou
+您是不是共产党员	Communist Party member
+您是不是平时上学/上班，但通常每周末回这个家	Studies or works away and returns home at weekends
+您是共产党员吗	Communist Party member (alternative item)
+您是几乎每天都回家	Returns home almost every day
+您是否有宗教信仰	Has religious belief
+您曾在常住地所在县/市/区以外的地方连续住过六个月以上吗	Lived over six months outside the county of usual residence
+您曾在本县/市以外的地方连续住过六个月以上吗	Lived over six months outside this county or city
+您曾经参加过成人教育	Ever attended adult education
+您有没有过上山下乡当知青的经历	Was a sent-down youth
+您有过农业户口是因为什么情况	Reason for having had agricultural hukou
+您现在一般住在哪里	Current usual residence
+您的出生地是哪里	Birthplace
+您的新家地址会是	New home address
+您的真实的出生日期是	True date of birth
+您的第一个户口就是您目前的户口吗	First hukou is the current hukou
+您第一个户口的所在地是	Location of first hukou
+您第一次搬到常住地，就是住在当前村/社区吗	First move to usual residence was to the current community
+您第一次搬到本县/市，就是住在当前村/社区吗	First move to this county was to the current community
+您身份证或户口本上登记的出生日期是	Registered date of birth
+您配偶是什么时候去世的	Year spouse died
+您配偶现在获得的最高学历是	Spouse's current highest education
+您配偶获得的最高学历是	Spouse's highest education
+我们系统记录您的出生日期是，对吗	Recorded date of birth confirmed
+接下来的2年里	In the next two years
+搬到常住地所在县/市/区之前，您连续住过六个月以上的地方是哪里	Place lived over six months before moving to the county of usual residence
+搬到本县/市之前，您连续住过六个月以上的地方是哪里	Place lived over six months before moving to this county
+时，您在居住地址BB000	Residence address (BB000)
+是2	Yes (item 2)
+是农村还是城市	Rural or urban
+毕业以后又读了几年书	Years of schooling after graduation
+汉族2	Han ethnicity (item 2)
+现在住在哪里	Where currently living
+目前您的户口所在地是	Current hukou location
+第一个户口与目前户口之间，您还有过其他户口吗	Other hukou between first and current
+系统记录您的常住地址是，您现在的常住地址是	Usual residence address confirmed
+自从以来，您职业技术培训一共参加了几年	Years of vocational training since last interview
+自从您第一次搬到常住地这个县/市/区以来，您有没有在常住地县/市/区以外的地方连续住过六个月以上	Lived over six months outside the county since first moving there
+自从您第一次搬到这个县/市以来，您有没有在本县/市以外的地方连续住过六个月以上	Lived over six months outside this county since first moving there
+那您现在有没有和别人同居	Currently cohabiting
+夫妻照护孙辈已报年人时	Couple's reported annual hours caring for grandchildren
+夫妻照护父母已报年人时	Couple's reported annual hours caring for parents
+家户承担孙辈照护	Household provides grandchild care
+家户承担父母照护	Household provides parent care
+家户与配偶父母保持联系	Household keeps contact with spouse's parents
+兄弟姐妹相对生活水平最差等级	Siblings' lowest relative living standard
+子女家庭最高收入档下界	Children's highest household income band (lower bound)
+子女已报住房价值	Children's reported housing value
+家户支持子女大学已报金额	Reported household support for children's university
+父母住房已报价值	Parents' reported housing value
+父母已报年收入合计	Parents' total reported annual income
+夫妻有养父母经历	Couple had adoptive parents
+夫妻有继父母经历	Couple had step-parents
+子女16岁前分离最长年数	Longest years separated from children before age 16
+子女16岁前长期与父母分离	Children long separated from parents before age 16
+子女最早离开父母年龄	Children's earliest age leaving parents
+家户有非亲生父母	Household has non-biological parents
+家户父母最小死亡年龄	Parents' youngest age at death
+早年离家子女有寄宿学校生活	Child left home early for boarding school
+早年离家子女有祖父母养育	Child left home early and raised by grandparents
+名册初始户籍最远地域等级	Household roster: farthest level of initial hukou location
+名册当前户籍最远地域等级	Household roster: farthest level of current hukou location
+名册成员中有人户籍地点迁移	Household roster: any hukou location change
+名册成员中有人户籍性质变迁	Household roster: any hukou type change
+子女中有人户籍地点迁移	Any child with hukou location change
+子女中有人户籍性质变迁	Any child with hukou type change
+子女初始户籍最远地域等级	Children's farthest level of initial hukou location
+已报子女户籍地点主要类型	Main type of children's hukou location
+已报父母户籍地点主要类型	Main type of parents' hukou location
+父母户籍与居住地不一致	Parents' hukou differs from residence
+离家成员最远居住地域等级	Farthest residence level of members living away
+离家成员有人居住农村	Member living away resides in a rural area
+家户有子女参加新农保	Child enrolled in new rural pension scheme
+与子女共同居住最长月份	Longest months living with children
+名册丧偶人数	Household roster: number widowed
+名册农业户口人数	Household roster: number with agricultural hukou
+名册在校成员最高学校阶段	Household roster: highest school level of students
+名册女性成员数	Household roster: number of women
+名册子女成员数	Household roster: number of children
+名册成员中有人在校	Household roster: any member in school
+名册成员中有人离家一个月以上	Household roster: any member away over one month
+名册成员最大年龄	Household roster: oldest age
+名册成员最小年龄	Household roster: youngest age
+名册成员最高教育等级	Household roster: highest education level
+名册成员离家最长月数	Household roster: longest months away
+名册男性成员数	Household roster: number of men
+在校子女最高学校阶段	Highest school level of children in school
+夫妻去世亲生子女数	Couple's deceased biological children
+夫妻存活亲生非同住子女数	Couple's living biological non-co-resident children
+夫妻存活收养非同住子女数	Couple's living adopted non-co-resident children
+子女中有人担任行政职务	Any child holds an administrative position
+子女中有人曾从事农业	Any child ever worked in agriculture
+子女中有人曾任管理或技术职务	Any child ever held a managerial or technical position
+子女最高专业技术等级	Children's highest professional title
+家户与子女见面最高频率	Highest frequency of seeing children
+家户与子女远程联系最高频率	Highest frequency of remote contact with children
+家户与父母见面最高频率	Highest frequency of seeing parents
+家户兄弟姐妹中有人宗教信仰	Any sibling with religious belief
+家户兄弟姐妹中有人工作	Any sibling working
+家户兄弟姐妹中有人识字	Any sibling literate
+家户兄弟姐妹已报子女人数	Siblings' reported number of children
+家户兄弟姐妹已报孙辈人数	Siblings' reported number of grandchildren
+家户兄弟姐妹最差自评健康	Siblings' worst self-rated health
+家户兄弟姐妹最高教育等级	Siblings' highest education level
+家户兄弟姐妹有人参军经历	Any sibling served in the military
+家户兄弟姐妹有人是中共党员	Any sibling is a Communist Party member
+家户兄弟姐妹有人未婚同居	Any sibling cohabiting unmarried
+家户兄弟姐妹有人知青下乡经历	Any sibling was a sent-down youth
+家户兄弟姐妹有人能够自理	Any sibling able to care for self
+家户受访者其他去世亲生子女数	Respondent's other deceased biological children
+家户受访者其他存活亲生子女数	Respondent's other living biological children
+家户名册成员数	Household roster size
+家户名册未成年人数	Household roster: number of minors
+家户名册老年人数	Household roster: number of older adults
+家户在世兄弟姐妹最大年龄	Oldest living sibling's age
+家户在世兄弟姐妹最小年龄	Youngest living sibling's age
+家户在世子女最大年龄	Oldest living child's age
+家户在世子女最小年龄	Youngest living child's age
+家户在世父母最大年龄	Oldest living parent's age
+家户在世父母最小年龄	Youngest living parent's age
+家户夫妻去世兄弟姐妹数	Couple's deceased siblings
+家户夫妻存活兄弟姐妹数	Couple's living siblings
+家户子女中有人在校	Any child in school
+家户子女中有人宗教信仰	Any child with religious belief
+家户子女中有人居住农村	Any child living in a rural area
+家户子女中有人工作	Any child working
+家户子女中有人拥有住房	Any child owns housing
+家户子女中有人识字	Any child literate
+家户子女农业户口人数	Children with agricultural hukou
+家户子女原农业户口人数	Children formerly with agricultural hukou
+家户子女已报宗教组合	Children's reported religion combination
+家户子女已报族群组合	Children's reported ethnicity combination
+家户子女最差自评健康	Children's worst self-rated health
+家户子女最高教育等级	Children's highest education level
+家户子女有人共同或毗邻居住	Any child co-resident or living adjacent
+家户子女有人是中共党员	Any child is a Communist Party member
+家户子女有人曾经工作	Any child ever worked
+家户子女有人未婚同居	Any child cohabiting unmarried
+家户子女非农业户口人数	Children with non-agricultural hukou
+家户存活子女数	Number of living children
+家户已记录专业技术或管理职业兄弟姐妹数	Siblings in professional or managerial jobs
+家户已记录专业技术或管理职业子女数	Children in professional or managerial jobs
+家户已记录专业技术或管理职业父母数	Parents in professional or managerial jobs
+家户已记录丧偶兄弟姐妹数	Widowed siblings
+家户已记录丧偶子女数	Widowed children
+家户已记录丧偶父母数	Widowed parents
+家户已记录农村居住子女数	Children living in rural areas
+家户已记录农村居住父母数	Parents living in rural areas
+家户已记录去世兄弟姐妹数	Deceased siblings
+家户已记录去世子女数	Deceased children
+家户已记录去世父母数	Deceased parents
+家户已记录女性兄弟姐妹数	Sisters
+家户已记录女性子女数	Daughters
+家户已记录存活父母数	Living parents
+家户已记录孙辈数	Grandchildren
+家户已记录成年孙辈数	Adult grandchildren
+家户已记录曾孙辈数	Great-grandchildren
+家户已记录未成年孙辈数	Minor grandchildren
+家户已记录未成年曾孙辈数	Minor great-grandchildren
+家户已记录男性兄弟姐妹数	Brothers
+家户已记录男性子女数	Sons
+家户已记录离异兄弟姐妹数	Divorced siblings
+家户已记录离异子女数	Divorced children
+家户成员中无配偶时偏好与子女同住	Prefers living with children if without spouse
+家户成员中有配偶时偏好与子女同住	Prefers living with children if with spouse
+家户所在农村社区	Household in a rural community
+家户有在校子女	Household has a child in school
+家户有工作子女	Household has a working child
+家户父母中有人亲生父母离异	Any parent's own parents divorced
+家户父母中有人宗教信仰	Any parent with religious belief
+家户父母中有人居住农村	Any parent living in a rural area
+家户父母中有人拥有住房	Any parent owns housing
+家户父母中有人识字	Any parent literate
+家户父母农业户口人数	Parents with agricultural hukou
+家户父母最差自评健康	Parents' worst self-rated health
+家户父母最高教育等级	Parents' highest education level
+家户父母有人共同或毗邻居住	Any parent co-resident or living adjacent
+家户父母有人在农村长大	Any parent grew up in a rural area
+家户父母有人工作	Any parent working
+家户父母有人是中共党员	Any parent is a Communist Party member
+家户父母有人未婚同居	Any parent cohabiting unmarried
+家户父母有人能够自理	Any parent able to care for self
+家户父母非农业户口人数	Parents with non-agricultural hukou
+家户登记子女数	Number of registered children
+家户该问法去世亲生子女数	Deceased biological children (this question)
+家户该问法存活亲生子女数	Living biological children (this question)
+家户该问法存活收养子女数	Living adopted children (this question)
+家户配偶其他存活亲生子女数	Spouse's other living biological children
+已报父母居住地点主要类型	Main type of parents' residence
+已报父母有人共有房产	Any parent co-owns property
+最近已报子女居住邻近等级	Proximity of nearest child
+距家户最近兄弟姐妹死亡年数	Years since most recent sibling death
+距家户最近子女公里数	Distance to nearest child (km)
+距家户最近子女死亡年数	Years since most recent child death
+距家户最近父母公里数	Distance to nearest parent (km)
+距家户最近父母死亡年数	Years since most recent parent death
+父母中有人在子女家轮流居住	Any parent rotates between children's homes
+父母中有人独居	Any parent lives alone
+居住省份	Province of residence
+主观生存可能性等级	Subjective survival probability
+医生糖尿病建议：diet	Doctor's diabetes advice: diet
+医生糖尿病建议：exercise	Doctor's diabetes advice: exercise
+医生糖尿病建议：foot self care	Doctor's diabetes advice: foot self-care
+医生糖尿病建议：smoking control	Doctor's diabetes advice: smoking control
+医生糖尿病建议：weight control	Doctor's diabetes advice: weight control
+医生高血压建议：diet	Doctor's hypertension advice: diet
+医生高血压建议：exercise	Doctor's hypertension advice: exercise
+医生高血压建议：smoking control	Doctor's hypertension advice: smoking control
+医生高血压建议：weight control	Doctor's hypertension advice: weight control
+延误医疗原因：reason for delayed change scedule of hospital	Reason for delayed care: hospital schedule change
+延误医疗原因：reason for delayed i am afraid to go to hospital	Reason for delayed care: afraid to go to hospital
+延误医疗原因：reason for delayed i decided to visit later	Reason for delayed care: decided to visit later
+延误医疗原因：reason for delayed others	Reason for delayed care: other
+延误医疗原因：reason for delayed unavailable for appointment	Reason for delayed care: no appointment available
+延误医疗目的：reason for out patient service new symptoms	Purpose of delayed outpatient care: new symptoms
+延误医疗目的：reason for out patient service prevalent disease	Purpose of delayed outpatient care: existing disease
+延误医疗目的：reason for out patient service regular physical examination	Purpose of delayed outpatient care: regular check-up
+早期轮 da011：Blood Pressure Check	Early waves da011: blood pressure check
+早期轮 da016：Whether Community/Village Doctors Usually Come and Done Blood Glucose Test	Early waves da016: community doctor visits for blood glucose test
+早期轮 da035：Cataract Surgery on The Other Eye	Early waves da035: cataract surgery on the other eye
+童年健康：Your Health During Childhood	Childhood health
+血压监测频率：How Often	Blood pressure monitoring frequency
+血压监测频率：Times Had Blood Pressure Exam Past 12 Months	Blood pressure checks in the past 12 months
+血压监测频率：Times of Blood Pressure Examination Last Year	Blood pressure checks last year
+血压监测频率：Whether Community/Village Doctors Usually Come and Done Blood Pressure Test	Community doctor visits for blood pressure test
+最近一次住院夜数	Nights in hospital at last admission
+过去一年住院	Hospitalized in the past year
+过去一年住院次数	Number of hospitalizations in the past year
+过去一年尿糖检测次数	Urine glucose tests in the past year
+过去一年微量白蛋白尿检测次数	Urine microalbumin tests in the past year
+过去一年眼底检测次数	Fundus examinations in the past year
+过去一年血糖检测次数	Blood glucose tests in the past year
+过去一月门诊就医	Outpatient visit in the past month
+过去一月门诊次数	Number of outpatient visits in the past month
+体检付费者：Who pay the physical examination cost?	Payer of health check-up
+最近体检时间：When Did You Take The Last Physical Examination	Time of last health check-up
+最近体检检查项目：b type ultrasonic	Last check-up item: B-mode ultrasound
+最近体检检查项目：blood glucose test	Last check-up item: blood glucose test
+最近体检检查项目：chest fluoroscopy	Last check-up item: chest fluoroscopy
+最近体检检查项目：electrocardiogram	Last check-up item: electrocardiogram
+最近体检检查项目：five sense organ test	Last check-up item: eye, ear, nose and throat
+最近体检检查项目：internal medicine	Last check-up item: internal medicine
+最近体检检查项目：kidney function test	Last check-up item: kidney function test
+最近体检检查项目：lipids profile test	Last check-up item: lipid profile
+最近体检检查项目：liver function test	Last check-up item: liver function test
+最近体检检查项目：male or female specialist	Last check-up item: gynaecology or andrology
+最近体检检查项目：others	Last check-up item: other
+最近体检检查项目：physical examination	Last check-up item: physical examination
+最近体检检查项目：routine blood test	Last check-up item: routine blood test
+最近体检检查项目：routine urine test	Last check-up item: routine urine test
+最近体检检查项目：surgical	Last check-up item: surgical
+医保办理渠道：所报告类别组合：Through Which Agency Did You Purchase Your Primary Plan	Health insurance purchase channel
+医保参保地点：所报告类别组合：Where Did You Set Up Your Insurance Account	Health insurance enrolment location
+医保年缴费：Your Out-of-Pocket Yearly Premium	Health insurance out-of-pocket annual premium
+医保年缴费：所报告类别组合：Pay Out-of-pocket Ann. Premium: Urban Employee Medical Insurance (Yibao)?	Out-of-pocket annual premium: urban employee medical insurance
+医保报销方式：所报告类别组合：Ways of Reimbursement	Health insurance reimbursement method
+医保缴费承担者：children	Health insurance premium paid by: children
+医保缴费承担者：government	Health insurance premium paid by: government
+医保缴费承担者：myself	Health insurance premium paid by: self
+医保缴费承担者：others	Health insurance premium paid by: others
+医保缴费承担者：r s union	Health insurance premium paid by: union
+医保缴费承担者：relatives	Health insurance premium paid by: relatives
+医保缴费承担者：rsunion	Health insurance premium paid by: union (alternative item)
+医保缴费承担者：work unit	Health insurance premium paid by: work unit
+无医保原因：Reason for Not Having A Health Insurance	Reason for no health insurance
+既往医保覆盖：Have Health Insurance Before	Previously had health insurance
+早期轮医疗问项 ea001：Med. Ins. from Prev. Wave Correct? Urban Employee Medical Insurance (Yibao)	Early waves ea001: previous-wave urban employee medical insurance confirmed
+社会医保年缴费	Annual social health insurance premium
+社会医保类型（2020六分类）	Social health insurance type (2020, six categories)
+补充医疗保险：Do You Have Supplemental Insurance to This Plan	Supplemental health insurance
+一共领了多少钱	Total amount received
+一般居民住宅2	Ordinary residential housing (item 2)
+下面我们想了解家，家户成员包括，过去一个月在以下各项消费中的支出	Household spending in the past month
+下面我们想了解家，家户成员包括，过去一年在以下各项消费中的支出	Household spending in the past year
+下面我们想了解您家过去一个月在以下各项消费中的支出	Household spending in the past month (alternative item)
+下面我们想了解您家过去一年在以下各项消费中的支出	Household spending in the past year (alternative item)
+下面的哪些家户成员从政府领取了	Household members receiving government transfers
+买/建/换这房子您家自己付了多少钱	Own payment to buy or build the house
+从外面回来要爬多少个阶梯才能到家门口	Number of steps to the front door
+他们一共还欠您家多少钱	Total amount owed to the household
+以下哪个家户成员是家庭财务受访者	Household financial respondent
+住宅是否有无障碍通道	Home has barrier-free access
+你家是不是可以自由卖房	Household can freely sell the house
+其中可灌溉面积是多少亩	Irrigable land area (mu)
+冰箱冰柜：您家有下列物品吗	Owns refrigerator or freezer
+加工机械：您家有下列固定资产吗	Owns processing machinery
+厕所是什么样的	Toilet type
+同样房子当时的市场价格是多少	Market price of the same house at the time
+名下的房产出租了吗	Owned property rented out
+因为疫情的影响，从春节到现在，家的个体经营和私营企业是否得到下列补贴或者补助	Pandemic subsidies received by household business
+因为疫情的影响，家以及家的家户成员，包括，是否得到的政府给予的疫情补助	Government pandemic subsidies received by household
+因为疫情的影响，家的个体经营和私营企业状况是否发生了变化	Change in household business due to the pandemic
+如果有的话	If any
+家具：您家有下列物品吗	Owns furniture
+家就是否有集体分配的土地	Household has collectively allocated land
+家或其家户成员，曾经是还是现在是	Household ever or currently in a welfare category
+家或者家的家户成员，包括，是否曾经是或现在是五保户/老人、低保户/老人、特困户/老人或贫困户	Household ever or currently a welfare or poverty household
+家户年度其他补助	Household annual other subsidies
+家是否在住房屋顶、农业大棚或其他地方铺设太阳能电池板，从而发电给自家用，多余的电量卖给国家电网	Household has solar panels for own power
+家用电脑：您家有下列物品吗	Owns home computer
+已报告循环项任一：上面提到的的工资有没有扣除各类保险、所得税、住房公积金或其他杂费	Any reported item: wage net of insurance, tax and housing fund
+已报告循环项任一：下面的哪些家户成员从政府领取了	Any reported item: household members receiving government transfers
+已报告循环项任一：如果想卖的话，您家是不是可以自由卖房	Any reported item: household can freely sell the house
+已报告循环项任一：您家是否正在用按揭贷款来购买、建造或装修房屋	Any reported item: mortgage for buying, building or renovating the house
+已报告循环项任一：既然收入很难维持日常生活，家是如何度过难关的呢	Any reported item: coping when income is insufficient
+已报告循环项任一：是否继承过遗产	Any reported item: ever inherited
+已报告循环项任一：有没有进行确权	Any reported item: land rights certified
+已报告循环项任一：过去一年和	Any reported item: past year (respondent and spouse)
+已报告循环项任一：过去一年您家是否从别人	Any reported item: household rented land from others in the past year
+已报告循环项任一：过去一年您家是否将出租给了其他人	Any reported item: household rented out land in the past year
+已报告循环项任一：过去一年，从事这些农业活动的家户成员有哪些	Any reported item: household members in farm work in the past year
+已报告循环项任一：过去一年，从事这项个体经营或私营企业的家户成员有哪些	Any reported item: household members in self-employment in the past year
+已报告循环项任一：过去一年，有没有从事农业方面的工作	Any reported item: farm work in the past year
+已报告循环项任一：过去一年，有没有领到下列收入	Any reported item: income received in the past year
+已报告循环项任一：过去一年，有没有领到下列的哪种收入	Any reported item: income types received in the past year
+已报告循环项任一：过去一年，有没有领到下列转移支付收入	Any reported item: transfer income in the past year
+已报告循环项任一：过去一年，有没有领工资	Any reported item: wage received in the past year
+已报告循环项任一：过去一年，有没有领工资，包括奖金，不包括退休工资	Any reported item: wage or bonus (excluding pension) in the past year
+已报告循环项任一：这项活动属于什么行业	Any reported item: industry of the activity
+已报告循环项均值：How Much You Rent Out	Reported items mean: rent received
+已报告循环项均值：一共领了多少钱	Reported items mean: total amount received
+已报告循环项均值：不包括固定资本成本，您能否精确估计一下您家过去一年从这项活动净赚多少钱	Reported items mean: net business income in the past year
+已报告循环项均值：买/建/换这所房子你家花了多少钱	Reported items mean: cost of buying or building the house
+已报告循环项均值：从集体分配到的有多少亩	Reported items mean: collectively allocated land (mu)
+已报告循环项均值：其中可灌溉面积是多少亩	Reported items mean: irrigable land (mu)
+已报告循环项均值：加载HA008是答案	Reported items mean: HA008 answer
+已报告循环项均值：加载HA008的答案	Reported items mean: HA008 answer (alternative item)
+已报告循环项均值：同样房子当时的市场价格是多少	Reported items mean: market price of the same house at the time
+已报告循环项均值：如果出租的话，每亩每年的租金会是多少	Reported items mean: potential annual rent per mu
+已报告循环项均值：当前的市场价是多少	Reported items mean: current market price
+已报告循环项均值：您家从集体分配到的有多少亩	Reported items mean: household collectively allocated land (mu)
+已报告循环项均值：您家有下列物品吗	Reported items mean: durable goods owned
+已报告循环项均值：您装修房屋花了多少钱	Reported items mean: renovation cost
+已报告循环项均值：扣除税和缴纳的社会保险，过去一年他/她一共领了多少钱	Reported items mean: net income after tax and social insurance in the past year
+已报告循环项均值：拥有产权的比重是	Reported items mean: share of ownership
+已报告循环项均值：拥有多少金融资产	Reported items mean: financial assets
+已报告循环项均值：考虑一下，如果没有疫情	Reported items mean: counterfactual without the pandemic
+已报告循环项均值：被扣除的/上交的个人所得税、各类保险、住房公积金或其他杂费一共是多少元	Reported items mean: deducted tax, insurance and housing fund
+已报告循环项均值：过去一年一共领了多少钱	Reported items mean: total received in the past year
+已报告循环项均值：过去一年和	Reported items mean: past year (respondent and spouse)
+已报告循环项均值：过去一年您和您的配偶出租收到的租金是多少	Reported items mean: rent received by respondent and spouse in the past year
+已报告循环项均值：过去一年您家出租	Reported items mean: household rented out in the past year
+已报告循环项均值：过去一年您家出租了多少亩	Reported items mean: land rented out in the past year (mu)
+已报告循环项均值：过去一年您家出租，赚了多少钱	Reported items mean: income from renting out in the past year
+已报告循环项均值：过去一年您家租用了多少亩	Reported items mean: land rented in the past year (mu)
+已报告循环项均值：过去一年您家租用付出的租金是多少	Reported items mean: rent paid in the past year
+已报告循环项均值：过去一年您家租用地花了多少钱	Reported items mean: cost of renting land in the past year
+已报告循环项均值：过去一年，有没有领到下列转移支付收入	Reported items mean: transfer income in the past year
+已报告循环项均值：过去一年，缴纳的税和社会保险一共有多少钱	Reported items mean: tax and social insurance paid in the past year
+已报告循环项均值：还欠银行或其他金融机构的大笔贷款	Reported items mean: large loans owed to banks
+已报告循环项均值：这房子的建筑面积是多大	Reported items mean: house floor area
+已报告循环项均值：这所房子当前的市场价是多少	Reported items mean: current market price of the house
+已报告循环项类别：你家是不是可以自由卖房	Reported item category: household can freely sell the house
+已报告循环项类别：您上次访问时回答的住宅是怎么处置的	Reported item category: disposal of previous residence
+已报告循环项类别：您家现在的房子是哪些非家户成员的	Reported item category: non-household owner of current house
+已报告循环项类别：房子的来源是什么	Reported item category: source of the house
+已报告循环项类别：扣除税和缴纳的社会保险，过去一年他/她一共领了多少钱	Reported item category: net income after tax and social insurance
+已报告循环项类别：租金为0的原因是什么	Reported item category: reason for zero rent
+已报告循环项类别：考虑一下，如果没有疫情	Reported item category: counterfactual without the pandemic
+已报告循环项类别：被扣除的/上交的个人所得税、各类保险、住房公积金或其他杂费一共是多少元	Reported item category: deducted tax, insurance and housing fund
+已报告循环项类别：被扣除的或上交的个人所得税、各类保险、住房公积金或其他杂费一共是多少元	Reported item category: deducted tax, insurance and housing fund (alternative item)
+已报告循环项类别：过去一年一共领了多少钱	Reported item category: total received in the past year
+已报告循环项类别：过去一年，缴纳的税和社会保险一共有多少钱	Reported item category: tax and social insurance paid in the past year
+已报告循环项类别：这所房子归谁所有	Reported item category: owner of the house
+已报告循环项类别：这项活动属于什么行业	Reported item category: industry of the activity
+平均而言，您家一个月花费多少钱	Average monthly household spending
+您家户成员的单位提供多少住房补贴来支付租金	Employer housing subsidy for rent
+您家支付的租金是否低于市场价	Rent below market price
+您家是低保户吗	Household receives minimum living allowance
+您家是否有集体分配的耕地、林地、牧场或水塘，或者从别人那里租用了耕地、林地、牧场或水塘	Household has allocated or rented farmland, forest, pasture or pond
+您家是否正在用按揭贷款来购买、建造或装修您的房子	Mortgage for buying, building or renovating the house
+您家是否正在用银行按揭贷款来购买您的这些房子	Bank mortgage for these houses
+您家是建档立卡贫困户吗	Registered poor household
+您家有下列固定资产吗	Owns fixed assets
+您家有下列物品吗	Owns durable goods
+您家有其他500元及以上的其他耐用品或固定资产吗	Owns other durables or fixed assets worth 500 yuan or more
+您家现在住的房子要付租金吗	Pays rent for current house
+您家现在的房子归谁所有	Owner of current house
+您家现在的房子是哪些非家户成员的	Non-household owner of current house
+您家翻盖过房子吗	House rebuilt
+您家自己付了多少钱	Household's own payment
+您家自己生产农产品吗	Household produces own farm products
+您家装修过房子吗	House renovated
+您家过去一年养过牲畜	Raised livestock in the past year
+您家过去一年得到低保了吗	Received minimum living allowance in the past year
+您家过去一年是否从事了种植业或林业	Crop farming or forestry in the past year
+您家过去一年有没有得到生产性保险赔付	Received production insurance payout in the past year
+您家过去一年有没有收到下列哪种捐助或补偿	Received donations or compensation in the past year
+您家过去一年有没有收到下列政府补助	Received government subsidies in the past year
+您家过去一年有没有收到下列政府补助，社会捐助或者补偿	Received government subsidies, donations or compensation in the past year
+您家还欠其他家庭、个人或单位的钱总数是多少	Total owed to other households, individuals or organisations
+您或其他家户成员还有几处其他的房产	Number of other properties owned
+您能否精确估计一下家过去一年从这项经营活动净赚或亏损多少钱	Net business profit or loss in the past year
+房子的来源是什么	Source of the house
+手机：您家有下列物品吗	Owns mobile phone
+抽水机：您家有下列固定资产吗	Owns water pump
+拖拉机：您家有下列固定资产吗	Owns tractor
+摩托车：您家有下列物品吗	Owns motorcycle
+既然收入很难维持日常生活，家是如何度过难关的呢	Coping when income is insufficient
+是独立的平房，还是大杂院	Detached single-storey house or shared courtyard
+最近一周，不包括客人	Past week, excluding guests
+最近一周，家花了多少钱购买食品，不包括摆酒、办酒席、外出就餐、购买香烟、酒水等	Past week food spending (excluding banquets, eating out, tobacco and alcohol)
+最近一周，您家的客人在您家吃了几顿饭	Past week meals eaten by guests
+最近一周，您家的客人在您家吃了几顿饭，按人次计算	Past week guest meals (person-meals)
+最近一周，您家花了多少钱外出就餐等	Past week spending on eating out
+最近一周，您家花了多少钱外出就餐，不包括摆酒和办酒席	Past week spending on eating out (excluding banquets)
+最近一周，您家花了多少钱购买食品，不包括摆酒、办酒席、外出就餐、购买香烟、酒水等	Past week food spending (excluding banquets, eating out, tobacco and alcohol; alternative item)
+最近一周，您家花了多少钱购买食品，包括自家生产和消费的农产品，不包括外出就餐、购买香烟、酒水等	Past week food spending including own farm products
+最近一周，您家花了多少钱购买香烟、酒水等	Past week spending on tobacco and alcohol
+最近一周，您家里一般有几口人吃饭	Past week number of people eating at home
+最近一周，您家里人消费的自家生产的农产品在市场上卖的话值多少钱	Past week market value of own farm products consumed
+有下列农用固定资产吗	Owns farm fixed assets
+有下列物品吗	Owns goods
+本人及配偶月租金收入	Respondent and spouse monthly rental income
+机引农具：您家有下列固定资产吗	Owns tractor-drawn implements
+汽车：您家有下列物品吗	Owns car
+洗衣机：您家有下列物品吗	Owns washing machine
+照相机：您家有下列物品吗	Owns camera
+牲畜水产自用比例	Share of livestock and aquatic products for own use
+现在还有没有人或单位欠您家钱没还的	Others currently owe the household money
+现在，您家所有的家禽、家畜	Current poultry and livestock
+现在，您家所有的家禽、家畜和水产品加起来一共值多少钱	Current value of poultry, livestock and aquatic products
+珠宝贵金属：您家有下列物品吗	Owns jewellery or precious metals
+用于家庭生产、个体经营或开办私营企业的其他固定资产现在值多少钱	Current value of other business fixed assets
+用于家庭生产、个体经营或开办私营企业的非农用固定资产现在值多少钱	Current value of non-farm business fixed assets
+电动自行车：您家有下列物品吗	Owns electric bicycle
+电视：您家有下列物品吗	Owns television
+畜产品自用比例	Share of livestock products for own use
+空调：您家有下列物品吗	Owns air conditioner
+组合音响：您家有下列物品吗	Owns stereo system
+考虑一下，如果没有疫情，家的家户成员，包括，可能会有一些个体经营和私营企业收入，但是因为疫情的原因，情况可能发生变化	Change in business income due to the pandemic
+考虑一下，如果没有疫情，家的家户成员，包括，可能会有一些农业收入，但是因为疫情的原因，情况可能发生变化	Change in farm income due to the pandemic
+脱粒机：您家有下列固定资产吗	Owns threshing machine
+自从上次访问以来，您家有没有得到	Received since last interview
+自来水是否经过自来水厂处理	Tap water treated at a waterworks
+自疫情发生以来，家是否停止付房租，房贷以及水电煤气等费用	Stopped paying rent, mortgage or utilities since the pandemic
+该住房在第几层	Floor of the dwelling
+过去一年您家借出去的钱一共得到多少利息	Interest received on loans in the past year
+过去一年，从事这些农业活动的家户成员有哪些	Household members in farm work in the past year
+过去一年，从事这项个体经营或私营企业的家户成员有哪些	Household members in self-employment in the past year
+过去一年，你们家买牲畜及水产品一共花了多少钱	Spending on buying livestock and aquatic products in the past year
+过去一年，你们家养的牲畜生产出来的副产品	Livestock by-products in the past year
+过去一年，你们家养的牲畜生产出来的副产品，比如鸡蛋、牛奶、羊毛、羊绒、羊皮，加起来一共值多少钱，包括所有卖出去的和自家消费的	Value of livestock by-products in the past year
+过去一年，你们家卖出去的和自家消费的牲畜及水产品加起来一共值多少钱	Value of livestock and aquatic products sold or consumed in the past year
+过去一年，养这些牲畜及水产品一共花了多少钱，包括喂养费、医药费、放牧费、畜舍栅栏费、雇工费等	Cost of raising livestock and aquatic products in the past year
+过去一年，家从以上种植业/林业生产以及野生农林产品的采集中，一共得到多少净收入	Net income from crops, forestry and foraging in the past year
+过去一年，家的家户成员，包括	Household members in the past year
+过去一年，家，从牲畜和水产品养殖活动以及野生动物和水产品捕捞活动中，一共得到多少净收入	Net income from livestock, aquaculture, hunting and fishing in the past year
+过去一年，您家为了农业生产	Farm production inputs in the past year
+过去一年，您家为了农业生产和林业生产	Farm and forestry production inputs in the past year
+过去一年，您家家户成员从事几项个体经营活动或开办几家私营企业	Number of household businesses in the past year
+过去一年，您家是否有家户成员从事某些个体经营或开办私营企业	Household member self-employed in the past year
+过去一年，您家有没有从事农业方面的工作	Household farm work in the past year
+过去一年，您家生产的农产品和林产品	Farm and forest products in the past year
+过去一年，您家生产的农产品和林产品加起来一共值多少钱	Value of farm and forest products in the past year
+过去一年，您家的家户成员	Household members in the past year (alternative item)
+过去一年，除了您和您的配偶，您家其他家庭成员有没有从事种地、管理果树、采集农林产品、养鱼、打鱼、养牲畜等农业活动，或者去市场销售自家生产的农	Other household members in farm work in the past year
+还有多少贷款没还清	Outstanding loan balance
+这房子的建筑面积是多大	House floor area
+这所房子当前的市场价是多少	Current market price of the house
+这所房子是上次访问时，您居住的房屋吗	Same house as at last interview
+除了出租房屋或者土地，过去一年和	Other income besides renting property or land in the past year
+除了刚才提到的耐用品和固定资产，和	Other assets besides durables and fixed assets
+除了您家现在的住房以外，您或其他家户成员是否拥有其他房产	Owns other property besides current house
+如果不清楚具体年份，从以下选项中选择：1	Approximate year (option 1)
+已报告循环项任一：的房产是完全属于和	Any reported item: property wholly owned by respondent and spouse
+已报告循环项任一：的房子是否出租	Any reported item: property rented out
+已报告循环项任一：的时候，的产权是怎么样的	Any reported item: property ownership at acquisition
+已报告循环项均值：为了取得或建成的房子，当时花了多少钱	Reported items mean: cost to acquire or build the property
+已报告循环项均值：当前主要受访者及配偶产权比例	Reported items mean: current ownership share of respondent and spouse
+已报告循环项均值：当前其他人产权比例	Reported items mean: current ownership share of others
+已报告循环项均值：当前子女及配偶产权比例	Reported items mean: current ownership share of children and their spouses
+已报告循环项均值：房子的市场租金是多少	Reported items mean: market rent of the property
+已报告循环项均值：房子的建筑面积是多大	Reported items mean: property floor area
+已报告循环项均值：现在，的房子的市场价值是多少	Reported items mean: current market value of the property
+已报告循环项均值：的房子每月的租金是多少	Reported items mean: monthly rent of the property
+已报告循环项类别：与的时候相比，现在的产权结构发生变化了吗	Reported item category: change in ownership structure
+已报告循环项类别：的房产所属的房子类型	Reported item category: property type
+已报告循环项类别：的房产是位于农村还是城市	Reported item category: property in rural or urban area
+您正在居住的房子兼作生产经营用房吗	Current home also used for business
+您正在居住的房子的宅基地的面积有多大	Homestead area of current home
+正在居住的房子所属建筑的类型	Building type of current home
+正在居住的房子是位于农村还是城市	Current home in rural or urban area
+正在居住的房子的产权是怎么样的	Ownership of current home
+正在居住的房子的使用面积是多少	Usable floor area of current home
+除了下面列出的房产，和	Other properties besides those listed
+是独立的平房，还是大杂院，Independentstory独立的平房Compound大杂院	Detached single-storey house or shared courtyard (alternative item)
+本建筑是什么结构	Building structure
+这个住房兼作生产经营用房吗	Dwelling also used for business
+这个房子是什么时候建成的	Year house was built
+住宅地面状况	Floor condition of dwelling
+住宅建筑结构	Dwelling structure
+住宅建筑面积	Dwelling floor area
+住宅有供暖	Dwelling has heating
+住宅有固定电话	Dwelling has landline phone
+住宅有宽带网络	Dwelling has broadband
+住宅有电梯	Dwelling has lift
+住宅有管道燃气	Dwelling has piped gas
+住宅有自来水	Dwelling has tap water
+住宅通电	Dwelling has electricity
+住宅集中供暖	Dwelling has central heating
+住所至最近厕所距离	Distance from home to nearest toilet
+冲水厕所	Flush toilet
+卧室数量	Number of bedrooms
+厕所数量	Number of toilets
+厨房数量	Number of kitchens
+客厅数量	Number of living rooms
+室内热水淋浴设施	Indoor hot shower
+居住多层楼房	Lives in a multi-storey building
+阳台数量	Number of balconies
+主要取暖能源	Main heating fuel
+主要烹饪燃料	Main cooking fuel
+住宅室内冷热感	Perceived indoor temperature comfort
+住宅有空气净化器	Dwelling has air purifier
+住宅清洁程度	Dwelling cleanliness
+医生建议住院：Whether Need Inpatient Care	Doctor advised hospitalization
+年住院总费用：The Amount of Total Cost of the Hospitalizations	Annual total hospitalization cost
+年住院自付费用：The Amount of Self Payment of Total Cost of the Hospitalizations	Annual out-of-pocket hospitalization cost
+提前出院原因：Reasons Leave Hospital Before Recovered	Reason for leaving hospital before recovery
+早期轮医疗问项 ee007：Whether The Hospital Same With ed011	Early waves ee007: same hospital as ed011
+早期轮医疗问项 ee012：Location of Facility	Early waves ee012: facility location
+早期轮医疗问项 ee012：所报告类别组合：The Health Care Provider Located County	Early waves ee012: county of the health care provider
+最近住院交通方式	Transport mode for last hospitalization
+最近住院交通费用：The Total Transportation Cost to the Facility	Transport cost for last hospitalization
+最近住院医疗费用：The Amount of Total Medical Cost for Hospitalization	Medical cost of last hospitalization
+最近住院单程交通时间	One-way travel time for last hospitalization
+最近住院原因：The Reason for Hospitalization	Reason for last hospitalization
+最近住院护工费用：The Amount of Total Cost for Hired Nurse	Hired carer cost for last hospitalization
+最近住院报销险种：公费医疗	Last hospitalization reimbursed by: government medical insurance
+最近住院报销险种：其他医疗保险	Last hospitalization reimbursed by: other medical insurance
+最近住院报销险种：单位报销	Last hospitalization reimbursed by: employer
+最近住院报销险种：城乡居民医疗保险	Last hospitalization reimbursed by: urban-rural resident medical insurance
+最近住院报销险种：城镇居民医疗保险	Last hospitalization reimbursed by: urban resident medical insurance
+最近住院报销险种：城镇职工医疗保险	Last hospitalization reimbursed by: urban employee medical insurance
+最近住院报销险种：新型农村合作医疗	Last hospitalization reimbursed by: New Rural Cooperative Medical Scheme
+最近住院报销险种：无保险	Last hospitalization reimbursed by: no insurance
+最近住院机构所有制：Public/Private The Facility for Your Hospitalization LY	Last hospitalization facility: public or private
+最近住院机构等级：The Level of the Facility	Last hospitalization facility level
+最近住院机构类型：The Type of Health Facility for Last Inpatient Care Type of Health Facility for	Last hospitalization facility type
+最近住院机构类型：The Type of The Facility for Your Hospitalization LY	Last hospitalization facility type (alternative item)
+最近住院机构类型：Type of Health Servie Facility	Last hospitalization facility type (health service facility)
+最近住院机构距离：How Many Kilometers is it the Provider from Your Home	Distance to last hospitalization facility (km)
+最近住院红包：Did You Give Red Envelopes to the Doctors at the Last Inpatient Visit?	Gave red envelopes to doctors at last hospitalization
+最近住院自付药费：The Amount of Total Pay Out of Pocket of Medical Cost for Hospitalization	Out-of-pocket medical cost of last hospitalization
+最近住院自付费用：OOP of Hospitalization	Out-of-pocket cost of last hospitalization
+最近住院自付费用：The Amount of Total Pay Out of Pocket for Cost of Hospitalization	Out-of-pocket total cost of last hospitalization
+最近住院药费：The Amount of Total Medical Cost for Visit	Drug cost of last hospitalization
+最近住院费用承担者：Who Contributes Most for Cost for Pay Out of Pocket Cost	Main payer of last hospitalization out-of-pocket cost
+最近住院费用承担者：Who Contributes Most of the Out-Of-Pocket Cost for the Last Inpatient Visit?	Main payer of last hospitalization out-of-pocket cost (alternative item)
+最近住院食宿交通费：The Amount of Total Cost for Transportation, Food, Accommodation	Transport, food and accommodation cost of last hospitalization
+最近出院原因：Reasons Leave Hospital	Reason for leaving hospital
+未住院原因：The Reason for Not Seeking Hospitalization	Reason for not seeking hospitalization
+需要住院而未住院：Y/N Need Inpatient Care But You Did Not Get	Needed hospitalization but not received
+子女婚姻礼金已报总额	Reported total wedding gifts for children
+子女婚姻购房已报总额	Reported total housing purchase for children's marriage
+家户兄弟姐妹支持支出	Support given to siblings
+家户兄弟姐妹支持收入	Support received from siblings
+家户兄弟姐妹给予实物已报年金额	Annual in-kind transfers from siblings
+家户兄弟姐妹给予现金已报年金额	Annual cash transfers from siblings
+家户其他亲友支持支出	Support given to other relatives and friends
+家户其他亲友支持收入	Support received from other relatives and friends
+家户其他亲友礼金支出	Gift money given to other relatives and friends
+家户其他亲友礼金收入	Gift money received from other relatives and friends
+家户其他亲属给予现金已报年金额	Annual cash transfers from other relatives
+家户子女给予实物已报年金额	Annual in-kind transfers from children
+家户子女给予现金已报年金额	Annual cash transfers from children
+家户孙辈给予实物已报年金额	Annual in-kind transfers from grandchildren
+家户孙辈给予现金已报年金额	Annual cash transfers from grandchildren
+家户宴请支出	Household banquet spending
+家户父母给予实物已报年金额	Annual in-kind transfers from parents
+家户父母给予现金已报年金额	Annual cash transfers from parents
+家户给予兄弟姐妹实物已报年金额	Annual in-kind transfers to siblings
+家户给予兄弟姐妹现金已报年金额	Annual cash transfers to siblings
+家户给予子女实物已报年金额	Annual in-kind transfers to children
+家户给予子女现金已报年金额	Annual cash transfers to children
+家户给予孙辈实物已报年金额	Annual in-kind transfers to grandchildren
+家户给予孙辈现金已报年金额	Annual cash transfers to grandchildren
+家户给予父母实物已报年金额	Annual in-kind transfers to parents
+家户给予父母现金已报年金额	Annual cash transfers to parents
+家户给予配偶父母实物已报年金额	Annual in-kind transfers to spouse's parents
+家户给予配偶父母现金已报年金额	Annual cash transfers to spouse's parents
+家户配偶父母给予实物已报年金额	Annual in-kind transfers from spouse's parents
+家户配偶父母给予现金已报年金额	Annual cash transfers from spouse's parents
+已报收到子女大额赠予	Reported large gifts from children
+已报给予子女大额赠予	Reported large gifts to children
+曾为子女婚姻购房	Ever bought housing for a child's marriage
+曾为子女提供聘礼嫁妆	Ever provided bride price or dowry for a child
+曾收到子女大额赠予	Ever received large gifts from children
+曾收到父母大额赠予	Ever received large gifts from parents
+曾给予子女大额赠予	Ever gave large gifts to children
+曾给予父母大额赠予	Ever gave large gifts to parents
+曾给予配偶父母大额赠予	Ever gave large gifts to spouse's parents
+给予其他亲属支持	Gives support to other relatives
+给予子女支持	Gives support to children
+给予孙辈支持	Gives support to grandchildren
+给予岳父母公婆支持	Gives support to parents-in-law
+给予朋友支持	Gives support to friends
+给予父母支持	Gives support to parents
+获得其他亲属支持	Receives support from other relatives
+获得子女支持	Receives support from children
+获得孙辈支持	Receives support from grandchildren
+获得岳父母公婆支持	Receives support from parents-in-law
+获得朋友支持	Receives support from friends
+获得父母支持	Receives support from parents
+居住地为农村	Lives in a rural area
+本地医疗服务满意度：Satisfaction with Quality, Cost, and Convenience of Local Health Care	Satisfaction with local health care
+牙科费用承担者：Contribute Most for Paying	Main payer of dental costs
+牙科费用承担者：Who Paid Most of the Out-Of-Pocket Cost?	Main payer of dental out-of-pocket costs
+社区养老服务类型：aged care service centers	Community elderly service: aged care centre
+社区养老服务类型：community care	Community elderly service: community care
+社区养老服务类型：entertainment	Community elderly service: entertainment
+社区养老服务类型：health management	Community elderly service: health management
+社区养老服务类型：home visit	Community elderly service: home visit
+社区养老服务类型：regular medical examination	Community elderly service: regular check-up
+签约家庭医生：Family Doctor Signing Service	Signed up with a family doctor
+过去一年牙科就医次数：Times of  Dental Care	Dental visits in the past year
+过去一年牙科就医：Have Dentist for Dental Care	Dental visit in the past year
+过去一年牙科自付费用：Cost	Out-of-pocket dental cost in the past year
+过去一年牙科费用：Cost	Dental cost in the past year
+公共卫生服务券年领取金额	Annual public health service voucher amount
+早期轮 dc046：Air Quality Satisfication	Early waves dc046: satisfaction with air quality
+佩戴假牙	Wears dentures
+医生上门医疗：Did the Provider Visit You at Home	Doctor home visit
+患病未就医原因：Reason for Not Seeking A Visit to Hospital	Reason for not seeking care when ill
+患病未就医原因：What's The Main Reason for Not Seeking Medical Treatment?	Main reason for not seeking treatment when ill
+早期轮医疗问项 ed016：The Health Care Provider Located County	Early waves ed016: county of the health care provider
+最近门诊交通方式	Transport mode for last outpatient visit
+最近门诊交通时间：Travel Time (One-Way) to Outpatient Facility at Last Visit: Unit of Measurement	One-way travel time to last outpatient visit (unit)
+最近门诊交通费用：The Total Transportation Cost to the Facility	Transport cost for last outpatient visit
+最近门诊候诊时间	Waiting time at last outpatient visit
+最近门诊初诊复诊：A First Visit/A Follow-up Visit	Last outpatient visit: first or follow-up
+最近门诊单程交通时间	One-way travel time for last outpatient visit
+最近门诊总费用：Did You Pay at the Last Outpatient Visit?	Paid at last outpatient visit
+最近门诊总费用：The Amount of Total Cost of the Hospital Visit	Total cost of last outpatient visit
+最近门诊报销险种：公费医疗	Last outpatient visit reimbursed by: government medical insurance
+最近门诊报销险种：其他医疗保险	Last outpatient visit reimbursed by: other medical insurance
+最近门诊报销险种：单位报销	Last outpatient visit reimbursed by: employer
+最近门诊报销险种：城乡居民医疗保险	Last outpatient visit reimbursed by: urban-rural resident medical insurance
+最近门诊报销险种：城镇居民医疗保险	Last outpatient visit reimbursed by: urban resident medical insurance
+最近门诊报销险种：城镇职工医疗保险	Last outpatient visit reimbursed by: urban employee medical insurance
+最近门诊报销险种：新型农村合作医疗	Last outpatient visit reimbursed by: New Rural Cooperative Medical Scheme
+最近门诊报销险种：无保险	Last outpatient visit reimbursed by: no insurance
+最近门诊是否急诊：Ordinary Outpatient Service/An Emergency	Last outpatient visit: ordinary or emergency
+最近门诊是否自付	Last outpatient visit paid out of pocket
+最近门诊机构所有制：The Health Care Provider Public or Private	Last outpatient facility: public or private
+最近门诊机构等级：What is the Level of The Health Care Provider	Last outpatient facility level
+最近门诊机构类型：Health Care Ins	Last outpatient facility type
+最近门诊目的：consultation	Purpose of last outpatient visit: consultation
+最近门诊目的：medical check up	Purpose of last outpatient visit: check-up
+最近门诊目的：others	Purpose of last outpatient visit: other
+最近门诊目的：treatment of illness	Purpose of last outpatient visit: treatment of illness
+最近门诊红包：Y/N Give Red Envelopes to the Doctors	Gave red envelopes to doctors at last outpatient visit
+最近门诊自付药费：Did You Pay Out of Pocket for the Medicine at Last Outpatient Visit?	Paid out of pocket for medicine at last outpatient visit
+最近门诊自付药费：The Amount of Self Payment of The Total Medication Cost	Out-of-pocket medicine cost at last outpatient visit
+最近门诊自付费用：Self Paid Amount	Out-of-pocket cost of last outpatient visit
+最近门诊药费	Medicine cost at last outpatient visit
+最近门诊费用承担者：Who Paid Most of the Hospital Visit Fee	Main payer of last outpatient visit
+最近门诊费用承担者：Who Pay The Physical Examination Cost?	Main payer of check-up cost
+最近门诊距离：How Many Kilometers is it the Provider from Your Home	Distance to last outpatient facility (km)
+月门诊总费用：Total Cost	Monthly total outpatient cost
+月门诊自付费用：Self-Paid Part	Monthly out-of-pocket outpatient cost
+月门诊自付费用：The Amount of Self Paid Part	Monthly out-of-pocket outpatient cost (alternative item)
+门诊机构类型：chinese medicine hospital	Outpatient facility: TCM hospital
+门诊机构类型：community healthcare center	Outpatient facility: community health centre
+门诊机构类型：general hospital	Outpatient facility: general hospital
+门诊机构类型：healthcare post	Outpatient facility: health post
+门诊机构类型：others	Outpatient facility: other
+门诊机构类型：specialized hospital	Outpatient facility: specialty hospital
+门诊机构类型：township hospital	Outpatient facility: township hospital
+门诊机构类型：village clinic private clinic	Outpatient facility: village or private clinic
+门诊次数分机构：Times Visited Facility in Past 4 Weeks for Outpatient: Village/Private Clinic	Outpatient visits in past 4 weeks: village or private clinic
+门诊次数分机构：Total Times Visit / Been Visited by Hospital	Outpatient visits by facility: total
+门诊次数分机构：已回答机构合计：How Many Times did You Visit the Medical Facility	Outpatient visits by facility: sum over reported facilities
+子女家庭最大收入降幅	Largest income drop among children's households
+正月收到礼金减少	Less gift money received at Lunar New Year
+正月礼金收入减少额	Reduction in gift money received at Lunar New Year
+正月红包支出减少	Less red-envelope spending at Lunar New Year
+正月红包支出减少额	Reduction in red-envelope spending at Lunar New Year
+疫情使子女家庭收入减少	Pandemic reduced children's household income
+疫情后与子女关系变差	Relationship with children worsened after the pandemic
+疫情无法回家子孙人数	Children and grandchildren unable to return home during the pandemic
+疫情正月夫妻主要共同居住	Couple lived together during the pandemic Lunar New Year
+疫情阻碍亲友探访	Pandemic prevented visits from relatives and friends
+疫情阻碍子女孙辈回家	Pandemic prevented children and grandchildren returning home
+停止外出戴口罩月数	Months since stopping mask wearing outdoors
+疫情后外出戴口罩状态	Mask wearing outdoors after the pandemic
+2020轮 va003：Masking During the Pandemic	2020 wave va003: mask wearing during the pandemic
+2020轮 va004：Masking Nowadays	2020 wave va004: mask wearing nowadays
+2020轮 va007：Attitude Towards Government Interventions	2020 wave va007: attitude towards government interventions
+2020轮 vb012：COVID Tested	2020 wave vb012: tested for COVID-19
+2020轮 vc000：Days of Longest Self-Isolation During the Pandemic	2020 wave vc000: days of longest self-isolation
+2020轮 vc002：Times of Going Outdoors During the Lunar New Year Outbreak	2020 wave vc002: times going outdoors during the Lunar New Year outbreak
+2020轮 vc003：Time Spent Outdoors During the Lunar New Year Outbreak	2020 wave vc003: time outdoors during the Lunar New Year outbreak
+2020轮 vc016：Sleeping During the Lunar New Year Outbreak	2020 wave vc016: sleep during the Lunar New Year outbreak
+2020轮 vd001：Days of Isolation at This Level	2020 wave vd001: days of isolation at this level
+2020轮 vd002：Days of Outdoor Dancing Cancellation	2020 wave vd002: days outdoor dancing was cancelled
+2020轮 vd003：Days of Cancellation of Public Recreation Playing Mahjong and Cards	2020 wave vd003: days public mahjong and cards were cancelled
+暴露项：2020轮 va001：Avoid Gatherings	2020 wave va001: avoided gatherings
+暴露项：2020轮 va001：Avoid Handshaking	2020 wave va001: avoided handshaking
+暴露项：2020轮 va001：Avoid Travels	2020 wave va001: avoided travel
+暴露项：2020轮 va001：Masking	2020 wave va001: wore masks
+暴露项：2020轮 va001：Others	2020 wave va001: other protective measures
+暴露项：2020轮 va001：Social Distancing	2020 wave va001: social distancing
+暴露项：2020轮 va001：Using Disinfectant	2020 wave va001: used disinfectant
+暴露项：2020轮 va001：Washing Hands	2020 wave va001: washed hands
+暴露项：2020轮 va002：Friends, Colleagues, Community	2020 wave va002: information from friends, colleagues or community
+暴露项：2020轮 va002：Internet	2020 wave va002: information from internet
+暴露项：2020轮 va002：Medical practitioners	2020 wave va002: information from medical practitioners
+暴露项：2020轮 va002：Newspaper	2020 wave va002: information from newspapers
+暴露项：2020轮 va002：No External Sources	2020 wave va002: no external information sources
+暴露项：2020轮 va002：Others	2020 wave va002: information from other sources
+暴露项：2020轮 va002：Posters	2020 wave va002: information from posters
+暴露项：2020轮 va002：Radio	2020 wave va002: information from radio
+暴露项：2020轮 va002：Televisions	2020 wave va002: information from television
+暴露项：2020轮 va002：Village broadcasts	2020 wave va002: information from village broadcasts
+暴露项：2020轮 va006：Food	2020 wave va006: stocked food
+暴露项：2020轮 va006：Masks and disinfectants	2020 wave va006: stocked masks and disinfectants
+暴露项：2020轮 vb005：Building Lockdown	2020 wave vb005: building lockdown
+暴露项：2020轮 vb005：No Quarantine Experience	2020 wave vb005: no quarantine experience
+暴露项：2020轮 vb005：Travels	2020 wave vb005: quarantine after travel
+暴露项：2020轮 vd001：No Entry Into Residential Area for Non-Residents	2020 wave vd001: no entry for non-residents
+暴露项：2020轮 vd001：No Restrictions on Entry and Exit	2020 wave vd001: no entry or exit restrictions
+暴露项：2020轮 vd001：Residential Area Completely Shut Down	2020 wave vd001: residential area completely shut down
+暴露项：2020轮 vd001：Restricted Entry for Non-Residents	2020 wave vd001: restricted entry for non-residents
+暴露项：2020轮 vd001：Restricted Entry or Exit for Residents	2020 wave vd001: restricted entry or exit for residents
+熟人新冠确诊或疑似	Acquaintance with confirmed or suspected COVID-19
+你是否从人寿保险中领取过赔付金	Ever received life insurance payout
+你购买的人寿保险是哪一种	Type of life insurance
+如果您将来老了干不动工作了，您认为生活来源主要将是什么	Expected main source of support in old age
+对于，您总共需要补缴多少钱	Total pension back-payment required
+已报告循环项任一：您以后可以从中领取养老金吗	Any reported item: can receive pension in future
+已报告循环项任一：您有没有查看过您的的账户余额	Any reported item: checked pension account balance
+已报告循环项任一：您预计将来可以领取或目前正在缴费的需要您个人或单位缴费吗	Any reported item: pension requires individual or employer contributions
+已报告循环项均值：对于，到现在为止您在其他省/市可以用来计算养老金或退休金的工龄/社会保险缴费年限或视同缴费年限一共有多少年	Reported items mean: pension contribution years in other provinces
+已报告循环项均值：对于，到现在为止您在本省/市可以用来计算养老金或退休金的工龄/社会保险缴费年限或视同缴费年限一共有多少年	Reported items mean: pension contribution years in this province
+已报告循环项均值：已报告养老保险补缴金额均值	Reported items mean: pension back-payment amount
+已报告循环项均值：您预计将来可以领取或目前正在缴费的需要缴费吗	Reported items mean: pension requires contributions
+已报告循环项均值：请问您给这个养老保险缴费或以其它方式参加多少年了	Reported items mean: years contributing to this pension
+已报告循环项均值：预期养老金领取年龄	Reported items mean: expected pension age
+已报告循环项类别：对于，您目前是自己上社保还是通过单位上社保	Reported item category: social insurance paid by self or employer
+已报告循环项类别：您的，目前在哪里缴费	Reported item category: where pension contributions are paid
+已报告循环项类别：您目前在哪里领取这份	Reported item category: where pension is received
+已报告循环项类别：您预期从中领多少钱的养老金	Reported item category: expected pension amount
+已报告循环项类别：目前在哪里缴费	Reported item category: where contributions are paid
+已报告循环项类别：目前在哪领取	Reported item category: where benefits are received
+您在加入时，是不是需要补缴一笔钱	Back-payment required at enrolment
+您是否曾经加入过农村社会养老保险	Ever enrolled in rural social pension insurance
+您是否有资格领取，或预计将来可以领取或正在缴费以下居民养老保险，居民养老保险包括城乡居民养老保险、新型农村养老保险以及城镇居民养老保险，也就	Eligible for resident pension insurance
+您是否正在领取	Currently receiving
+您是否正在领取或将来可以领取或目前正在缴费人寿保险	Has life insurance
+您是否正在领取或将来可以领取或目前正在缴费征地养老保险	Has land-requisition pension insurance
+您是否正在领取或预计将来可以领取或正在缴费商业养老保险	Has commercial pension insurance
+您是否正在领取，或预计将来可以领取或正在缴费以下居民养老保险，居民养老保险包括城乡居民养老保险、新型农村养老保险以及城镇居民养老保险	Has resident pension insurance
+您是否正在领取，预计将来可以领取或目前正在缴费政府机关退休金、事业单位退休金或是职工基本养老保险	Has government, public institution or employee basic pension
+您现在不领取的原因	Reason for not currently receiving
+您现在每月从中领多少钱	Current monthly amount received
+您现在每月从领多少退休金/养老金	Current monthly pension amount
+您现在没有缴纳的原因	Reason for not currently contributing
+您现在身份证上的年龄已经到领取这几种居民养老保险的年龄了吗	Reached resident pension age
+您预期从这份中自己能领多少钱	Expected pension amount
+您预期在多大年龄享用	Expected age to start receiving
+您预计将来可以领取或目前正在缴费的需要缴费吗	Pension requires contributions
+是否曾经有过以下养老保险	Ever had pension insurance
+请问您给这个缴费或以其它方式参加多少年了	Years contributing to this scheme
+除了上述几种养老保险之外，您是否正在领取或预计可以领取或目前正在缴费其他养老保险金	Has other pension insurance
+一共拖欠您多少工资	Total unpaid wages owed
+上面提到的工资有没有扣除各类保险、所得税、住房公积金或其他杂费	Wage net of insurance, tax and housing fund
+不包括您在单位持有的股份，过去一年，您持有过	Financial assets held in the past year (excluding employer shares)
+与和您教育程度一样的同学们的平均生活水平相比，您觉得自己的生活水平是好很多、好一些、差不多、差一些，还是差很多	Living standard relative to classmates with the same education
+与您的亲戚们的平均生活水平相比，您觉得自己的生活水平是好很多、好一些、差不多、差一些，还是差很多	Living standard relative to relatives
+与您的同事们的平均生活水平相比，您觉得自己的生活水平是好很多、好一些、差不多、差一些，还是差很多	Living standard relative to colleagues
+与您的邻居/村里人的平均生活水平相比，您觉得自己的生活水平得是好很多、好一些、差不多、差一些，还是差很多	Living standard relative to neighbours
+与本县/市/区人们的平均生活水平相比，您觉得自己的生活水平是好很多、好一些、差不多、差一些，还是差很多	Living standard relative to people in the county
+从2013年以来，您是否继承过遗产	Inherited since 2013
+从单位买的这处房子，您有产权证吗	Has ownership certificate for house bought from employer
+他们一共还欠你多少钱	Total amount owed to respondent
+以前，您是否有遭遇诈骗的经历	Ever experienced fraud
+信用卡欠款金额	Credit card debt
+其中，有多少是您名下的	Amount in respondent's name
+其他欠款金额	Other debt
+在从单位购买之前您就住在单位这房子里吗	Lived in employer house before buying it
+如果去世了，会对财产如何分配	Planned distribution of estate
+对您进行诈骗的类型是	Type of fraud experienced
+尚未还清的个人间借款总额是多少	Outstanding personal loans
+已报告循环项均值：及其配偶获得财产的百分比是	Reported items mean: share of estate to respondent and spouse
+当时这笔遗产值多少钱	Value of inheritance at the time
+您为什么没从单位买房	Reason for not buying employer house
+您从单位买的房子，现在还是您的吗	Still owns house bought from employer
+您从单位买过房子吗	Ever bought house from employer
+您从谁那里继承了遗产	Source of inheritance
+您名下的存款、政府债券、股票和基金有百分之多少是完全由你支配的	Share of own savings and investments fully controlled
+您名下的存款、政府债券、股票，基金和其他理财产品有百分之多少是你自己的	Share of savings and investments owned by respondent
+您和您爱人现在在家里有多少现金	Cash at home
+您和您爱人现在在家里有多少现金，包括随身携带以及放在家里的	Cash at home or on person
+您在过去一年里有没有参加过标会	Joined a rotating savings group in the past year
+您尚未还清的贷款总额	Outstanding loan total
+您尚未还清的贷款总额是多少	Outstanding loan total (alternative item)
+您是否继承过遗产	Ever inherited
+您是否还有其他存款、政府债券、股票和基金没有记在您或您爱人的名下	Has savings or investments not in own or spouse's name
+您有住房公积金吗	Has housing provident fund
+您有否遭遇诈骗的经历	Experienced fraud
+您有没有交给自己单位或其他单位的集资款还未返还	Unreturned fund-raising contributions to employers
+您现在在金融机构存了多少钱	Savings in financial institutions
+您现在在金融机构，如银行，信用社等，存了多少钱	Savings in banks or credit unions
+您现在有多少电子货币，包括微信钱包以及支付宝余额里的钱等	Electronic money balance (WeChat, Alipay)
+您现在还住在单位这房子里吗	Still lives in employer house
+您目前在金融机构有	Holds accounts in financial institutions
+您继承的遗产总共值多少钱	Total value of inheritance
+您被扣除的/上交的个人所得税、各类保险、住房公积金或其他杂费一共是多少元	Deducted tax, insurance and housing fund
+损失了多少钱	Amount lost
+是否立过遗嘱	Has made a will
+是否考虑过自己去世之后的财产安排	Has considered estate arrangements
+有的话，损失了多少钱	Amount lost (if any)
+有的话，损失多少	Amount lost (if any, alternative item)
+的财产分配是否按照继承法分配	Estate distributed by inheritance law
+目前，有单位拖欠您的工资吗	Currently owed wages by employer
+考虑一下，如果没有疫情，可能会有一些工资收入，但是因为疫情的原因，情况可能发生变化	Change in wage income due to the pandemic
+被扣除的或上交的个人所得税、各类保险、住房公积金或其他杂费一共是多少元	Deducted tax, insurance and housing fund (alternative item)
+记在您名下的	In respondent's name
+过去一年一共领了多少钱	Total received in the past year
+过去一年，您持有过	Financial assets held in the past year
+过去一年，您有没有领到下列收入	Income received in the past year
+过去一年，您有没有领到下列的哪种收入	Income types received in the past year
+过去一年，您有没有领到下列转移支付收入	Transfer income received in the past year
+过去一年，是否有人试图对您进行诈骗	Fraud attempt in the past year
+过去一年，有没有领到下列转移支付收入	Transfer income in the past year
+除了上述提到的收入，过去一年您还有其他投资收入吗	Other investment income in the past year
+除了前面提到的未返还的集资款和拖欠的工资，现在还有没有人或单位欠您的钱没还的	Other money owed to respondent
+除了前面提到的，现在还有没有人或单位欠您的钱没还的	Other money owed to respondent (alternative item)
+除了存款、债券、股票和基金，您现在持有其他	Holds other financial assets
+中等活动主要目的	Main purpose of moderate activity
+剧烈活动主要目的	Main purpose of vigorous activity
+步行等轻度活动主要目的	Main purpose of walking or light activity
+每周中等活动天数	Days per week of moderate activity
+每周剧烈活动天数	Days per week of vigorous activity
+每周步行等轻度活动天数	Days per week of walking or light activity
+每日中等活动时长等级	Daily moderate activity duration
+每日剧烈活动时长等级	Daily vigorous activity duration
+每日步行等轻度活动时长等级	Daily walking or light activity duration
+婚姻满意度	Marital satisfaction
+子女关系满意度	Satisfaction with relationship with children
+早期轮医疗问项 ef006：Frequency of Assistance While Answering the Health Care and Insurance Questions	Early waves ef006: assistance while answering health care questions
+自行治疗总费用：The Amount of The Total Cost for Consumed Over-the-counter Modern Medicines	Total cost of over-the-counter medicines
+自行治疗总费用：Total Cost	Total self-treatment cost
+自行治疗自付费用：OOP	Out-of-pocket self-treatment cost
+自行治疗自付费用：OOP for Purchased Medicine	Out-of-pocket cost for purchased medicine
+自行治疗自付费用：The Amount of Pay Out of Pocket Cost for Over-the-counter Modern Medicines	Out-of-pocket cost for over-the-counter medicines
+自行治疗自付费用：所报告类别组合：Was There an Out-Of-Pocket Cost for This Self-Treatm. Meth.: Over-The-Counter Mo	Any out-of-pocket cost for over-the-counter medicines
+自行治疗费用承担者：所报告类别组合：Who Pay the Premium for Consumed Over-the-counter Modern Medicines	Payer for over-the-counter medicines
+自行购药治疗类型：Take Any Purchased Medicine	Took purchased medicine
+佩戴眼镜	Wears glasses
+使用助听器	Uses hearing aid
+白内障手术	Cataract surgery
+午睡时长	Nap duration
+夜间睡眠时长	Night sleep duration
+与朋友交往频率	Frequency of interacting with friends
+体育或社交俱乐部频率	Frequency of sports or social club
+志愿慈善或照护活动频率	Frequency of volunteering, charity or caregiving
+志愿或慈善活动频率	Frequency of volunteering or charity
+教育培训活动频率	Frequency of education or training
+无偿帮助亲友邻居频率	Frequency of unpaid help to relatives, friends or neighbours
+无偿照护患病成年人频率	Frequency of unpaid care for sick adults
+棋牌活动频率	Frequency of mahjong, chess or cards
+社区组织活动频率	Frequency of community organisation activities
+股票投资活动频率	Frequency of stock investment
+任何医疗保险覆盖	Any health insurance
+商业医疗保险覆盖	Private health insurance
+社会养老保险覆盖	Social pension insurance
+社会医疗保险覆盖	Social health insurance
+知情人与受访者见面频率	Informant's frequency of seeing respondent
+知情人是受访者照料者	Informant is respondent's carer
+知情人认识受访者年数	Years informant has known respondent
+婚姻状态	Marital status
+户口类型	Hukou type
+最高受教育程度	Highest education
+2020轮 da050：Cigarettes in One Day Before Quit	2020 wave da050: cigarettes per day before quitting
+吸烟状态	Smoking status
+开始规律吸烟年龄	Age started regular smoking
+当前每日吸烟量	Current cigarettes per day
+戒烟年龄	Age quit smoking
+早期轮 da061：Still Smoke or Quit in Last Wave	Early waves da061: still smoking or quit since last wave
+暴露项：烟草类型：Filtered Cigarette	Tobacco type: filtered cigarettes
+暴露项：烟草类型：Pipe	Tobacco type: pipe
+暴露项：烟草类型：Self-rolled Cigarette	Tobacco type: self-rolled cigarettes
+暴露项：烟草类型：Unfiltered Cigarette	Tobacco type: unfiltered cigarettes
+暴露项：烟草类型：Water Cigarette	Tobacco type: water pipe
+烟草类型：Product Type for Smoking	Tobacco product type
+醒后首次吸烟时间	Time to first cigarette after waking
+香烟价格：Cigarettes Price	Cigarette price
+2020轮 da009：Delayed Medical Service	2020 wave da009: delayed medical service
+卒中治疗：acupuncture and moxibustion	Stroke treatment: acupuncture and moxibustion
+卒中治疗：occupational therapy	Stroke treatment: occupational therapy
+卒中治疗：other treatment	Stroke treatment: other
+卒中治疗：physical therapy	Stroke treatment: physical therapy
+卒中治疗：taking chinese traditional medicine	Stroke treatment: traditional Chinese medicine
+卒中治疗：taking western modern medicine	Stroke treatment: Western medicine
+延误医疗类型：delayed medical service 1 dental care	Delayed care type: dental care
+延误医疗类型：delayed medical service 1 in patient service big surgery	Delayed care type: inpatient major surgery
+延误医疗类型：delayed medical service 1 others	Delayed care type: other
+延误医疗类型：delayed medical service 1 out patient service	Delayed care type: outpatient service
+延误医疗类型：delayed medical service 1 out patient service small surgery	Delayed care type: outpatient minor surgery
+延误医疗类型：delayed medical service 1 prescribtion for medicine	Delayed care type: prescription medicine
+接受前列腺疾病治疗	Treated for prostate disease
+接受青光眼治疗	Treated for glaucoma
+早期轮 da010：心脏病 other treatments	Early waves da010: heart disease, other treatments
+早期轮 da010：心脏病 taking chinese traditional medicine	Early waves da010: heart disease, traditional Chinese medicine
+早期轮 da010：心脏病 taking western modern medicine	Early waves da010: heart disease, Western medicine
+早期轮 da010：慢性肺病 other treatments	Early waves da010: chronic lung disease, other treatments
+早期轮 da010：慢性肺病 taking chinese traditional medicine	Early waves da010: chronic lung disease, traditional Chinese medicine
+早期轮 da010：慢性肺病 taking western modern medicine	Early waves da010: chronic lung disease, Western medicine
+早期轮 da010：消化疾病 other treatments	Early waves da010: digestive disease, other treatments
+早期轮 da010：消化疾病 taking chinese traditional medicine	Early waves da010: digestive disease, traditional Chinese medicine
+早期轮 da010：消化疾病 taking western modern medicine	Early waves da010: digestive disease, Western medicine
+早期轮 da010：疾病12 other treatments	Early waves da010: condition 12, other treatments
+早期轮 da010：疾病12 taking chinese traditional medicine	Early waves da010: condition 12, traditional Chinese medicine
+早期轮 da010：疾病12 taking western modern medicine	Early waves da010: condition 12, Western medicine
+早期轮 da010：疾病13 other treatments	Early waves da010: condition 13, other treatments
+早期轮 da010：疾病13 taking chinese traditional medicine	Early waves da010: condition 13, traditional Chinese medicine
+早期轮 da010：疾病13 taking western modern medicine	Early waves da010: condition 13, Western medicine
+早期轮 da010：肝病 other treatments	Early waves da010: liver disease, other treatments
+早期轮 da010：肝病 taking chinese traditional medicine	Early waves da010: liver disease, traditional Chinese medicine
+早期轮 da010：肝病 taking western modern medicine	Early waves da010: liver disease, Western medicine
+早期轮 da010：肾病 other treatments	Early waves da010: kidney disease, other treatments
+早期轮 da010：肾病 taking chinese traditional medicine	Early waves da010: kidney disease, traditional Chinese medicine
+早期轮 da010：肾病 taking western modern medicine	Early waves da010: kidney disease, Western medicine
+早期轮 da010：血脂异常 other treatments	Early waves da010: dyslipidaemia, other treatments
+早期轮 da010：血脂异常 taking chinese traditional medicine	Early waves da010: dyslipidaemia, traditional Chinese medicine
+早期轮 da010：血脂异常 taking western modern medicine	Early waves da010: dyslipidaemia, Western medicine
+暴露项：精神疾病治疗：Receiving psychiatric or psychological treatment	Psychiatric treatment: psychiatric or psychological treatment
+暴露项：精神疾病治疗：Taking anti depressants	Psychiatric treatment: antidepressants
+暴露项：精神疾病治疗：Taking tranquilizers or sleeping pills	Psychiatric treatment: tranquillisers or sleeping pills
+最近住院治疗项目：injection	Last hospitalization treatment: injection
+最近住院治疗项目：iv drip infusion	Last hospitalization treatment: IV drip
+最近住院治疗项目：laboratory test	Last hospitalization treatment: laboratory test
+最近住院治疗项目：medical check up consultation	Last hospitalization treatment: check-up or consultation
+最近住院治疗项目：medication and medicine pick up	Last hospitalization treatment: medication pick-up
+最近住院治疗项目：medications and purchase medical	Last hospitalization treatment: medications
+最近住院治疗项目：others	Last hospitalization treatment: other
+最近住院治疗项目：surgery	Last hospitalization treatment: surgery
+最近住院治疗项目：traditional treatment e g massage acupuncture	Last hospitalization treatment: traditional treatment (massage, acupuncture)
+最近住院治疗项目：traditional treatment eg massage acupuncture	Last hospitalization treatment: traditional treatment (massage, acupuncture; alternative item)
+最近住院治疗项目：x ray ct b ultrasonic mri	Last hospitalization treatment: X-ray, CT, ultrasound or MRI
+最近门诊治疗项目：injection	Last outpatient treatment: injection
+最近门诊治疗项目：iv drip infusion	Last outpatient treatment: IV drip
+最近门诊治疗项目：laboratory test	Last outpatient treatment: laboratory test
+最近门诊治疗项目：medications and purchase medical	Last outpatient treatment: medications
+最近门诊治疗项目：others	Last outpatient treatment: other
+最近门诊治疗项目：surgery	Last outpatient treatment: surgery
+最近门诊治疗项目：traditional treatment eg massage acupuncture	Last outpatient treatment: traditional treatment (massage, acupuncture)
+最近门诊治疗项目：x ray ct b ultrasonic mri	Last outpatient treatment: X-ray, CT, ultrasound or MRI
+疼痛治疗：其他疼痛措施（当前）	Pain treatment: other measures (current)
+疼痛治疗：推拿按摩（当前）	Pain treatment: massage (current)
+疼痛治疗：服用中药（当前）	Pain treatment: traditional Chinese medicine (current)
+疼痛治疗：服用西药（当前）	Pain treatment: Western medicine (current)
+疼痛治疗：针灸（当前）	Pain treatment: acupuncture (current)
+糖尿病治疗：other treatment	Diabetes treatment: other
+糖尿病治疗：taking chinese traditional medicine	Diabetes treatment: traditional Chinese medicine
+糖尿病治疗：taking insulin injections	Diabetes treatment: insulin injections
+糖尿病治疗：taking western modern medicine	Diabetes treatment: Western medicine
+自行治疗报销险种：公费医疗	Self-treatment reimbursed by: government medical insurance
+自行治疗报销险种：其他医疗保险	Self-treatment reimbursed by: other medical insurance
+自行治疗报销险种：单位报销	Self-treatment reimbursed by: employer
+自行治疗报销险种：城乡居民医疗保险	Self-treatment reimbursed by: urban-rural resident medical insurance
+自行治疗报销险种：城镇居民医疗保险	Self-treatment reimbursed by: urban resident medical insurance
+自行治疗报销险种：城镇职工医疗保险	Self-treatment reimbursed by: urban employee medical insurance
+自行治疗报销险种：新型农村合作医疗	Self-treatment reimbursed by: New Rural Cooperative Medical Scheme
+自行治疗报销险种：无保险	Self-treatment reimbursed by: no insurance
+自行购药治疗类型：中草药或中成药	Self-medication: Chinese herbal or patent medicine
+自行购药治疗类型：保健器械	Self-medication: health devices
+自行购药治疗类型：其他自疗	Self-medication: other
+自行购药治疗类型：处方药	Self-medication: prescription drugs
+自行购药治疗类型：维生素或保健补充剂	Self-medication: vitamins or supplements
+自行购药治疗类型：非处方西药	Self-medication: over-the-counter Western medicine
+跌倒次数需就医：Times Fallen Down Needing Medical Treatment	Falls needing medical treatment
+高血压治疗：other treatment	Hypertension treatment: other
+高血压治疗：taking chinese traditional medicine	Hypertension treatment: traditional Chinese medicine
+高血压治疗：taking western modern medicine	Hypertension treatment: Western medicine
+上个月从拿到的工资应该有多少	Wage due last month
+上月从事非农劳动	Non-farm work last month
+下面我们将列举一些福利	Employment benefits
+停止工作的主要原因是什么	Main reason for stopping work
+同类的零散受雇工作视为同一单位1	Similar casual jobs counted as one employer
+在扣除社会保险和个人所得税后，过去一年中，您从单位/雇主拿到的其他所有奖金一共有多少钱	Net bonuses from employer in the past year
+在，您有没有从事农业生产经营活动	Did farm work
+在，您有没有从事非农工作	Did non-farm work
+大多数时间里，您干农活的地点是	Usual farm work location
+家的农活属于下列哪种类型	Type of household farm work
+居住地的同个村/社区：2	Same village/community as residence (item 2)
+属于哪种类型	Type
+工作单位发放、还是要通过某个派遣单位拿、还是向个人领取	Wage paid by employer, agency or individual
+已办理退休或内退	Retired or early-retired
+已报告循环项任一：仅农业自雇或本轮无工作上轮已知曾工作过的回访受访者	Any reported item: only farm self-employment or not working now but worked before
+已报告循环项任一：您是正式编制内的员工吗	Any reported item: permanent staff position
+已报告循环项任一：这些工资奖金收入中，有没有扣除个人所得税、各类保险、住房公积金或其他杂费	Any reported item: wage and bonus net of tax, insurance and housing fund
+已报告循环项均值：每个月这种补助有多少，或者值多少钱	Reported items mean: monthly value of benefit
+已报告循环项均值：这些收入中被扣除的，或是对应于这些收入应缴付的个人所得税、各类保险、住房公积金或其他杂费一共是多少元	Reported items mean: tax, insurance and housing fund deducted from income
+已报告循环项类别：The Job Being Employed or Self-Employed	Reported item category: employed or self-employed
+干农活是给自家干，还是挣工资给其他农户、农场干，还是都有	Farm work for own household or for wages
+年内农业劳动超过10天	Farm work over 10 days in the year
+您一般每天挣多少钱	Usual daily earnings
+您与单位/雇主签了书面的劳动合同吗	Written labour contract with employer
+您从当时有其他的工作，转变到只给自家干农活，主要原因是什么	Reason for switching to own farm work only
+您停止工作的主要原因是什么	Main reason for stopping work (alternative item)
+您办理的单位的地址是	Address of the processing organisation
+您单位/雇主的所有制类型是	Employer ownership type
+您工作单位/雇主的地点是	Employer location
+您当时主要从事的非农工作是	Main non-farm work at the time
+您当时从事的农业生产经营活动是	Farm activity at the time
+您是否有上一题问的非农工作，上周没干过	Has non-farm job but did not work last week
+您是否管理别人	Supervises others
+您的公司/生意的地址是	Business location
+您的工资主要是怎么支付的	Main way wage is paid
+您目前是否从事小的消遣性的工作但是也有收入	Currently does small paid hobby work
+您计划在多大年龄时停止工作，即停止从事一切以挣钱为目的的活动，也不再为家庭经营活动帮工，将来也不打算从事比消遣性工作更劳累的工作	Planned age to stop all work
+我记得上一次访问时，在的是，现在的还是这个吗	Same as at last interview
+把奖金等各种收入都算在内	Including bonuses and all income
+把奖金等各种收入都算在内，您上个月从单位/雇主拿到多少钱	Total pay from employer last month
+提供了哪些福利	Benefits provided
+是否有工作，上周没干过，目前正处在临时放假、休病假、或其他假期中，或者正在在职培训	Has job but on leave or training last week
+是否管理别人	Supervises others (alternative item)
+最近一份工作结束时，除去退休工资，您是否还得到了其他补偿	Other compensation at end of last job
+有一种情况，有没有经历过	Experienced situation
+有些人的工资拿到手前，还要缴纳个人所得税、养老保险、医疗保险、住房公积金或其他杂费	Wage deductions for tax, insurance and housing fund
+极其满意2	Extremely satisfied (item 2)
+现在一般雇了多少人	Number of employees now
+现在与签了书面的劳动合同吗	Current written labour contract
+现在的劳动合同的期限是多长	Current labour contract length
+现在的地址是	Current address
+疫情农业工作减少周数	Weeks of farm work lost due to the pandemic
+疫情受雇工作减少周数	Weeks of employment lost due to the pandemic
+疫情期间，有些上班的人复工推迟或是丢了工作	Delayed return to work or job loss during the pandemic
+疫情期间，有些人受限制没法下地去干农活	Unable to do farm work during the pandemic
+疫情期间，有些人只上半天班，如果没有疫情，他们可能就是上全天班	Reduced to part-time work during the pandemic
+疫情期间，有些单位采用了网络或电话会议、线上办公、线上销售等远程办公方式	Remote working during the pandemic
+疫情期间，有些店铺开不了门，开了门也没有生意	Business closed or without customers during the pandemic
+疫情自雇工作减少周数	Weeks of self-employment lost due to the pandemic
+的工资主要是怎么支付的	Main way wage is paid (alternative item)
+的工资是从工作单位/老板拿，还是要通过某个派遣单位或个体包工头领取	Wage paid by employer, agency or contractor
+目前是否有消遣性的工作，并能从中获得少量收入	Currently has paid hobby work
+目前的非农工作是否不只一份	More than one non-farm job
+给自家干的农活主要是下列哪种形式	Main form of own farm work
+自营工作每周天数	Self-employment days per week
+自营工作每日时长	Self-employment hours per day
+若XZF14	Item XZF14 follow-up
+计划在多大年龄时停止工作，即停止一切以挣钱为目的的活动，也不再为家庭经营活动帮工，将来也不打算从事比消遣性工作更劳累的活动	Planned age to stop all work (alternative item)
+计划工作至身体不允许	Plans to work until health does not allow
+设想一下，如果没有疫情，可能有一个在多大年纪停止工作的想法，但是因为疫情的原因，情况可能发生了变化	Change in planned retirement age due to the pandemic
+请您描述一下最近那一份工作	Description of most recent job
+请问您主要做什么工作	Main job
+请问您对干自家农活这份工作满意吗	Satisfaction with own farm work
+请问您的主要工作换成了现单位/雇主，主要原因是什么	Reason for changing to current employer
+请问您的公司/生意一般雇了多少人	Number of employees in business
+请问您的农活雇人吗	Hires labour for farm work
+请问雇主单位给您买了人身意外伤害保险了吗	Employer provides accident insurance
+请问雇主单位给您购买了补充性商业医疗保险吗	Employer provides supplementary private health insurance
+过去一年中，从应拿到的其他所有奖金一共有多少	Other bonuses due in the past year
+过去一年中，干农活的地点是	Farm work location in the past year
+过去一年中，有几个月在给自家干农活	Months of own farm work in the past year
+过去一年的这些日子里，这份工作一般每天干几个小时	Hours per day in this job in the past year
+过去一年的这些日子里，这份生意一般每天几个小时	Hours per day in this business in the past year
+过去一年的这些月份中，一般每周有几天在干这份工作	Days per week in this job in the past year
+过去一年的这些月份中，一般每周有几天在这份生意	Days per week in this business in the past year
+过去一年给自家干农活的日子里，一般每天要干几个小时	Hours per day of own farm work in the past year
+过去一年给自家干农活的月份中，一般每周干几天	Days per week of own farm work in the past year
+过去一年，您有没有为其他农户或雇主干农活挣钱，并且至少10天以上	Paid farm work for others at least 10 days in the past year
+过去一年，有没有干过10天以上的农活	Farm work over 10 days in the past year
+这份工作中您担任的职务是什么	Position in this job
+这份工作是挣工资打工上班，个体做生意，还是不拿工资为家庭经营帮工	Job type: wage work, self-employment or unpaid family work
+那么算下来，上个月总共从拿到的工资应该有多少	Total wage due last month
+那我们考虑非农工作，上周有没有工作了至少一个小时	Non-farm work at least one hour last week
+除国家法定节假日以外，今年您可以享受几天的带薪休假	Paid leave days this year
+一共中断了多长时间	Total length of work interruption
+上一份工作结束时，除去退休工资，您是否还得到了其他补偿	Other compensation at end of previous job
+上一次访问时，您有没有从事非农工作	Non-farm work at last interview
+上一轮不从事无偿帮工，而是务农	Farming rather than unpaid family work in previous wave
+上一轮调查时您告诉我们你的专业/技术职称是	Professional title at previous wave
+上一轮调查时您告诉我们您是	Status at previous wave
+上周您工作了至少一个小时吗	Worked at least one hour last week
+下面是一些关于社会保险的问题	Social insurance questions
+中断工作的原因是：Family家庭	Reason for work interruption: family
+从上一轮调查tothecurrentIW到现在	Since previous wave
+你为什么这么觉得呢	Reason for this view
+你们村/社区最初开展FN057	Scheme first launched in community (FN057)
+你们村、社区最初开展的时候，您是否已经够领取的年龄，可以直接领取而不用自己再缴费了	Already of pension age when scheme was launched
+你是否购买过人寿保险	Ever bought life insurance
+你目前的专业/技术职称是什么	Current professional title
+保险费的缴纳方式是	Premium payment method
+到现在为止您可以用来计算养老金	Contribution years counted for pension to date
+单位为什么没有给你上社会保险	Reason employer did not provide social insurance
+受雇职业（GB编码）	Occupation of employment (GB code)
+受雇职业（ISCO编码）	Occupation of employment (ISCO code)
+在您办理了之后，您是否工作过	Worked after retirement
+在您办理了之后，您过了多长时间又开始工作的	Time until returning to work after retirement
+大多数时间里，您工作的地点是	Usual work location
+如果您将来老了干不动工作了，您认为您最主要依靠什么养老	Expected main support in old age
+对于，您现在是参加保险	Currently enrolled in this insurance
+工作地点在哪里	Work location
+已报告循环项任一：你们村/社区最初开展的时候，村里是否要求您的子女也参保，您才可以自己不用交钱，直接领取	Any reported item: children required to enrol for free pension
+已报告循环项任一：您是否还有其他家人也从事同样的个体或者私营经济活动	Any reported item: other family members in the same business
+已报告循环项任一：您现在参加或领取以下一种或几种退休金/养老金吗	Any reported item: enrolled in or receiving pensions
+已报告循环项均值：不包括在固定资本上的投入，您能否估计一下过去一年您开这个公司/做这项生意挣了多少钱	Reported items mean: business profit in the past year
+已报告循环项均值：您办理正式退休的时候，退休金/养老金是多少	Reported items mean: pension at formal retirement
+已报告循环项均值：您是以什么方式缴费的	Reported items mean: contribution method
+已报告循环项均值：您现在每月领多少钱	Reported items mean: current monthly amount received
+已报告循环项均值：您预期什么时候开始从这份保险中领取保险金	Reported items mean: expected start of benefit
+已报告循环项均值：您预期自己能领多少钱	Reported items mean: expected benefit amount
+已报告循环项均值：每个月这种补助有多少	Reported items mean: monthly benefit amount
+已报告循环项类别：你目前的专业/技术职称是什么	Reported item category: current professional title
+已报告循环项类别：你预计将来可能从人寿保险中领取多少钱	Reported item category: expected life insurance payout
+已报告循环项类别：大多数时间里，您工作的地点是	Reported item category: usual work location
+已报告循环项类别：您的公司/生意的地址是	Reported item category: business location
+已报告循环项类别：这个单位是否仍然给你发工资	Reported item category: still paid by this employer
+当前受雇单位行业类别	Industry of current employer
+您一生中有没有在国有企业、国有控股企业、集体所有制企业或集体控股企业工作过	Ever worked in a state-owned or collective enterprise
+您与当前单位/劳务派遣单位签了书面的劳动合同吗	Written contract with current employer or agency
+您为什么没有给自己上社会保险	Reason for not buying own social insurance
+您为什么离开这个工作单位	Reason for leaving this employer
+您之前是为别人工作	Previously worked for others
+您从单位拿到的其他所有奖金	Other bonuses from employer
+您从多少岁或者哪年开始工作的	Age or year started working
+您估计，到您退休时您可以用来计算养老金	Expected contribution years at retirement
+您停止做这份工作前，平均每月总共挣多少钱	Average monthly earnings before stopping this job
+您刚刚说现在没有参加政府和事业单位的养老保险或者企业基本养老保险，请问您之前是否曾经参加过这两类保险	Previously enrolled in government or enterprise basic pension
+您刚才告诉我们您有资格，但是您没有参加的是以下哪种养老保险	Eligible pension not enrolled in
+您办的是正常退休	Normal retirement
+您单位的所有制类型是	Employer ownership type (alternative item)
+您参加了以下哪一种或者哪几种养老保险	Pension schemes enrolled in
+您参加缴过费吗	Ever contributed
+您参加这份养老保险每年自己缴费	Annual own contribution to this pension
+您在做这些工作时，平均每个月工作几周	Weeks per month in these jobs
+您在做这些工作时，平均每周工作几天	Days per week in these jobs
+您在做这些工作时，平均每天工作几个小时	Hours per day in these jobs
+您在做这些工作时，每个月平均能挣多少钱	Monthly earnings in these jobs
+您在哪儿参加的	Where enrolled
+您在这些工作上干了几个月	Months in these jobs
+您家的土地是否被征用过	Household land ever requisitioned
+您将来是否能够享受政府和事业单位的退休金待遇	Will receive government or public institution pension
+您工作单位的地点是	Employer location (alternative item)
+您当时一般每周工作几个小时	Usual weekly work hours at the time
+您怎么描述您现在的工作	Description of current job
+您怎么描述您的这份工作	Description of this job
+您总共需要补缴多少钱	Total back-payment required
+您时您母亲的身体状况如何	Mother's health at the time
+您时您配偶的身体状况如何	Spouse's health at the time
+您时有几个六岁以下的孙子女或者外孙子女	Grandchildren under six at the time
+您时配偶在从事哪种经济活动	Spouse's economic activity at the time
+您是不是有工作但是目前正处在临时放假、休病假，或其他假期中，或者正在在职培训	Has job but currently on leave or training
+您是为政府机构、事业单位、企业单位、个体户、非赢利机构	Employer sector (government, public institution, enterprise, self-employed, non-profit)
+您是为政府机构、事业单位、企业单位、非赢利结构	Employer sector (government, public institution, enterprise, non-profit)
+您是以什么方式缴费的	Contribution method
+您是否办理了退职手续	Completed resignation procedures
+您是否参加了/别人给买了商业养老保险，或者正在领取商业养老保险金	Has or receives commercial pension insurance
+您是否参加了/正在领取以下养老保险	Enrolled in or receiving pension insurance
+您是否参加了/正在领取征地养老保险	Enrolled in or receiving land-requisition pension
+您是否参加了以下一种或几种养老保险项目	Enrolled in pension schemes
+您是否参加了企业补充养老保险，或者正在领取企业补充养老保险金	Enrolled in or receiving enterprise supplementary pension
+您是否参加了政府和事业单位的养老保险或者企业基本养老保险	Enrolled in government or enterprise basic pension
+您是否参加了政府机关、事业单位、企业补充养老保险，或者正在领取该补充养老保险金	Enrolled in or receiving supplementary pension
+您是否参加了政府机关、事业单位或是企业职工基本养老保险	Enrolled in government, public institution or employee basic pension
+您是否参加了新型农村社会养老保险	Enrolled in new rural social pension
+您是否在领取高龄老人补贴	Receives old-age subsidy
+您是否已经领取了新型农村社会养老保险	Receiving new rural social pension
+您是否曾经因为家庭、健康、上学等原因中断过工作	Ever interrupted work for family, health or study
+您是否有其他工作	Has other jobs
+您是否有资格参加以下三种基本养老保险：新农保、城居保和城乡居民养老保险	Eligible for resident basic pensions
+您是否还有其他家人也从事同样的个体或者私营经济活动	Other family members in the same business
+您是在这个单位办的退休手续吗	Retired from this employer
+您是正式员工、合同制员工、临时工，还是小时工	Employment type (permanent, contract, temporary or hourly)
+您最近一份工作是为别人工作	Most recent job was working for others
+您每月能领取多少养老金	Monthly pension amount
+您没有参加新型农村社会养老保险的原因是	Reason for not enrolling in new rural social pension
+您现在参加或领取以下一种或几种退休金/养老金吗	Currently enrolled in or receiving pensions
+您现在是否参加了新型农村社会养老保险	Currently enrolled in new rural social pension
+您现在是否领取以下退休金/养老保险	Currently receiving pensions
+您现在每月领多少退休金	Current monthly retirement pension
+您现在每月领多少退休金/养老金	Current monthly pension
+您现在每月领多少钱	Current monthly amount received (alternative item)
+您现在还是这个专业/技术职称吗	Still holds this professional title
+您现在领取以下一种或几种养老金吗	Currently receiving pensions (alternative item)
+您的企业的所有制类型是	Enterprise ownership type
+您的劳动合同的期限是多长	Labour contract length
+您的工资是从工作单位直接拿到还是要通过某个派遣单位拿	Wage paid directly or via agency
+您的档案存放在哪里	Location of personnel file
+您的雇主是否提供住房公积金	Employer provides housing provident fund
+您的雇主是否提供养老保险、医疗保险、失业保险、工伤保险和生育保险	Employer provides social insurance
+您目前的受聘类型是	Current employment type
+您目前的工作单位将给您办理退休手续吗	Current employer will handle retirement
+您目前的职务是什么	Current position
+您第一份工作的地点在哪里	Location of first job
+您第一份工作的工作单位属于以下哪一种	Employer type of first job
+您计划在多大年龄停止工作	Planned age to stop working
+您计划在多大年龄时停止工作，即停止从事一切以挣钱为目的的活动以及不再为家庭经营活动帮工，将来也不打算从事比消遣性工作更劳累的工作	Planned age to stop all work (third item)
+您还在做这项工作吗	Still doing this work
+您这辈子是否曾经工作了至少三个月的时间	Ever worked at least three months
+您退休前的工资，包括奖金和各种补贴每月多少钱	Monthly pay before retirement
+您退休时的身份是干部还是工人	Retired as cadre or worker
+您需要缴几年保险费	Years of contributions required
+您预期在多大年龄享用该保险	Expected age to receive this insurance
+您预期将来从这个单位或以自营职业的身份办理退休手续吗	Expects to retire from this employer or as self-employed
+您预期自己能领多少钱	Expected amount to receive
+您预期还会在现在的单位干多久	Expected remaining years with current employer
+您预期领多少钱的养老金	Expected pension amount (alternative item)
+把奖金等各种收入都算在内，您上个月从单位拿到多少钱	Total pay from employer last month (alternative item)
+是No否	Yes or no
+是从哪里领，政府、单位还是社会保险机构	Paid by government, employer or social insurance agency
+最近工作职业（GB编码）	Occupation of most recent job (GB code)
+最近工作职业（ISCO编码）	Occupation of most recent job (ISCO code)
+最近工作行业类别	Industry of most recent job
+来自于以下哪一种或哪几种养老保险项目	Source pension schemes
+给您办理手续的单位是下面的哪一个	Organisation handling retirement
+给您办理手续的单位是吗	Organisation handling retirement (confirmation)
+给您提供这份养老保险的单位是下面的哪一个	Organisation providing this pension
+缴费金额是多少	Contribution amount
+自营经营行业类别	Industry of self-employment
+自营职业（GB编码）	Occupation of self-employment (GB code)
+自营职业（ISCO编码）	Occupation of self-employment (ISCO code)
+请问您对当前的工作满意吗	Satisfaction with current job
+请问您的雇主给您买了人生意外伤害保险了吗	Employer provides accident insurance (alternative item)
+请问是在哪种类型的企业工作过	Type of enterprise worked in
+谁为您的新农保缴费的	Payer of new rural pension contributions
+谁为您缴纳了这笔费用	Payer of this fee
+谁给您的人寿保险缴费	Payer of life insurance premiums
+过去一个月您是否找过工作	Looked for work in the past month
+过去一个月，您一共为多少个农户打工	Number of farm households worked for in the past month
+过去一年中，在您为自家从事或或的日子里，您一般每天要干几个小时	Hours per day of own farm activities in the past year
+过去一年中，在您为自家从事或或的月份里，您一般每周干几天	Days per week of own farm activities in the past year
+过去一年中，您一般每周工作几天	Usual work days per week in the past year
+过去一年中，您一般每天工作多少个小时	Usual work hours per day in the past year
+过去一年中，您从单位拿到的其他所有奖金	Other bonuses from employer in the past year
+过去一年中，您有几个月为自家从事或或	Months of own farm activities in the past year
+过去一年中，您有几个月在为其他农户从事或或	Months of farm work for others in the past year
+过去一年病假中不扣工资或奖金的天数	Paid sick-leave days in the past year
+过去一年里，您工作的月份里平均每个月挣多少钱	Average monthly earnings in working months of the past year
+过去一年，您有没有为其他农户打工至少10天	Worked for other farm households at least 10 days in the past year
+过去一年，您有没有为自家从事农业生产经营活动至少10天	Own farm work at least 10 days in the past year
+过去两年您工作过吗	Worked in the past two years
+这个单位是否仍然给你发工资	Still paid by this employer
+这个单位还存在吗	Employer still exists
+这工龄足够您从上述养老保险项目中领取养老金吗	Enough contribution years to receive pension
+除了上述几种养老保险之外，您是否还参加了其他养老保险项目/正在领取其他养老保险金	Enrolled in or receiving other pensions
+除了您在上面所说补缴的费用，您是否还曾经需要按年缴纳FN057	Ever required annual contributions besides back-payment (FN057)
+除了您在上面所说补缴的费用，您现在是否还需要按年缴纳费用	Currently required annual contributions besides back-payment
+除农业生产经营外，您目前有两份	Has two jobs besides farming
+除农业生产经营活动外，上周您有没有工作	Worked last week besides farming

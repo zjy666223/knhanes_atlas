@@ -14,6 +14,41 @@ P <- function(...) file.path(src_root, ...)
 source(file.path(root, 'scripts/categories.R'))
 rd <- function(path, ...) fread(path, encoding='UTF-8', ...)
 
+# English labels: Chinese<TAB>English dictionaries in scripts/labels, plus a few prefix rules.
+load_map <- function(...) {
+  l <- unlist(lapply(c(...), function(f) readLines(file.path(root, 'scripts/labels', f), encoding='UTF-8')))
+  p <- strsplit(l[nzchar(l)], '\t', fixed=TRUE)
+  stopifnot(all(lengths(p) == 2))
+  setNames(vapply(p, `[`, '', 2), vapply(p, `[`, '', 1))
+}
+has_cjk <- function(x) grepl('[　-〿㐀-鿿＀-￯]', x, perl=TRUE)
+# CHARLS category labels were stored as GBK bytes read as Latin-1.
+demojibake <- function(x) {
+  i <- !is.na(x) & grepl('[À-ÿ]', x) & !has_cjk(x)
+  if (any(i)) { y <- iconv(iconv(x[i], 'UTF-8', 'latin1'), 'GBK', 'UTF-8'); stopifnot(!anyNA(y)); x[i] <- y }
+  x
+}
+tidy <- function(x) {
+  for (r in list(c('；', '; '), c('：', ': '), c('（', ' ('), c('）', ')'), c('，', ', '), c('’', "'"), c('‘', "'"),
+    c('“', '"'), c('”', '"'))) x <- gsub(r[1], r[2], x, fixed=TRUE)
+  gsub('\\( ', '(', gsub('\\s+', ' ', trimws(x)))
+}
+translate <- function(x, map, what) {
+  u <- unique(x); out <- unname(map[u]); miss <- is.na(out)
+  rule <- function(s) {
+    s <- sub('^饮食/补充剂：', 'Diet/supplement: ', s); s <- sub('^膳食：', 'Diet: ', s); s <- sub('^近7日BNF', 'Past 7 days: BNF', s)
+    s <- gsub('原码(\\d+)，可用字典未提供值标签', 'Code \\1 (no value label)', s)
+    parts <- strsplit(s, '；', fixed=TRUE)[[1]]
+    parts <- ifelse(parts %in% names(map), map[parts], parts)
+    paste(parts, collapse='; ')
+  }
+  out[miss] <- vapply(u[miss], rule, '')
+  out <- tidy(out)
+  bad <- u[has_cjk(out)]
+  if (length(bad)) stop(what, ': ', length(bad), ' labels without English: ', paste(head(bad, 10), collapse=' | '))
+  unname(setNames(out, u)[x])
+}
+
 sig_label <- function(q, bonf) {
   factor(ifelse(!is.na(bonf) & bonf < 0.05, 'Bonf.<0.05', ifelse(!is.na(q) & q < 0.05, 'BY<0.05', '> BY & Bonf.')),
     levels=c('> BY & Bonf.', 'BY<0.05', 'Bonf.<0.05'))
@@ -56,6 +91,7 @@ finish <- function(id, assoc, evars, pvars, info, edges=NULL, nodes=NULL) {
   profiles <- unique(assoc[, .(profile_id, evarname, comparison)])
   evars <- evars[evarname %in% assoc$evarname]
   pvars <- pvars[pvarname %in% assoc$pvarname]
+  stopifnot(!any(has_cjk(c(evars$evardesc, pvars$pvardesc, evars$ecategory, pvars$pcategory, assoc$comparison))))
   evars[, evardesc_selector := paste0(evardesc, ' (', evarname, ')')]
   pvars[, pvardesc_selector := paste0(pvardesc, ' (', pvarname, ')')]
   setorder(evars, ecategory, evardesc); setorder(pvars, pcategory, pvardesc)
@@ -147,8 +183,11 @@ cc <- merge(cc, r2[, .(pair_id, evarname=exposure_id, pvarname=phenotype_id, r2=
 cc <- merge(cc, c2, by=c('pair_id','term','level'), all.x=TRUE)
 xmap <- c('对比类别相对固定参考类别'='Category vs reference', '暴露转换后增加1个固定参照SD'='Per SD of transformed exposure',
   '每增加1个原始等级码'='Per 1-level increase')
-cc[, comparison := ifelse(grepl('^x_', term), paste0(contrast_label, ' vs ', reference_label),
-  ifelse(contrast_label %in% names(xmap), xmap[contrast_label], contrast_label))]
+cmap <- c(load_map('charls_contrasts.tsv'), xmap)
+cc[, contrast_label := translate(demojibake(contrast_label), cmap, 'CHARLS contrasts')]
+cc[grepl('^x_', term), reference_label := translate(demojibake(reference_label), cmap, 'CHARLS references')]
+cc[, comparison := ifelse(grepl('^x_', term), paste0(contrast_label, ' vs ', reference_label), contrast_label)]
+stopifnot(!anyNA(cc$comparison), !any(grepl('[\u00c0-\u00ff]', cc$comparison)))
 assoc <- cc[, .(pair_id, evarname, pvarname, comparison, estimate=beta, ci_low, ci_high, p.value=p,
   q=pair_q, bonferroni_p=pair_bonferroni_p, pair_q, pair_bonferroni_p, n, n_years=NA_integer_, r2, estimate_alt)]
 lab <- rd(P('CHARLS纵向图谱/04_多重检验校正/02_中间文件/03_主模型全部.csv.gz'),
@@ -156,6 +195,8 @@ lab <- rd(P('CHARLS纵向图谱/04_多重检验校正/02_中间文件/03_主模�
 evars <- unique(lab[, .(evarname=exposure_id, evardesc=exposure_label, ecategory=exposure_domain)], by='evarname')
 pvars <- unique(lab[, .(pvarname=phenotype_id, pvardesc=phenotype_label, pcategory=phenotype_domain)], by='pvarname')
 evars[, ecategory := to_en(ecategory)]; pvars[, pcategory := to_en(pcategory)]
+evars[, evardesc := translate(evardesc, load_map('charls_exposures.tsv'), 'CHARLS exposures')]
+pvars[, pvardesc := translate(pvardesc, load_map('charls_phenotypes.tsv'), 'CHARLS phenotypes')]
 stopifnot(all(assoc$evarname %in% evars$evarname), all(assoc$pvarname %in% pvars$pvarname))
 infos$charls <- finish('charls', assoc, evars, pvars, info=list(
   id='charls', name='CHARLS', design='Longitudinal', period='2011–2023',
@@ -196,6 +237,14 @@ setnames(sub, c('id','sub'))
 evars[sub, on=.(evarname=id), ecategory := fifelse(nzchar(i.sub), i.sub, ecategory)]
 pvars[sub, on=.(pvarname=id), pcategory := fifelse(nzchar(i.sub), i.sub, pcategory)]
 evars[, ecategory := to_en(ecategory)]; pvars[, pcategory := to_en(pcategory)]
+# English exposure labels from the catalogue column 变量 (cut at 80 characters in the source).
+fe <- rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','变量'))
+setnames(fe, c('id','en'))
+fe[, en := fifelse(nchar(en) >= 80L, paste0(trimws(en), '…'), en)]
+evars[fe, on=.(evarname=id), evardesc := i.en]
+evars[, evardesc := translate(evardesc, load_map('elsa_exposures.tsv'), 'ELSA exposures')]
+pvars[, pvardesc := translate(pvardesc, load_map('elsa_phenotypes.tsv'), 'ELSA phenotypes')]
+stopifnot(!any(has_cjk(assoc$comparison)))
 stopifnot(all(assoc$evarname %in% evars$evarname), all(assoc$pvarname %in% pvars$pvarname))
 infos$elsa <- finish('elsa', assoc, evars, pvars, info=list(
   id='elsa', name='ELSA', design='Longitudinal', period='Waves 1–11',

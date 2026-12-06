@@ -35,7 +35,7 @@
     "pair_bonferroni": 318,
     "has_r2": true,
     "has_globe": false,
-    "version": "b7126be34fdea4f7"
+    "version": "a02cf870c1e03a1b"
   },
   {
     "id": "elsa",
@@ -54,6 +54,6 @@
     "pair_bonferroni": 3270,
     "has_r2": false,
     "has_globe": false,
-    "version": "1d974153807995ba"
+    "version": "dc4ab937b9ff759d"
   }
 ]

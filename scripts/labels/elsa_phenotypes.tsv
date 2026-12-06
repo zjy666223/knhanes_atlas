@@ -1,0 +1,138 @@
+实测BMI	Measured body mass index
+实测体重	Measured weight
+实测坐高	Measured sitting height
+实测身高	Measured height
+腰围	Waist circumference
+腰臀比	Waist-to-hip ratio
+腰高比	Waist-to-height ratio
+臀围	Hip circumference
+平均红细胞血红蛋白	Mean corpuscular haemoglobin
+白细胞计数	White blood cell count
+血红蛋白	Haemoglobin
+HDL胆固醇	HDL cholesterol
+LDL胆固醇	LDL cholesterol
+总胆固醇	Total cholesterol
+总胆固醇HDL比	Total cholesterol to HDL ratio
+甘油三酯	Triglycerides
+甘油三酯HDL比	Triglyceride to HDL ratio
+非HDL胆固醇	Non-HDL cholesterol
+平均动脉压	Mean arterial pressure
+收缩压	Systolic blood pressure
+脉压	Pulse pressure
+舒张压	Diastolic blood pressure
+静息心率	Resting heart rate
+IFS执行功能指数	IFS executive function index
+IFS数算答对数	IFS numeracy correct answers
+IFS记忆简版指数	IFS short memory index
+动物命名流畅性	Animal naming fluency
+即时词语回忆	Immediate word recall
+字母搜索准确率	Letter cancellation accuracy
+字母搜索完成数	Letter cancellation items completed
+字母搜索正确数	Letter cancellation correct
+字母搜索遗漏数	Letter cancellation missed
+延迟词语回忆	Delayed word recall
+执行功能指数	Executive function index
+数列公共三题答对数	Number series correct (three common items)
+数算测验得分	Numeracy test score
+时间定向总分	Time orientation total score
+综合认知指数	Global cognition index
+记忆功能指数	Memory function index
+词语回忆总分	Total word recall
+七种慢性病数量	Number of seven chronic diseases
+两年跌倒次数	Number of falls in two years
+胰岛素样生长因子1	Insulin-like growth factor 1
+Wallace三项ADL数	Wallace three-item ADL count
+七项IADL困难数	Number of seven IADL difficulties
+三项IADL困难数	Number of three IADL difficulties
+九项IADL困难数	Number of nine IADL difficulties
+五项ADL困难数	Number of five ADL difficulties
+五项ADL替代定义	Five-item ADL count (alternative definition)
+五项IADL困难数	Number of five IADL difficulties
+八项移动困难数	Number of eight mobility difficulties
+六项ADL困难数	Number of six ADL difficulties
+十项移动困难数	Number of ten mobility difficulties
+四项IADL困难数	Number of four IADL difficulties
+空腹血糖	Fasting glucose
+糖化血红蛋白	Glycated haemoglobin (HbA1c)
+C反应蛋白	C-reactive protein
+纤维蛋白原	Fibrinogen
+铁蛋白	Ferritin
+同次吹气FEV1/FVC	FEV1/FVC (same blow)
+呼气峰流量（旧仪器）	Peak expiratory flow (old device)
+用力肺活量（新仪器）	Forced vital capacity (new device)
+用力肺活量（旧仪器）	Forced vital capacity (old device)
+第一秒用力呼气量（新仪器）	FEV1 (new device)
+第一秒用力呼气量（旧仪器）	FEV1 (old device)
+CASP12项总分	CASP-12 total score
+CASP12项替代总分	CASP-12 total score (alternative)
+CASP19项总分	CASP-19 total score
+CASP愉悦两项	CASP pleasure (two items)
+CASP愉悦四项	CASP pleasure (four items)
+CASP控制五项	CASP control (five items)
+CASP控制六项	CASP control (six items)
+CASP自主三项	CASP autonomy (three items)
+CASP自主五项	CASP autonomy (five items)
+CASP自我实现两项	CASP self-realization (two items)
+CASP自我实现四项	CASP self-realization (four items)
+CESD8抑郁总分	Depressive symptoms (CES-D 8)
+GAD7焦虑总分	Anxiety (GAD-7)
+GHQ12心理困扰总分	Psychological distress (GHQ-12)
+三项孤独量表均分	Loneliness scale mean (three items)
+五项孤独量表均分	Loneliness scale mean (five items)
+四项孤独量表均分	Loneliness scale mean (four items)
+生活满意度三点均分	Life satisfaction mean (three-point)
+生活满意度量表均分	Life satisfaction scale mean
+25羟维生素D	25-hydroxyvitamin D
+五次起坐时间	Five-times chair rise time
+优势手握力	Dominant-hand grip strength
+十次起坐时间	Ten-times chair rise time
+右手握力	Right-hand grip strength
+完成起坐次数	Number of chair rises completed
+左手握力	Left-hand grip strength
+最大握力	Maximum grip strength
+睁眼单腿站立时间	One-leg stand time (eyes open)
+通常步行速度	Usual gait speed
+闭眼单腿站立时间	One-leg stand time (eyes closed)
+半串联站立时间	Semi-tandem stand time
+串联站立时间	Tandem stand time
+嗜碱细胞计数	Basophil count
+IQCODE知情者均分	IQCODE informant mean score
+醒时唾液皮质醇	Salivary cortisol at waking
+醒后唾液皮质醇	Salivary cortisol 30 minutes after waking
+晚间唾液皮质醇	Salivary cortisol in the evening
+睡前唾液皮质醇	Salivary cortisol at bedtime
+皮质醇全天AUC	Cortisol daily area under the curve
+皮质醇AUC去觉醒峰	Cortisol area under the curve excluding awakening peak
+皮质醇觉醒反应	Cortisol awakening response
+皮质醇昼间下降率	Cortisol diurnal slope
+非快速眼动睡眠时长	Device-measured non-REM sleep time
+快速眼动睡眠时长	Device-measured REM sleep time
+快速眼动睡眠潜伏期	Device-measured REM sleep latency
+睡眠效率	Device-measured sleep efficiency
+入睡潜伏期	Device-measured sleep onset latency
+睡眠窗口内清醒时长	Device-measured wake time in sleep window
+入睡后觉醒时长	Device-measured wake after sleep onset
+快速眼动睡眠比例	Device-measured REM sleep fraction
+嗜酸细胞计数	Eosinophil count
+一年跌倒次数	Number of falls in one year
+毛发皮质醇	Hair cortisol
+毛发可的松	Hair cortisone
+毛发DHEA	Hair DHEA
+毛发褪黑素	Hair melatonin
+毛发孕酮	Hair progesterone
+毛发睾酮	Hair testosterone
+红细胞压积	Haematocrit
+左耳可听音数	Tones heard, left ear
+右耳可听音数	Tones heard, right ear
+双耳可听音总数	Tones heard, both ears
+淋巴细胞计数	Lymphocyte count
+红细胞血红蛋白浓度	Mean corpuscular haemoglobin concentration
+平均红细胞体积	Mean corpuscular volume
+单核细胞计数	Monocyte count
+平均血小板体积	Mean platelet volume
+中性粒细胞计数	Neutrophil count
+积极情感量表均分	Positive affect scale mean
+血小板分布宽度	Platelet distribution width
+血小板计数	Platelet count
+红细胞计数	Red blood cell count
+红细胞分布宽度	Red cell distribution width

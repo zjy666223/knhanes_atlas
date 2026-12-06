@@ -46,7 +46,7 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
         h2("Analysis definitions"),
         tags$ul(lapply(seq_len(nrow(cohorts)), function(i) tags$li(tags$b(cohorts$name[i]), ": ", cohorts$model[i], ". ", cohorts$sig_note[i]))),
         p("Phenotypes are standardized, so coefficients are in phenotype standard deviations per exposure contrast. In the longitudinal atlases each participant contributes the earliest eligible exposure measurement and the next valid phenotype measurement. Model comparison plots show the comparison model on the x axis and the main model on the y axis. ΔR² is the additional variance explained by the exposure beyond covariates; it is not available for ELSA."),
-        p("Variable labels and categories of CHARLS and ELSA follow the variable catalogues of those atlases."),
+        p("Variable labels and categories of CHARLS and ELSA were translated into English from the variable catalogues of those atlases."),
         h2("Data and software"),
         p(a("ZJR analysis software", href="https://github.com/zjy666223/ZJR")),
         p(a("Data and figure downloads", href="#", onclick="$('a[data-value=\"Downloads\"]').tab('show');return false;"))
