@@ -1,9 +1,9 @@
 {
   "name": "knhanes_atlas",
-  "built_utc": "2026-12-06T14:34:22.156777+00:00",
+  "built_utc": "2026-12-06T14:40:37.291786+00:00",
   "format": "Shinylive for R",
-  "application_sha256": "83c7447ffc8ad46b253c3c1b1f9cc7c0ff138fa40816b2b19b9d6adf956effcd",
-  "homepage_sha256": "7129d46fada6926722f9da34d824b9df9d9a75c1ad952e1e07cba2df7f901996",
+  "application_sha256": "b9ac990b41fc058398152f676d1eb83c9be895bf55d65ad79eb5df201c5562b3",
+  "homepage_sha256": "7e508aa1633deca942566fd6a52a1482a7daf8924e9283b503e83de37d0064b3",
   "loader_sha256": "a6f7f024bd3b211e3bb2a428281cfded4a2654d92cde29716ee7e1133e84d90c",
   "publications": {
     "figures": 20,

@@ -51,7 +51,5 @@ body{margin:0}
 table.cohort-summary{border-collapse:collapse;margin:8px 0 18px;font-size:14px;display:block;overflow-x:auto}
 table.cohort-summary th,table.cohort-summary td{border-bottom:1px solid #D9E5E9;padding:5px 10px;text-align:right;white-space:nowrap}
 table.cohort-summary th:first-child,table.cohort-summary td:first-child,table.cohort-summary td:nth-child(2),table.cohort-summary td:nth-child(3){text-align:left}
-.about-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr);gap:22px;align-items:start;margin:20px 0 12px}
-.about-hero .study-flowchart{margin:0!important;max-width:100%!important}
-.variable-map{min-height:520px}
-@media(max-width:991px){.about-hero{grid-template-columns:1fr}}
+.variable-map{min-height:640px;margin:18px 0 8px}
+@media(max-width:991px){

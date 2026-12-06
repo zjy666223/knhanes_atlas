@@ -1,44 +1,50 @@
 // Interactive map of exposure and phenotype groups of the three atlases (About page).
 (() => {
-  const HUE = {exposures: '#3B7A84', phenotypes: '#A5683A'};
+  // Validated categorical order (dataviz reference palette). Groups ranked 1–8 by size take the
+  // full hue, 9–16 a light tint of the same hue, smaller groups a neutral; every box is labelled
+  // in the list and on hover, so color is never the only cue.
+  const HUES = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647'];
+  const TINTS = ['#9dc8f7', '#f9b48f', '#86dcc9', '#f6cf73', '#f5bad2', '#7fc48a', '#b3a4f0', '#f4a1a1'];
+  const REST = '#c9d2da';
+  const INK = '#1F2D3A';
   const css = `
-.variable-map{border:1px solid #DDE4EA;border-radius:8px;padding:14px 16px 12px;background:#fff;font-size:13px;color:#1F2D3A;min-width:0}
-.variable-map h3{font-size:17px;font-weight:600;margin:0 0 2px}
-.variable-map .vm-sub{color:#5B6875;margin:0 0 10px;font-size:12.5px}
-.vm-controls{display:flex;flex-wrap:wrap;gap:8px 12px;margin-bottom:10px}
-.vm-seg{display:inline-flex;border:1px solid #C9D3DD;border-radius:6px;overflow:hidden}
-.variable-map .vm-seg button{border:0!important;border-radius:0!important;background:#fff!important;padding:4px 11px!important;font:inherit;font-size:12.5px;color:#3D4B57!important;cursor:pointer;margin:0}
+.variable-map{font-size:13px;color:${INK};min-width:0}
+.vm-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:12px}
+.vm-seg{display:inline-flex;border:1px solid #C9D3DD;border-radius:7px;overflow:hidden}
+.variable-map .vm-seg button{border:0!important;border-radius:0!important;background:#fff!important;padding:6px 14px!important;font:inherit;font-size:13.5px;color:#3D4B57!important;cursor:pointer;margin:0}
 .variable-map .vm-seg button+button{border-left:1px solid #C9D3DD!important}
-.variable-map .vm-seg button[aria-pressed="true"]{background:#1F2D3A!important;color:#fff!important}
-.vm-tree{position:relative;width:100%;height:290px;user-select:none}
+.variable-map .vm-seg button[aria-pressed="true"]{background:${INK}!important;color:#fff!important}
+.vm-total{color:#5B6875;font-size:13.5px}
+.vm-total b{color:${INK};font-weight:600}
+.vm-body{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr);gap:20px;align-items:start}
+.vm-tree{position:relative;width:100%;height:620px;user-select:none}
 .vm-tree svg{display:block;width:100%;height:100%}
-.vm-tree rect{cursor:pointer;transition:opacity .12s}
-.vm-tree g.dim rect{opacity:.35}
-.vm-tree g.on rect{stroke:#1F2D3A;stroke-width:2}
-.vm-tree text{pointer-events:none;fill:#fff;font-size:11.5px}
-.vm-tree text.n{font-size:10.5px;opacity:.85}
-.vm-tip{position:absolute;z-index:5;pointer-events:none;background:#fff;border:1px solid #DDE4EA;border-radius:6px;box-shadow:0 4px 14px rgba(31,45,58,.14);padding:8px 10px;max-width:280px;font-size:12px;line-height:1.4}
-.vm-tip b{display:block;font-size:12.5px;margin-bottom:2px}
+.vm-tree rect{cursor:pointer;transition:opacity .15s}
+.vm-tree g:hover rect{filter:brightness(1.06)}
+.vm-tree g.dim rect{opacity:.28}
+.vm-tree g.on rect{stroke:${INK};stroke-width:2.5}
+.vm-tree text{pointer-events:none;font-size:12.5px;font-weight:500}
+.vm-tree text.n{font-size:11.5px;font-weight:400;opacity:.85}
+.vm-tip{position:absolute;z-index:5;pointer-events:none;background:#fff;border:1px solid #DDE4EA;border-radius:7px;box-shadow:0 6px 18px rgba(31,45,58,.16);padding:9px 11px;max-width:300px;font-size:12.5px;line-height:1.45}
+.vm-tip b{display:block;font-size:13px;margin-bottom:2px}
 .vm-tip .muted,.variable-map .muted{color:#5B6875}
 .vm-tip ul{margin:4px 0 0;padding-left:16px}
-.vm-head{display:flex;align-items:center;gap:8px;margin:12px 0 6px}
-.vm-head input{flex:1;min-width:0;border:1px solid #C9D3DD;border-radius:6px;padding:5px 9px;font:inherit;font-size:12.5px}
-.vm-crumb{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:0 0 6px;font-size:12.5px}
-.vm-crumb strong{font-size:13px}
-.variable-map .vm-link{background:none!important;border:0!important;padding:0!important;color:#2F7EB5!important;cursor:pointer;font:inherit;font-size:12.5px}
+.vm-side{display:flex;flex-direction:column;height:620px;min-width:0}
+.vm-side input{border:1px solid #C9D3DD;border-radius:7px;padding:7px 10px;font:inherit;font-size:13px;width:100%}
+.vm-crumb{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:10px 0 6px;font-size:13px}
+.vm-crumb strong{font-size:13.5px}
+.vm-crumb .dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:2px}
+.variable-map .vm-link{background:none!important;border:0!important;padding:0!important;color:#2F7EB5!important;cursor:pointer;font:inherit;font-size:13px}
 .variable-map .vm-link:hover{text-decoration:underline}
-.vm-list{list-style:none;margin:0;padding:0;max-height:300px;overflow-y:auto;border-top:1px solid #EEF1F4}
-.vm-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:5px 4px;border-bottom:1px solid #EEF1F4;cursor:pointer}
+.vm-list{list-style:none;margin:0;padding:0;overflow-y:auto;flex:1;border-top:1px solid #EEF1F4}
+.vm-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;align-items:center;padding:6px 4px;border-bottom:1px solid #EEF1F4;cursor:pointer}
 .vm-list li:hover,.vm-list li.on{background:#F5F7FA}
-.vm-list .bar{grid-column:1/3;height:4px;border-radius:2px;background:#EEF1F4;overflow:hidden}
-.vm-list .bar i{display:block;height:100%;border-radius:2px}
+.vm-list .bar{grid-column:1/3;height:5px;border-radius:3px;background:#EEF1F4;overflow:hidden}
+.vm-list .bar i{display:block;height:100%;border-radius:3px}
 .vm-list .id{font-family:ui-monospace,Menlo,monospace;font-size:11px;color:#5B6875}
-.vm-list .tag{font-size:11px;color:#5B6875;grid-column:1/3}
+.vm-list .tag{font-size:11.5px;color:#5B6875;grid-column:1/3}
 .vm-list .cnt{font-variant-numeric:tabular-nums;color:#3D4B57}
-.vm-foot{color:#5B6875;font-size:11.5px;margin:6px 0 0}
-.about-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr);gap:22px;align-items:start;margin:20px 0 12px}
-.about-hero .study-flowchart{margin:0!important;max-width:100%!important}
-@media(max-width:991px){.about-hero{grid-template-columns:1fr}}`;
+@media(max-width:991px){.vm-body{grid-template-columns:1fr}.vm-tree{height:420px}.vm-side{height:440px}}`;
 
   function siteRoot() {
     let w = window;
@@ -51,6 +57,29 @@
   }
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const fmt = n => n.toLocaleString('en-US');
+  const colorOf = rank => rank < 8 ? HUES[rank] : rank < 16 ? TINTS[rank - 8] : REST;
+  // Dark text where white would fall below 3:1.
+  function textOn(hex) {
+    const lin = c => { c /= 255; return c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4; };
+    const [r, g, b] = [1, 3, 5].map(i => lin(parseInt(hex.slice(i, i + 2), 16)));
+    const L = .2126 * r + .7152 * g + .0722 * b;
+    return 1.05 / (L + .05) >= 3 ? '#fff' : INK;
+  }
+  function wrap(text, maxChars, maxLines) {
+    // Greedy word wrap; stops at the first cut and ends that line with an ellipsis.
+    const words = text.split(/\s+/), lines = [];
+    let line = '', cut = false;
+    for (const w of words) {
+      const next = line ? `${line} ${w}` : w;
+      if (next.length <= maxChars) { line = next; continue; }
+      if (!line || lines.length === maxLines - 1) { line = next; cut = true; break; }
+      lines.push(line); line = w;
+      if (w.length > maxChars) { cut = true; break; }
+    }
+    if (cut) line = line.slice(0, Math.max(maxChars - 1, 2)).replace(/[\s,;:&-]+$/, '') + '…';
+    lines.push(line);
+    return lines;
+  }
 
   // Squarified treemap (Bruls et al.) on values sorted in decreasing order.
   function squarify(items, x, y, w, h) {
@@ -97,44 +126,50 @@
 
   function mount(el, data) {
     const current = document.getElementById('cohort')?.value;
-    const state = {cohort: data.cohorts.some(c => c.id === current) ? current : data.cohorts[0].id,kind: 'exposures', group: null, query: '', hover: null};
+    const state = {cohort: data.cohorts.some(c => c.id === current) ? current : data.cohorts[0].id, kind: 'exposures', group: null, query: ''};
     el.innerHTML = `
-      <h3>What each atlas measures</h3>
-      <p class="vm-sub">Variable groups of each cohort. Box area is the number of variables. Hover a box, click it to list its variables, or search all variables.</p>
       <div class="vm-controls">
         <div class="vm-seg" role="group" aria-label="Cohort">${data.cohorts.map(c => `<button type="button" data-cohort="${c.id}">${esc(c.name)}</button>`).join('')}</div>
         <div class="vm-seg" role="group" aria-label="Variable type"><button type="button" data-kind="exposures">Exposures</button><button type="button" data-kind="phenotypes">Phenotypes</button></div>
+        <span class="vm-total"></span>
       </div>
-      <div class="vm-tree"><svg role="img"></svg><div class="vm-tip" hidden></div></div>
-      <div class="vm-head"><input type="search" placeholder="Search variables by name or ID…" aria-label="Search variables"></div>
-      <div class="vm-crumb"></div>
-      <ul class="vm-list"></ul>
-      <p class="vm-foot">Click a variable to open its associations in the interactive atlas.</p>`;
+      <div class="vm-body">
+        <div class="vm-tree"><svg role="img"></svg><div class="vm-tip" hidden></div></div>
+        <div class="vm-side">
+          <input type="search" placeholder="Search variables by name or ID" aria-label="Search variables">
+          <div class="vm-crumb"></div>
+          <ul class="vm-list"></ul>
+        </div>
+      </div>`;
     const svg = el.querySelector('svg'), tip = el.querySelector('.vm-tip'), tree = el.querySelector('.vm-tree');
     const list = el.querySelector('.vm-list'), crumb = el.querySelector('.vm-crumb'), input = el.querySelector('input');
     const cohort = () => data.cohorts.find(c => c.id === state.cohort);
-    const groups = () => cohort()[state.kind];
-    const total = () => groups().reduce((s, g) => s + g.vars.length, 0);
+    // Groups ranked by size; the rank fixes each group's color in the treemap and the list.
+    const ranked = () => cohort()[state.kind].map(g => g).sort((a, b) => b.vars.length - a.vars.length || a.name.localeCompare(b.name));
+    const total = () => ranked().reduce((s, g) => s + g.vars.length, 0);
     const vtype = () => state.kind === 'exposures' ? 'exposure' : 'phenotype';
 
     function drawTree() {
-      const W = tree.clientWidth || 420, H = tree.clientHeight || 290;
+      const W = tree.clientWidth || 700, H = tree.clientHeight || 620;
       svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-      const gs = groups().map(g => ({g, value: g.vars.length})).sort((a, b) => b.value - a.value);
-      const cells = squarify(gs, 0, 0, W, H);
-      const hue = HUE[state.kind];
+      const gs = ranked();
+      const cells = squarify(gs.map((g, rank) => ({g, rank, value: g.vars.length})), 0, 0, W, H);
       svg.setAttribute('aria-label', `${cohort().name} ${state.kind}: ${gs.length} groups, ${fmt(total())} variables`);
       svg.innerHTML = cells.map((c, i) => {
-        const g = c.d.g, gap = 1;
-        const w = Math.max(c.w - 2 * gap, 0), h = Math.max(c.h - 2 * gap, 0);
-        const fits = w > 46 && h > 30, chars = Math.floor((w - 10) / 6.2);
-        const name = g.name.length > chars ? g.name.slice(0, Math.max(chars - 1, 3)) + '…' : g.name;
+        const {g, rank} = c.d, gap = 1.5, fill = colorOf(rank), ink = textOn(fill);
+        const w = Math.max(c.w - 2 * gap, 0), h = Math.max(c.h - 2 * gap, 0), x = c.x + gap, y = c.y + gap;
+        let label = '';
+        if (w > 44 && h > 30) {
+          const maxLines = Math.max(1, Math.min(3, Math.floor((h - 22) / 15)));
+          const lines = wrap(g.name, Math.floor((w - 14) / 7), maxLines);
+          label = lines.map((l, k) => `<text x="${x + 8}" y="${y + 18 + 15 * k}" fill="${ink}">${esc(l)}</text>`).join('') +
+            (h > 22 + 15 * lines.length ? `<text class="n" x="${x + 8}" y="${y + 18 + 15 * lines.length}" fill="${ink}">${fmt(g.vars.length)}</text>` : '');
+        }
         const cls = state.group ? (state.group === g.name ? 'on' : 'dim') : '';
-        return `<g data-i="${i}" class="${cls}"><rect x="${c.x + gap}" y="${c.y + gap}" width="${w}" height="${h}" rx="3" fill="${hue}" fill-opacity="${0.55 + 0.45 * Math.sqrt(c.d.value / gs[0].value)}"/>` +
-          (fits ? `<text x="${c.x + gap + 6}" y="${c.y + gap + 15}">${esc(name)}</text><text class="n" x="${c.x + gap + 6}" y="${c.y + gap + 28}">${fmt(c.d.value)}</text>` : '') + '</g>';
+        return `<g data-i="${i}" class="${cls}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${fill}"/>${label}</g>`;
       }).join('');
       svg.querySelectorAll('g').forEach(node => {
-        const c = cells[+node.dataset.i], g = c.d.g;
+        const g = cells[+node.dataset.i].d.g;
         node.addEventListener('mousemove', ev => showTip(ev, g));
         node.addEventListener('mouseleave', () => { tip.hidden = true; });
         node.addEventListener('click', () => { state.group = state.group === g.name ? null : g.name; state.query = ''; input.value = ''; render(); });
@@ -144,44 +179,45 @@
       const n = g.vars.length, pct = 100 * n / total();
       const sample = g.vars.slice(0, 4).map(v => `<li>${esc(v[1])}</li>`).join('');
       tip.innerHTML = `<b>${esc(g.name)}</b>${g.super ? `<span class="muted">${esc(g.super)} · </span>` : ''}` +
-        `${fmt(n)} variable${n > 1 ? 's' : ''} <span class="muted">(${pct < 1 ? pct.toFixed(1) : Math.round(pct)}% of ${state.kind})</span>` +
-        `<ul>${sample}</ul>${n > 4 ? `<span class="muted">… and ${fmt(n - 4)} more. Click to list all.</span>` : ''}`;
+        `${fmt(n)} variable${n > 1 ? 's' : ''} <span class="muted">(${pct < 1 ? pct.toFixed(1) : Math.round(pct)}%)</span>` +
+        `<ul>${sample}</ul>${n > 4 ? `<span class="muted">+ ${fmt(n - 4)} more</span>` : ''}`;
       tip.hidden = false;
       const r = tree.getBoundingClientRect();
       let x = ev.clientX - r.left + 14, y = ev.clientY - r.top + 14;
       if (x + tip.offsetWidth > r.width) x = ev.clientX - r.left - tip.offsetWidth - 10;
-      if (y + tip.offsetHeight > r.height + 60) y = ev.clientY - r.top - tip.offsetHeight - 10;
-      tip.style.left = `${Math.max(x, 0)}px`; tip.style.top = `${y}px`;
+      if (y + tip.offsetHeight > r.height) y = ev.clientY - r.top - tip.offsetHeight - 10;
+      tip.style.left = `${Math.max(x, 0)}px`; tip.style.top = `${Math.max(y, 0)}px`;
     }
     function varItem(v, g) {
       return `<li data-id="${esc(v[0])}" title="Open ${esc(v[1])}"><span>${esc(v[1])}</span><span class="id">${esc(v[0])}</span>` +
         (g ? `<span class="tag">${esc(g)}</span>` : '') + '</li>';
     }
     function drawList() {
-      const gs = groups(), q = state.query.trim().toLowerCase();
+      const gs = ranked(), q = state.query.trim().toLowerCase();
       list.scrollTop = 0;
       if (q) {
         const hits = [];
         gs.forEach(g => g.vars.forEach(v => { if (v[0].toLowerCase().includes(q) || v[1].toLowerCase().includes(q)) hits.push([v, g.name]); }));
-        crumb.innerHTML = `<strong>${fmt(hits.length)} match${hits.length === 1 ? '' : 'es'}</strong><span class="muted">in ${cohort().name} ${state.kind}</span>`;
+        crumb.innerHTML = `<strong>${fmt(hits.length)} match${hits.length === 1 ? '' : 'es'}</strong>`;
         list.innerHTML = hits.slice(0, 400).map(([v, g]) => varItem(v, g)).join('') +
-          (hits.length > 400 ? `<li class="muted">Showing the first 400 matches; refine the search.</li>` : '');
+          (hits.length > 400 ? `<li class="muted">First 400 shown</li>` : '');
       } else if (state.group) {
-        const g = gs.find(x => x.name === state.group);
-        crumb.innerHTML = `<button type="button" class="vm-link" data-back>← All groups</button><strong>${esc(g.name)}</strong>` +
-          `<span class="muted">${fmt(g.vars.length)} variable${g.vars.length > 1 ? 's' : ''}</span>` +
-          (state.kind === 'exposures' ? `<button type="button" class="vm-link" data-group>Open group page →</button>` : '');
+        const rank = gs.findIndex(x => x.name === state.group), g = gs[rank];
+        crumb.innerHTML = `<button type="button" class="vm-link" data-back>← All groups</button>` +
+          `<strong><span class="dot" style="background:${colorOf(rank)}"></span>${esc(g.name)}</strong><span class="muted">${fmt(g.vars.length)}</span>` +
+          (state.kind === 'exposures' ? `<button type="button" class="vm-link" data-group>Open group →</button>` : '');
         list.innerHTML = g.vars.map(v => varItem(v)).join('');
       } else {
-        const sorted = [...gs].sort((a, b) => b.vars.length - a.vars.length), max = sorted[0].vars.length;
-        crumb.innerHTML = `<strong>${gs.length} groups</strong><span class="muted">${fmt(total())} ${state.kind} in ${cohort().name}</span>`;
-        list.innerHTML = sorted.map(g => `<li data-group-name="${esc(g.name)}"><span>${esc(g.name)}</span><span class="cnt">${fmt(g.vars.length)}</span>` +
-          `<span class="bar"><i style="width:${Math.max(100 * g.vars.length / max, 1.5)}%;background:${HUE[state.kind]}"></i></span></li>`).join('');
+        const max = gs[0].vars.length;
+        crumb.innerHTML = `<strong>${gs.length} groups</strong>`;
+        list.innerHTML = gs.map((g, rank) => `<li data-group-name="${esc(g.name)}"><span>${esc(g.name)}</span><span class="cnt">${fmt(g.vars.length)}</span>` +
+          `<span class="bar"><i style="width:${Math.max(100 * g.vars.length / max, 1.5)}%;background:${colorOf(rank)}"></i></span></li>`).join('');
       }
     }
     function render() {
       el.querySelectorAll('[data-cohort]').forEach(b => b.setAttribute('aria-pressed', b.dataset.cohort === state.cohort));
       el.querySelectorAll('[data-kind]').forEach(b => b.setAttribute('aria-pressed', b.dataset.kind === state.kind));
+      el.querySelector('.vm-total').innerHTML = `<b>${fmt(total())}</b> ${state.kind} in <b>${ranked().length}</b> groups`;
       tip.hidden = true;
       drawTree(); drawList();
     }
@@ -201,7 +237,7 @@
       const li = ev.target.closest('li[data-group-name]');
       svg.querySelectorAll('g').forEach(n => n.classList.remove('on'));
       if (!li || state.group) return;
-      const i = [...groups()].sort((a, b) => b.vars.length - a.vars.length).findIndex(g => g.name === li.dataset.groupName);
+      const i = ranked().findIndex(g => g.name === li.dataset.groupName);
       svg.querySelector(`g[data-i="${i}"]`)?.classList.add('on');
     });
     list.addEventListener('mouseleave', () => { if (!state.group) svg.querySelectorAll('g').forEach(n => n.classList.remove('on')); });
@@ -222,10 +258,10 @@
       el.dataset.ready = '1';
       const src = el.dataset.src || 'data/variable_map.json';
       const url = new URL(src, siteRoot() || document.baseURI).href;
-      el.innerHTML = '<p class="vm-sub">Loading variable groups…</p>';
+      el.innerHTML = '';
       fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(data => mount(el, data))
-        .catch(() => { el.innerHTML = '<p class="vm-sub">The variable map could not be loaded. Use the E and P catalogs instead.</p>'; });
+        .catch(() => { el.innerHTML = '<p class="muted">Variable groups are listed in the E and P catalogs.</p>'; });
     });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();

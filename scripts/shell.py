@@ -5,7 +5,6 @@ from html.parser import HTMLParser
 from pathlib import Path
 import json
 import re
-import struct
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -58,12 +57,6 @@ assert "The Exposome–Phenome Atlases of KNHANES, CHARLS and ELSA" in about
 about = about.replace("data-atlas-src=", "src=")
 about = about.replace(' role="main"', '')
 about = re.sub(r'<a href="#" onclick="[^"]*">', '<a href="#downloads">', about)
-cover = SITE / "research/figures/Figure_Extended_1.png"
-with cover.open("rb") as handle:
-    handle.seek(16)
-    width, height = struct.unpack(">II", handle.read(8))
-about = about.replace('class="study-flowchart"',
-                      f'class="study-flowchart" width="{width}" height="{height}" fetchpriority="high"')
 
 tabs = ["Browse By Phenotype", "Browse By Exposure", "Browse by Exposure Group",
         "E Catalog", "P Catalog"]

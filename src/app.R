@@ -32,8 +32,6 @@ iplot <- function(id, height="auto", zoom=FALSE) {
 plot_hint <- function(zoom=TRUE) p(class="plot-hint", icon("hand-pointer"),
   if (zoom) " Hover a point for details, click it to open, drag to zoom and double-click to reset." else " Hover a point for details and click it to open.")
 map_version <- readLines("data/variable_map_version.txt", warn=FALSE)[1]
-flow <- figure_files[figure_files$id == "extended-1",]
-flow_src <- paste0("research/", flow$preview, "?v=", substr(flow$preview_sha256, 1, 16))
 
 cohort_table <- tags$table(class="cohort-summary",
   tags$thead(tags$tr(lapply(c("Cohort","Design","Period","Exposures","Phenotypes","Pairs","Coefficients","BY q < 0.05 pairs","Bonferroni pairs"), tags$th))),
@@ -47,11 +45,8 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
     tabPanel("About",
       mainPanel(width=12,
         h1("The Exposome–Phenome Atlases of KNHANES, CHARLS and ELSA"),
-        div(class="about-hero",
-          a(href=flow_src, target="_blank",
-            img(`data-atlas-src`=flow_src, class="study-flowchart", alt="KNHANES atlas construction workflow (Extended Data Figure 1).")),
-          div(class="variable-map", `data-src`=paste0("data/variable_map.json?v=", map_version),
-            p("Variable groups of each atlas are listed in the E and P catalogs."))),
+        div(class="variable-map", `data-src`=paste0("data/variable_map.json?v=", map_version),
+          p("Variable groups of each atlas are listed in the E and P catalogs.")),
         h2("Overview"),
         p("This site presents three exposure–phenotype association atlases: a cross-sectional atlas of Korean adults (KNHANES) and two longitudinal atlases of middle-aged and older adults in China (CHARLS) and England (ELSA). Each atlas tests every eligible exposure against every quantitative phenotype in a single-exposure model and corrects for multiple testing with the Benjamini–Yekutieli (BY) and Bonferroni procedures."),
         cohort_table,
