@@ -11,7 +11,7 @@ body{margin:0}
 .atlas-header nav{display:flex;flex-wrap:wrap;align-items:center}
 .atlas-header nav a{padding:15px 12px;line-height:20px;color:#555!important;display:block}
 .atlas-header nav a[aria-current="page"]{background:#e7e7e7;color:#333!important}
-#atlas-content{padding:12px 30px 48px;max-width:1240px}
+#atlas-content{padding:12px 30px 48px;max-width:1500px}
 #atlas-content h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 16px}
 #atlas-content h2{font-size:28px;font-weight:500;line-height:1.2;margin:26px 0 12px}
 #atlas-content p{margin:0 0 10px;max-width:1080px}
@@ -51,3 +51,7 @@ body{margin:0}
 table.cohort-summary{border-collapse:collapse;margin:8px 0 18px;font-size:14px;display:block;overflow-x:auto}
 table.cohort-summary th,table.cohort-summary td{border-bottom:1px solid #D9E5E9;padding:5px 10px;text-align:right;white-space:nowrap}
 table.cohort-summary th:first-child,table.cohort-summary td:first-child,table.cohort-summary td:nth-child(2),table.cohort-summary td:nth-child(3){text-align:left}
+.about-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr);gap:22px;align-items:start;margin:20px 0 12px}
+.about-hero .study-flowchart{margin:0!important;max-width:100%!important}
+.variable-map{min-height:520px}
+@media(max-width:991px){.about-hero{grid-template-columns:1fr}}

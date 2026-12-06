@@ -31,6 +31,7 @@ iplot <- function(id, height="auto", zoom=FALSE) {
 }
 plot_hint <- function(zoom=TRUE) p(class="plot-hint", icon("hand-pointer"),
   if (zoom) " Hover a point for details, click it to open, drag to zoom and double-click to reset." else " Hover a point for details and click it to open.")
+map_version <- readLines("data/variable_map_version.txt", warn=FALSE)[1]
 flow <- figure_files[figure_files$id == "extended-1",]
 flow_src <- paste0("research/", flow$preview, "?v=", substr(flow$preview_sha256, 1, 16))
 
@@ -44,10 +45,13 @@ cohort_table <- tags$table(class="cohort-summary",
 ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
     header = div(class="cohort-bar", selectInput("cohort", "Cohort", choices=cohort_choices, selected="knhanes", width="280px")),
     tabPanel("About",
-      mainPanel(width=10,
+      mainPanel(width=12,
         h1("The Exposome–Phenome Atlases of KNHANES, CHARLS and ELSA"),
-        a(href=flow_src, target="_blank",
-          img(`data-atlas-src`=flow_src, class="study-flowchart", alt="KNHANES atlas construction workflow (Extended Data Figure 1).")),
+        div(class="about-hero",
+          a(href=flow_src, target="_blank",
+            img(`data-atlas-src`=flow_src, class="study-flowchart", alt="KNHANES atlas construction workflow (Extended Data Figure 1).")),
+          div(class="variable-map", `data-src`=paste0("data/variable_map.json?v=", map_version),
+            p("Variable groups of each atlas are listed in the E and P catalogs."))),
         h2("Overview"),
         p("This site presents three exposure–phenotype association atlases: a cross-sectional atlas of Korean adults (KNHANES) and two longitudinal atlases of middle-aged and older adults in China (CHARLS) and England (ELSA). Each atlas tests every eligible exposure against every quantitative phenotype in a single-exposure model and corrects for multiple testing with the Benjamini–Yekutieli (BY) and Bonferroni procedures."),
         cohort_table,
@@ -165,7 +169,7 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
   ))
 )
 
-ui <- tagList(tags$head(includeCSS("www/study.css")), includeScript("www/browser.js"), ui)
+ui <- tagList(tags$head(includeCSS("www/study.css")), includeScript("www/browser.js"), includeScript("www/variable-map.js"), ui)
 
 ### table and figure functions
 
@@ -412,6 +416,17 @@ server <- function(input, output, session) {
         tags$script(HTML("document.getElementById('share_link_text').select();")),
         footer = modalButton("Close"), easyClose = TRUE))
     }
+    # Variable map on the About page: open a variable or group, switching cohort if needed.
+    observeEvent(input$atlas_map_open, {
+      m <- input$atlas_map_open
+      req(m$cohort %in% cohorts$id, m$type %in% c("exposure", "phenotype", "group"), nzchar(m$id))
+      q <- setNames(list(m$id), m$type)
+      if (!identical(input$cohort, m$cohort)) {
+        pending(q); updateSelectInput(session, "cohort", selected=m$cohort)
+      } else if (m$type == "group") {
+        updateSelectInput(session, "egroup", selected=m$id); updateNavbarPage(session, "main_nav", selected="Browse by Exposure Group")
+      } else open_target(m$type, m$id)
+    })
     observeEvent(input$copy_pheno_link, share("phenotype", input$pvarname))
     observeEvent(input$copy_expo_link, share("exposure", input$evarname))
     observeEvent(input$copy_group_link, share("group", input$egroup))

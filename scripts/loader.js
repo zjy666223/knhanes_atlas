@@ -61,6 +61,13 @@
       if (!failed) status.textContent = ready ? 'Interactive analyses are ready.' : 'Preparing interactive analyses…';
     }
   });
+  // Variable map on the homepage: hand the selection to the running app.
+  window.knhanesOpen = (message, tab) => {
+    if (!ready || typeof appWindow?.Shiny?.setInputValue !== 'function') return false;
+    appWindow.Shiny.setInputValue('atlas_map_open', message, {priority: 'event'});
+    openTab(tab);
+    return true;
+  };
   open.addEventListener('click', () => openTab('About'));
   retry.addEventListener('click', () => location.reload());
 

@@ -93,11 +93,15 @@ table_links = ''.join(f'<li>{escape(item["label"])} · {escape(item["title"])}<b
                      for item in catalog['tables'])
 workbook = catalog['workbook']
 loader = (ROOT / "scripts/loader.js").read_bytes()
+vmap = (ROOT / "src/www/variable-map.js").read_bytes()
+(SITE / "variable-map.js").write_bytes(vmap)
+assert (SITE / "data/variable_map.json").exists()
 (SITE / "loader.js").write_bytes(loader)
 values = {
     "BUILD": sha256((SITE / "app.json").read_bytes() +
                     (SITE / "shinylive/webr/packages/metadata.rds").read_bytes()).hexdigest()[:16],
     "LOADER": sha256(loader).hexdigest()[:16],
+    "VMAP": sha256(vmap).hexdigest()[:16],
     "STYLE": (ROOT / "scripts/shell.css").read_text(),
     "ABOUT": about, "NAV": nav, "RESULTS": results, "FIGURES": figure_links,
     "TABLES": table_links,

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Exposome–Phenome Atlas</title>
   <meta name="description" content="Exposome–phenome association atlases of KNHANES, CHARLS and ELSA.">
-  <meta name="atlas-build" content="a1364c706017717e">
+  <meta name="atlas-build" content="eeaa5ca010a147f3">
   <style>html{color:#333;background:#fff;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:14px;line-height:1.5}
 body{margin:0}
 [hidden]{display:none!important}
@@ -19,7 +19,7 @@ body{margin:0}
 .atlas-header nav{display:flex;flex-wrap:wrap;align-items:center}
 .atlas-header nav a{padding:15px 12px;line-height:20px;color:#555!important;display:block}
 .atlas-header nav a[aria-current="page"]{background:#e7e7e7;color:#333!important}
-#atlas-content{padding:12px 30px 48px;max-width:1240px}
+#atlas-content{padding:12px 30px 48px;max-width:1500px}
 #atlas-content h1{font-size:36px;font-weight:500;line-height:1.15;margin:20px 0 16px}
 #atlas-content h2{font-size:28px;font-weight:500;line-height:1.2;margin:26px 0 12px}
 #atlas-content p{margin:0 0 10px;max-width:1080px}
@@ -59,9 +59,14 @@ body{margin:0}
 table.cohort-summary{border-collapse:collapse;margin:8px 0 18px;font-size:14px;display:block;overflow-x:auto}
 table.cohort-summary th,table.cohort-summary td{border-bottom:1px solid #D9E5E9;padding:5px 10px;text-align:right;white-space:nowrap}
 table.cohort-summary th:first-child,table.cohort-summary td:first-child,table.cohort-summary td:nth-child(2),table.cohort-summary td:nth-child(3){text-align:left}
+.about-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr);gap:22px;align-items:start;margin:20px 0 12px}
+.about-hero .study-flowchart{margin:0!important;max-width:100%!important}
+.variable-map{min-height:520px}
+@media(max-width:991px){.about-hero{grid-template-columns:1fr}}
 </style>
   <script>window.knhanesSiteRoot=new URL('.',window.location.href).href;</script>
-  <script src="./loader.js?v=923c9a311352ccb8" defer></script>
+  <script src="./loader.js?v=a6f7f024bd3b211e" defer></script>
+  <script src="./variable-map.js?v=6652157a4ea401c9" defer></script>
 </head>
 <body>
   <div id="atlas-shell">
@@ -78,11 +83,16 @@ table.cohort-summary th:first-child,table.cohort-summary td:first-child,table.co
     <noscript><style>.atlas-loading{display:none}</style><p class="atlas-noscript">Enable JavaScript to open the interactive analyses. The study overview and downloads are available below.</p></noscript>
     <main id="atlas-content" tabindex="-1">
       <section id="about" aria-label="Study overview">
-        <div class="col-sm-10">
+        <div class="col-sm-12">
           <h1>The Exposome–Phenome Atlases of KNHANES, CHARLS and ELSA</h1>
-          <a href="research/figures/Figure_Extended_1.png?v=c83034bf869886a8" target="_blank">
-            <img src="research/figures/Figure_Extended_1.png?v=c83034bf869886a8" class="study-flowchart" width="2292" height="2146" fetchpriority="high" alt="KNHANES atlas construction workflow (Extended Data Figure 1)."/>
-          </a>
+          <div class="about-hero">
+            <a href="research/figures/Figure_Extended_1.png?v=c83034bf869886a8" target="_blank">
+              <img src="research/figures/Figure_Extended_1.png?v=c83034bf869886a8" class="study-flowchart" width="2292" height="2146" fetchpriority="high" alt="KNHANES atlas construction workflow (Extended Data Figure 1)."/>
+            </a>
+            <div class="variable-map" data-src="data/variable_map.json?v=0a3f891184fa959c">
+              <p>Variable groups of each atlas are listed in the E and P catalogs.</p>
+            </div>
+          </div>
           <h2>Overview</h2>
           <p>This site presents three exposure–phenotype association atlases: a cross-sectional atlas of Korean adults (KNHANES) and two longitudinal atlases of middle-aged and older adults in China (CHARLS) and England (ELSA). Each atlas tests every eligible exposure against every quantitative phenotype in a single-exposure model and corrects for multiple testing with the Benjamini–Yekutieli (BY) and Bonferroni procedures.</p>
           <table class="cohort-summary">

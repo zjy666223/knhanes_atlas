@@ -47,3 +47,7 @@ table.cohort-summary th:first-child,table.cohort-summary td:first-child,table.co
 .stat-card.bonf .stat-value{color:#E0533D}
 .shiny-plot-output[style*="height:auto"]{min-height:360px}
 .well .btn{white-space:normal;max-width:100%;text-align:left}
+.about-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(330px,1fr);gap:22px;align-items:start;margin:20px 0 12px}
+.about-hero .study-flowchart{margin:0!important;max-width:100%!important}
+.variable-map{min-height:520px}
+@media(max-width:991px){.about-hero{grid-template-columns:1fr}}

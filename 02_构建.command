@@ -7,6 +7,7 @@ export LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
 mkdir -p "$atlas_root/work" "$atlas_root/checks"
 cd "$atlas_root"
 Rscript --vanilla scripts/cohorts.R > checks/cohorts.log 2>&1
+Rscript --vanilla scripts/variable_map.R > checks/variable_map.log 2>&1
 Rscript --vanilla scripts/research.R > checks/research.log 2>&1
 python3 -B scripts/publication-ui.py
 python3 -B scripts/bundle.py
