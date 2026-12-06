@@ -195,6 +195,17 @@ lab <- rd(P('CHARLS纵向图谱/04_多重检验校正/02_中间文件/03_主模�
 evars <- unique(lab[, .(evarname=exposure_id, evardesc=exposure_label, ecategory=exposure_domain)], by='evarname')
 pvars <- unique(lab[, .(pvarname=phenotype_id, pvardesc=phenotype_label, pcategory=phenotype_domain)], by='pvarname')
 evars[, ecategory := to_en(ecategory)]; pvars[, pcategory := to_en(pcategory)]
+# Exposure groups follow the Science exposome classification of the frozen CHARLS catalogue
+# (domain and subdomain), with the final science review overrides applied.
+cl <- P('CHARLS纵向图谱/01_数据清洗/02_中间文件')
+sci <- as.data.table(jsonlite::fromJSON(file.path(cl, '06_构念目录.json'))[, c('id','science_top_category','science_subdomain')])
+fix <- as.data.table(jsonlite::fromJSON(file.path(cl, '08_科学终核.json'))$changed_science_only)
+sci[fix, on='id', `:=`(science_top_category=i.new_top, science_subdomain=i.new_subdomain)]
+evars <- evars[evarname %in% assoc$evarname]
+stopifnot(!anyDuplicated(sci$id), all(evars$evarname %in% sci$id))
+sci <- sci[id %in% evars$evarname][, `:=`(sub_en=to_en(science_subdomain), top_en=to_science(science_top_category))]
+evars[sci, on=.(evarname=id), `:=`(ecategory=i.sub_en, esuper=i.top_en)]
+stopifnot(!anyNA(evars$ecategory), !anyNA(evars$esuper))
 evars[, evardesc := translate(evardesc, load_map('charls_exposures.tsv'), 'CHARLS exposures')]
 pvars[, pvardesc := translate(pvardesc, load_map('charls_phenotypes.tsv'), 'CHARLS phenotypes')]
 stopifnot(all(assoc$evarname %in% evars$evarname), all(assoc$pvarname %in% pvars$pvarname))
@@ -242,6 +253,11 @@ setnames(sub, c('id','sub'))
 evars[sub, on=.(evarname=id), ecategory := fifelse(nzchar(i.sub), i.sub, ecategory)]
 pvars[sub, on=.(pvarname=id), pcategory := fifelse(nzchar(i.sub), i.sub, pcategory)]
 evars[, ecategory := to_en(ecategory)]; pvars[, pcategory := to_en(pcategory)]
+# Science exposome domain of each exposure from the same catalogue.
+sd <- rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','Science分类'))
+setnames(sd, c('id','science'))
+evars[sd, on=.(evarname=id), esuper := to_science(i.science)]
+stopifnot(!anyNA(evars$esuper))
 # English exposure labels from the catalogue column 变量 (cut at 80 characters in the source).
 fe <- rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','变量'))
 setnames(fe, c('id','en'))
