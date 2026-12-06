@@ -46,3 +46,4 @@ table.cohort-summary th:first-child,table.cohort-summary td:first-child,table.co
 .stat-card.by .stat-value{color:#2F7EB5}
 .stat-card.bonf .stat-value{color:#E0533D}
 .shiny-plot-output[style*="height:auto"]{min-height:360px}
+.well .btn{white-space:normal;max-width:100%;text-align:left}
