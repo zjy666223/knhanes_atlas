@@ -62,3 +62,20 @@ science_en <- c('社会'='Social', '生活方式'='Lifestyle', '生态系统'='E
   '内部化学环境'='Internal chemical environment', '生物响应'='Biological exposure and response')
 to_science <- function(x) { y <- unname(science_en[x]); stopifnot(!anyNA(y)); y }
 to_en <- function(x) { y <- unname(category_en[x]); stopifnot(!anyNA(y)); y }
+# Groups (二级分组) of the CHARLS and ELSA regression screening workbooks.
+group_en <- c(
+  '环境污染、气候与灾害'='Pollution, climate & disasters', '居住与建成环境'='Housing & built environment',
+  '社区设施与可及性'='Community facilities & access', '主动吸烟'='Smoking', '其他健康行为'='Other behaviors',
+  '身体活动与睡眠'='Activity & sleep', '预防保健、就医与治疗'='Preventive care, health care use & treatment',
+  '饮酒'='Alcohol', '饮食与营养'='Diet & nutrition', '代际支持与照护'='Intergenerational support & care',
+  '医疗可及性'='Healthcare access', '家庭结构与关系'='Family structure & relationships',
+  '教育与早年经历'='Education & early life', '社会关系与压力'='Social relationships & stress',
+  '社会参与'='Social participation', '社会经济资源与保障'='Socioeconomic resources & social security',
+  '社区社会经济环境'='Community socioeconomic context', '职业与就业'='Work & employment',
+  '代谢与营养'='Metabolism & nutrition', '生化代谢指标'='Blood biochemistry', '血液与炎症'='Blood & inflammation',
+  '血液与炎症指标'='Blood & inflammation', '人体测量'='Anthropometry', '人体测量与血压'='Anthropometry & blood pressure',
+  '代谢生理状态'='Metabolic physiology', '伤害与跌倒'='Injury & falls', '呼吸功能'='Lung function',
+  '工作能力'='Work capacity', '循环生理状态'='Circulatory physiology', '心肺与循环'='Cardiorespiratory & circulation',
+  '疾病负担'='Disease burden', '综合健康指标'='Composite health indices', '认知与心理'='Cognition & mental health',
+  '认知与情绪'='Cognition & mood', '身体功能'='Physical function', '身体功能与日常活动'='Physical function & daily activities')
+to_group <- function(x) { y <- unname(group_en[x]); stopifnot(!anyNA(y)); y }

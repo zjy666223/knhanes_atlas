@@ -21,8 +21,12 @@ load_map <- function(...) {
   stopifnot(all(lengths(p) == 2))
   setNames(vapply(p, `[`, '', 2), vapply(p, `[`, '', 1))
 }
-# Group tables aligning CHARLS and ELSA with the KNHANES Science scheme (written by scripts/regroup.py).
-groups_tsv <- function(f) fread(file.path(root, 'scripts/labels', f), encoding='UTF-8', sep='\t')
+# Regression screening workbook: variables kept for the atlas, with their Science domain and group.
+screen_vars <- function(path) {
+  x <- as.data.table(read_excel(path, '01_回归变量', col_types='text'))[回归范围 == '原 M1 有结果']
+  stopifnot(!anyDuplicated(x$变量名))
+  x
+}
 has_cjk <- function(x) grepl('[　-〿㐀-鿿＀-￯]', x, perl=TRUE)
 # CHARLS category labels were stored as GBK bytes read as Latin-1.
 demojibake <- function(x) {
@@ -171,11 +175,15 @@ infos$knhanes <- finish('knhanes', assoc, evars, pvars, edges=edges, nodes=nodes
   id='knhanes', name='KNHANES', design='Cross-sectional', period='2007–2024',
   model='Survey-weighted linear regression adjusted for age, age², sex, household income, education and survey year',
   comparison_x='Base model (no covariates)', comparison_y='Main model',
-  sig_note='Coefficient significance uses the 81,536-test coefficient family; pair significance uses the 59,217-test pair family.'))
+  sig_note=sprintf('Coefficient significance uses the %s-test coefficient family; pair significance uses the %s-test pair family.',
+    format(sum(!is.na(coef$p_BY)), big.mark=','), format(sum(!is.na(pairs$p_BY)), big.mark=','))))
 
 ## CHARLS ------------------------------------------------------------------
 cq <- rd(P('CHARLS纵向图谱/04_多重检验校正/02_中间文件/02_校正结果.csv.gz'), select=c('pair_id','model','exposure_id',
   'phenotype_id','status','n','by_q','bonferroni_p'))[model == 1 & status == 'ok']
+cs <- screen_vars(P('CHARLS纵向图谱/02_回归筛选.xlsx'))
+cq <- cq[exposure_id %in% cs[角色 == '暴露', 变量名] & phenotype_id %in% cs[角色 == '表型', 变量名]]
+stopifnot(nrow(cq) == sum(as.integer(cs[角色 == '暴露', `范围内 M1 配对数`])))
 cc <- rd(P('CHARLS纵向图谱/03_正式回归/02_中间文件/04_系数结果.csv.gz'), select=c('pair_id','model','term','level',
   'contrast_label','reference_label','beta','ci_low','ci_high','p'), colClasses=list(character=c('level','contrast_label','reference_label')))
 c2 <- cc[model == 2, .(pair_id, term, level, estimate_alt=beta)]
@@ -199,26 +207,11 @@ lab <- rd(P('CHARLS纵向图谱/04_多重检验校正/02_中间文件/03_主模�
   select=c('exposure_id','exposure_label','exposure_domain','phenotype_id','phenotype_label','phenotype_domain'))
 evars <- unique(lab[, .(evarname=exposure_id, evardesc=exposure_label, ecategory=exposure_domain)], by='evarname')
 pvars <- unique(lab[, .(pvarname=phenotype_id, pvardesc=phenotype_label, pcategory=phenotype_domain)], by='pvarname')
-evars[, ecategory := to_en(ecategory)]; pvars[, pcategory := to_en(pcategory)]
-# Exposure groups follow the Science exposome classification of the frozen CHARLS catalogue
-# (domain and subdomain), with the final science review overrides applied.
-cl <- P('CHARLS纵向图谱/01_数据清洗/02_中间文件')
-sci <- as.data.table(jsonlite::fromJSON(file.path(cl, '06_构念目录.json'))[, c('id','science_top_category','science_subdomain')])
-fix <- as.data.table(jsonlite::fromJSON(file.path(cl, '08_科学终核.json'))$changed_science_only)
-sci[fix, on='id', `:=`(science_top_category=i.new_top, science_subdomain=i.new_subdomain)]
-evars <- evars[evarname %in% assoc$evarname]
-stopifnot(!anyDuplicated(sci$id), all(evars$evarname %in% sci$id))
-# Subdomains are merged into KNHANES-style groups; working hours move from Lifestyle to Social.
-cg <- groups_tsv('charls_exposure_groups.tsv')
-sci <- merge(sci[id %in% evars$evarname], cg, by.x='science_subdomain', by.y='subdomain', all.x=TRUE)
-stopifnot(!anyNA(sci$group))
-evars[sci, on=.(evarname=id), `:=`(ecategory=i.group, esuper=to_science(i.science))]
-stopifnot(!anyNA(evars$ecategory), !anyNA(evars$esuper))
-# Phenotypes: Science domain (internal chemical environment or biological response) and organ-system group.
-pvars <- pvars[pvarname %in% assoc$pvarname]
-pg <- groups_tsv('charls_phenotype_groups.tsv')
-stopifnot(setequal(pg$id, pvars$pvarname))
-pvars[pg, on=.(pvarname=id), `:=`(pcategory=i.group, psuper=to_science(i.science))]
+# Science domain and group of each variable from the screening workbook.
+evars <- evars[evarname %in% assoc$evarname]; pvars <- pvars[pvarname %in% assoc$pvarname]
+evars[cs, on=.(evarname=变量名), `:=`(ecategory=to_group(i.二级分组), esuper=to_science(i.一级分类))]
+pvars[cs, on=.(pvarname=变量名), `:=`(pcategory=to_group(i.二级分组), psuper=to_science(i.一级分类))]
+stopifnot(!anyNA(evars$esuper), !anyNA(pvars$psuper))
 evars[, evardesc := translate(evardesc, load_map('charls_exposures.tsv'), 'CHARLS exposures')]
 pvars[, pvardesc := translate(pvardesc, load_map('charls_phenotypes.tsv'), 'CHARLS phenotypes')]
 stopifnot(all(assoc$evarname %in% evars$evarname), all(assoc$pvarname %in% pvars$pvarname))
@@ -251,6 +244,7 @@ ec[, comparison := fcase(term %in% c('sin','cos'), paste0('Circular term (', ter
   nzchar(reference_label), paste0(contrast_label, ' vs ', reference_label), default=contrast_label)]
 er2 <- rd(P('ELISA纵向/05_单暴露及多暴露联合解释方差/02_中间文件/02_单暴露结果.csv.gz'),
   select=c('pair_id','exposure_id','phenotype_id','delta_r2'))
+er2 <- er2[pair_id %in% eq$pair_id]
 stopifnot(nrow(er2) == nrow(eq), !anyDuplicated(er2$pair_id))
 ec <- merge(ec, er2[, .(pair_id, evarname=exposure_id, pvarname=phenotype_id, r2=delta_r2)], by=c('pair_id','evarname','pvarname'), all.x=TRUE)
 stopifnot(!anyNA(ec$r2))
@@ -259,29 +253,13 @@ assoc <- ec[, .(pair_id, evarname, pvarname, comparison, estimate=beta, ci_low, 
 el <- P('ELISA纵向/04_多重检验校正/02_中间文件/10_汇总表')
 evars <- rd(file.path(el, '暴露汇总.csv.gz'), select=c('variable_id','label','domain'))[, .(evarname=variable_id, evardesc=label, ecategory=domain)]
 pvars <- rd(file.path(el, '表型汇总.csv.gz'), select=c('variable_id','label','domain'))[, .(pvarname=variable_id, pvardesc=label, pcategory=domain)]
-# Finer subdomains from the frozen ELSA variable catalogue.
+es <- screen_vars(P('ELISA纵向/01_回归筛选.xlsx'))
+stopifnot(setequal(assoc$evarname, es[角色 == '暴露', 变量名]), setequal(assoc$pvarname, es[角色 == '表型', 变量名]))
+evars <- evars[evarname %in% assoc$evarname]; pvars <- pvars[pvarname %in% assoc$pvarname]
+evars[es, on=.(evarname=变量名), `:=`(ecategory=to_group(i.二级分组), esuper=to_science(i.一级分类))]
+pvars[es, on=.(pvarname=变量名), `:=`(pcategory=to_group(i.二级分组), psuper=to_science(i.一级分类))]
+stopifnot(!anyNA(evars$esuper), !anyNA(pvars$psuper))
 cl <- P('ELISA纵向/01_数据清洗/02_中间文件/09_汇总表')
-sub <- rbind(rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','子域')), rd(file.path(cl, '最终表型.csv.gz'), select=c('id','子域')))
-setnames(sub, c('id','sub'))
-evars[sub, on=.(evarname=id), ecategory := fifelse(nzchar(i.sub), i.sub, ecategory)]
-pvars[sub, on=.(pvarname=id), pcategory := fifelse(nzchar(i.sub), i.sub, pcategory)]
-evars[, ecategory := to_en(ecategory)]; pvars[, pcategory := to_en(pcategory)]
-# Science exposome domain of each exposure from the same catalogue.
-sd <- rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','Science分类'))
-setnames(sd, c('id','science'))
-evars <- evars[evarname %in% assoc$evarname]
-stopifnot(all(evars$evarname %in% sd$id))
-# Subdomains are merged into KNHANES-style groups. Medications, housing facilities, area context and
-# preventive screening take the KNHANES Science domains (Lifestyle, Ecosystems, Ecosystems, Lifestyle).
-sg <- merge(rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','子域')), groups_tsv('elsa_exposure_groups.tsv'),
-  by.x='子域', by.y='subdomain', all.x=TRUE)[id %in% evars$evarname]
-stopifnot(!anyNA(sg$group))
-evars[sg, on=.(evarname=id), `:=`(ecategory=i.group, esuper=to_science(i.science))]
-stopifnot(!anyNA(evars$esuper), !anyNA(evars$ecategory))
-pvars <- pvars[pvarname %in% assoc$pvarname]
-pg <- groups_tsv('elsa_phenotype_groups.tsv')
-stopifnot(setequal(pg$id, pvars$pvarname))
-pvars[pg, on=.(pvarname=id), `:=`(pcategory=i.group, psuper=to_science(i.science))]
 # English exposure labels from the catalogue column 变量 (cut at 80 characters in the source).
 fe <- rd(file.path(cl, '最终暴露.csv.gz'), select=c('id','变量'))
 setnames(fe, c('id','en'))

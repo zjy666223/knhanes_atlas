@@ -4,9 +4,10 @@ root <- normalizePath(file.path(dirname(sub('^--file=', '', grep('^--file=', com
 cohorts <- jsonlite::fromJSON(file.path(root, 'src/data/cohorts.json'))
 groups <- function(id, label, group, super=NULL) {
   d <- data.frame(id=id, label=label, group=group, super=if (is.null(super)) '' else super)
-  d <- d[order(d$group, d$label), ]
-  stopifnot(all(tapply(d$super, d$group, function(x) length(unique(x))) == 1))
-  lapply(split(d, factor(d$group, levels=unique(d$group))), function(g)
+  # A group name can sit in two Science domains (ELSA blood & inflammation); each domain gets its own entry.
+  d <- d[order(d$group, d$super, d$label), ]
+  key <- paste(d$super, d$group)
+  lapply(split(d, factor(key, levels=unique(key))), function(g)
     list(name=g$group[1], super=g$super[1], vars=unname(Map(c, g$id, g$label))))
 }
 out <- lapply(seq_len(nrow(cohorts)), function(i) {

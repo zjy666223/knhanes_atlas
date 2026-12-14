@@ -7,16 +7,16 @@
     "model": "Survey-weighted linear regression adjusted for age, age², sex, household income, education and survey year",
     "comparison_x": "Base model (no covariates)",
     "comparison_y": "Main model",
-    "sig_note": "Coefficient significance uses the 81,536-test coefficient family; pair significance uses the 59,217-test pair family.",
-    "pairs": 59060,
-    "coefficients": 81528,
-    "exposures": 591,
+    "sig_note": "Coefficient significance uses the 63,159-test coefficient family; pair significance uses the 48,202-test pair family.",
+    "pairs": 48202,
+    "coefficients": 63159,
+    "exposures": 509,
     "phenotypes": 177,
-    "pair_BY": 10501,
-    "pair_bonferroni": 5199,
+    "pair_BY": 9688,
+    "pair_bonferroni": 4942,
     "has_r2": true,
     "has_globe": true,
-    "version": "7aa7684155c3b514"
+    "version": "e4b4f1e85cbe7002"
   },
   {
     "id": "charls",
@@ -27,15 +27,15 @@
     "comparison_x": "Full adjustment without baseline phenotype",
     "comparison_y": "Main model (with baseline phenotype)",
     "sig_note": "Significance uses the overall exposure test of each pair (BY and Bonferroni within the main-model family).",
-    "pairs": 85872,
-    "coefficients": 108406,
-    "exposures": 2422,
-    "phenotypes": 70,
-    "pair_BY": 814,
-    "pair_bonferroni": 318,
+    "pairs": 14000,
+    "coefficients": 19215,
+    "exposures": 315,
+    "phenotypes": 69,
+    "pair_BY": 271,
+    "pair_bonferroni": 120,
     "has_r2": true,
     "has_globe": false,
-    "version": "415aa2a112d08852"
+    "version": "19ed64139627276c"
   },
   {
     "id": "elsa",
@@ -46,14 +46,14 @@
     "comparison_x": "Full adjustment without baseline phenotype",
     "comparison_y": "Main model (with baseline phenotype)",
     "sig_note": "Significance uses the overall exposure test of each pair (BY and Bonferroni within the main-model family).",
-    "pairs": 229124,
-    "coefficients": 308644,
-    "exposures": 4148,
-    "phenotypes": 95,
-    "pair_BY": 7824,
-    "pair_bonferroni": 3270,
+    "pairs": 46825,
+    "coefficients": 65253,
+    "exposures": 975,
+    "phenotypes": 82,
+    "pair_BY": 1767,
+    "pair_bonferroni": 901,
     "has_r2": true,
     "has_globe": false,
-    "version": "e946d3f0ccbe2a37"
+    "version": "abe938b59661885b"
   }
 ]
