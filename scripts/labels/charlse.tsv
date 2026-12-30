@@ -1,0 +1,325 @@
+evarname	evardesc
+e_moderate_duration	Daily moderate activity duration
+e_vigorous_duration	Daily vigorous activity duration
+e_walking_duration	Daily walking or light activity duration
+e_moderate_days	Days per week of moderate activity
+e_vigorous_days	Days per week of vigorous activity
+e_walking_days	Days per week of walking or light activity
+e_moderate_purpose	Main purpose of moderate activity
+e_vigorous_purpose	Main purpose of vigorous activity
+e_walking_purpose	Main purpose of walking or light activity
+e_nap_minutes	Nap duration
+e_sleep_hours	Night sleep duration
+e_health_continuous_coalesce_c351a2ec3	Age at starting drinking
+e_beer_frequency	Beer drinking frequency
+e_alcohol_frequency	Drinking frequency in the past year
+e_health_binary_coalesce_4c531c1a5	Drinks in the morning
+e_health_categorical_coalesce_2b5d0c7e5	Past drinking history (2011–2015)
+e_health_ordinal_coalesce_8ea65e732	Past drinking history and frequency (2018)
+e_spirits_frequency	Spirits drinking frequency
+e_wine_frequency	Wine or rice wine drinking frequency
+s_community_65393fbd6	Chess and card room in community
+s_community_d8f29ed33	Distance from community to bank
+s_community_2d4067c0a	Distance from community to convenience store
+s_community_7a50e920a	Distance from community to farmers' market
+s_community_294a5f2e5	Distance from community to reading room
+s_community_52e65ebde	Distance from community to supermarket
+s_community_11a3f541a	Distance from community to usual train station
+s_community_f6caa359a	Distance from village or community office to usual bus stop
+s_community_6a68e5702	Motorable road in community
+s_community_9a8a380b2	Number of bus lines reaching community
+s_community_9f41aaa72	Outdoor fitness equipment in community
+s_community_ff2a5c50a	Senior activity centre in community
+s_community_84b17be63	Change in ease of borrowing in community (vs three years ago)
+s_community_9b646ca34	Community implements minimum living allowance
+s_community_19ed52d1e	Community pays allowance to people aged 65+
+s_community_9735489df	Community provides unemployment benefit
+s_community_5133d3598	New rural social pension implemented in village
+s_community_95197ebe9	Per-capita net or disposable income of village or community
+s_community_835c24a93	Share of community adults who are illiterate or semi-literate
+s_community_0d02da6d9	Share of community adults with bachelor's degree
+s_community_0b8c5d455	Share of community adults with junior high school education
+s_community_26a5ea9ae	Share of community adults with master's degree or higher
+s_community_f599a07b4	Share of community adults with primary school education
+s_community_59ce763dd	Share of community adults with senior high school education
+s_community_c7cb7b64f	Share of community households hiring elder care
+s_community_9084abb3b	Share of community households in commercial housing
+e_meals_per_day	Daily meal frequency
+s_demo_d3bf11a63	Age at completing education
+s_demo_9d68f1974	Age at starting primary or private school
+s_demo_a9e8651e2	Attended vocational training (reported items)
+s_demo_3fc039261	Change in hukou type or location
+e_family_children_max_education	Children's highest education level
+s_demo_8f8e304ca	Ever lived outside own county or city for 6+ months
+s_demo_42146cd79	Ever sent down to the countryside as an educated youth
+s_demo_7d4f4f9aa	First hukou same as current hukou
+s_education	Highest education
+e_family_parents_max_education	Parents' highest education level
+s_demo_5f8fd6c39	Spouse's highest education
+s_demo_a4c9f03d0	Type of first hukou
+s_demo_71f70431d	Urban or rural residence before age 16
+s_demo_0233e3ce2	Years of adult education
+e_family_children_coresident_any	Any child co-resident or living adjacent
+e_family_parents_coresident_any	Any parent co-resident or living adjacent
+e_family_siblings_dead	Couple's deceased siblings
+e_family_couple_biological_alive	Couple's living biological non-co-resident children
+e_family_siblings_alive	Couple's living siblings
+e_family_children_deceased	Deceased children
+e_family_children_distance_km	Distance to nearest child (km)
+e_family_parents_distance_km	Distance to nearest parent (km)
+e_family_grandchildren	Grandchildren
+e_family_child_contact_frequency	Highest frequency of remote contact with children
+e_family_child_meet_frequency	Highest frequency of seeing children
+e_family_parent_meet_frequency	Highest frequency of seeing parents
+e_family_household_list_members	Household roster size
+e_family_roster_away	Household roster: any member away over one month
+e_family_roster_away_months	Household roster: longest months away
+e_family_roster_children	Household roster: number of children
+e_family_household_children	Household roster: number of minors
+e_family_household_old	Household roster: number of older adults
+e_family_child_coresidence_months	Longest months living with children
+s_marital_status	Marital status
+e_family_minor_grandchildren	Minor grandchildren
+e_family_children_alive	Number of living children
+s_demo_21828a81d	Number of marriages
+e_family_children_nearest_residence	Proximity of nearest child
+e_family_children_recent_bereavement	Years since most recent child death
+e_family_parents_recent_bereavement	Years since most recent parent death
+e_family_siblings_recent_bereavement	Years since most recent sibling death
+s_community_5bdeb1a86	Community health service centre in community
+s_community_e99d6fd3b	Distance from community to community health centre
+s_community_da658f571	Distance from community to nursing home
+s_community_25f24a6de	Distance from community to specialist hospital
+s_community_c6fe72b67	Distance from community to traditional Chinese medicine hospital
+s_community_60312cfd7	Distance from village or community office to general hospital
+s_community_a6df5dc25	Distance from village or community office to pharmacy
+s_community_1533e713e	Elderly health service centre in community
+s_community_2f390d318	Nursing home in community
+s_community_5029aeb4a	One-way travel cost to community health centre
+s_community_988b82c89	One-way travel cost to general hospital
+s_community_e5cc8f7b4	One-way travel cost to pharmacy
+s_community_23c6de447	One-way travel cost to specialist hospital
+s_community_000339126	One-way travel cost to township health centre
+s_community_73084697f	One-way travel cost to traditional Chinese medicine hospital
+s_community_10d2d6f96	One-way travel cost to village clinic
+s_community_8761c02eb	Organization helping older or disabled people in community
+e_health_binary_coalesce_ae7574a54	Signed up with a family doctor
+s_community_fc03ff14c	Township health centre in community
+s_community_6c5025fc9	Usual transport to general hospital
+s_community_45ba8abcc	Usual transport to township health centre
+s_community_8e25c2d75	Usual transport to village clinic
+s_housing_charact_16e28373d	Barrier-free access in home
+s_community_19bf3d13a	Central heating in community in winter
+s_community_42f9857d5	Daily hours of electricity supply in community
+s_house_cleanliness	Dwelling cleanliness
+s_housing_area	Dwelling floor area
+s_air_cleaner	Dwelling has air purifier
+s_housing_central_heating	Dwelling has central heating
+s_housing_electricity	Dwelling has electricity
+s_housing_heating	Dwelling has heating
+s_housing_elevator	Dwelling has lift
+s_housing_gas	Dwelling has piped gas
+s_housing_water	Dwelling has tap water
+s_building_structure	Dwelling structure
+s_housing_charact_c4c5888a8	Entrance steps, grouped (2011)
+s_housing_charact_f9790c8fe	Entrance steps, grouped (2013)
+s_housing_charact_e37410bea	Entrance steps, grouped (2015)
+s_housing_82ffb2193	Entrance steps, grouped (2018)
+s_floor_condition	Floor condition of dwelling
+s_housing_46075366c	Floor of home (2018)
+s_household_d84bf479a	Floor of home (2020)
+s_housing_flush	Flush toilet
+s_housing_charact_febb67246	Home also used for business (2011)
+s_housing_charact_ec479b461	Home also used for business (2013)
+s_housing_charact_e216e84a2	Home also used for business (2015)
+s_housing_11d9e9e01	Home also used for business (2018)
+s_household_4c159c892	Household raised livestock in the past year
+s_community_f71858b25	Household waste disposal in community
+s_housing_shower	Indoor hot shower
+s_multistorey	Lives in a multi-storey building
+s_rural_residence	Lives in a rural area
+s_community_5b96b0bc9	Main road type in community
+s_community_18b3502de	Main terrain of village or community
+s_community_ba358c114	Main toilet type in community
+s_housing_bedrooms	Number of bedrooms
+s_household_84f41d800	Number of entrance steps (2020)
+s_housing_toilets	Number of toilets
+s_community_ddae1cd35	Public toilet in community
+s_housing_1ffd2f2bf	Seated toilet in home (2018)
+s_household_d13b700a3	Seated toilet in home (2020)
+s_community_579a8ab6c	Sewer system in community
+s_household_4b489808a	Tap water treated at a waterworks
+e_family_recv_child_cash	Annual cash transfers from children
+e_family_recv_grandchild_cash	Annual cash transfers from grandchildren
+e_family_recv_parent_cash	Annual cash transfers from parents
+e_family_recv_parent_inlaw_cash	Annual cash transfers from spouse's parents
+e_family_give_child_cash	Annual cash transfers to children
+e_family_give_grandchild_cash	Annual cash transfers to grandchildren
+e_family_give_parent_cash	Annual cash transfers to parents
+e_family_give_parent_inlaw_cash	Annual cash transfers to spouse's parents
+e_family_recv_child_inkind	Annual in-kind transfers from children
+e_family_recv_grandchild_inkind	Annual in-kind transfers from grandchildren
+e_family_recv_parent_inkind	Annual in-kind transfers from parents
+e_family_recv_parent_inlaw_inkind	Annual in-kind transfers from spouse's parents
+e_family_give_child_inkind	Annual in-kind transfers to children
+e_family_give_grandchild_inkind	Annual in-kind transfers to grandchildren
+e_family_give_parent_inkind	Annual in-kind transfers to parents
+e_family_give_parent_inlaw_inkind	Annual in-kind transfers to spouse's parents
+e_future_care_available	Care available in future
+e_family_grandchild_care_hours	Couple's reported annual hours caring for grandchildren
+e_family_parent_care_hours	Couple's reported annual hours caring for parents
+e_family_largegift_child_given	Ever gave large gifts to children
+e_family_largegift_child_received	Ever received large gifts from children
+e_social_care_others	Frequency of unpaid care for sick adults
+e_family_give_child	Gives support to children
+e_family_give_friend	Gives support to friends
+e_family_give_grandchild	Gives support to grandchildren
+e_family_give_relative	Gives support to other relatives
+e_family_give_parent	Gives support to parents
+e_family_give_parent_inlaw	Gives support to parents-in-law
+e_family_grandchildcare	Household provides grandchild care
+e_family_parentcare	Household provides parent care
+e_family_recv_child	Receives support from children
+e_family_recv_friend	Receives support from friends
+e_family_recv_grandchild	Receives support from grandchildren
+e_family_recv_relative	Receives support from other relatives
+e_family_recv_parent	Receives support from parents
+e_family_recv_parent_inlaw	Receives support from parents-in-law
+e_internet_desktop	Internet via desktop computer
+e_internet_laptop	Internet via laptop
+e_internet_mobile	Internet via mobile phone
+e_internet_tablet	Internet via tablet
+e_health_option_1_138bdb53a	Online chatting (2020)
+e_health_option_1_7351ae444	Online chatting (earlier waves)
+e_health_option_4_f839a308d	Online games (2020)
+e_health_option_4_2481d8c4a	Online games (earlier waves)
+e_health_option_3_126f6f3e4	Online videos (2020)
+e_health_option_3_c9edebd09	Online videos (earlier waves)
+e_health_option_2_5aa985b89	Reading news online (2020)
+e_health_option_2_13d085d4d	Reading news online (earlier waves)
+e_wechat	Uses WeChat
+e_wechat_moments	Uses WeChat Moments
+e_internet_use	Uses the internet
+s_community_309dd70d7	Community drought in the past five years
+s_community_bc56523f1	Community earthquake in the past five years
+s_community_24d3677a5	Community flood in the past five years
+s_community_f86dd4471	Community maximum temperature in 2010
+s_community_2c0743a77	Community minimum temperature in 2010
+s_community_695d3ae24	Community number of droughts in the past five years
+s_community_4fe386ef3	Community number of floods in the past five years
+s_community_075c5f854	Community snow or ice disaster in the past five years
+s_cooking_fuel	Main cooking fuel
+s_heating_fuel	Main heating fuel
+s_community_b0e0ffddb	Major natural disaster in community in past five years
+s_house_temperature	Perceived indoor temperature comfort
+s_community_e4526e888	Snow days in community
+e_menu_e861c7ab63d7	Community elderly services: health management
+e_menu_c070d74aa97b	Community elderly services: regular health check-ups
+e_health_categorical_coalesce_17fa03eac	Most recent routine health check-up
+e_health_binary_coalesce_3f53155d4	Visited a dentist in the past year
+e_cigarettes_day	Current cigarettes per day
+e_smoking_status	Smoking status
+e_smoking_wakeup	Time to first cigarette after waking
+e_health_categorical_coalesce_03a0e9458	Tobacco type used by smokers
+e_health_option_1_429e458f8	Uses a pipe
+e_health_option_6_8b60acb87	Uses a water pipe
+e_health_option_3_93a68c2d6	Uses filtered cigarettes
+e_health_option_2_5227d830c	Uses hand-rolled cigarettes
+e_health_option_4_788bc246c	Uses unfiltered cigarettes
+e_menu_6624c048387c	Community elderly services: recreation
+s_community_67d41a9ef	Dance or exercise group in community
+e_social_community	Frequency of community organisation activities
+e_social_training	Frequency of education or training
+e_social_friends	Frequency of interacting with friends
+e_social_mahjong	Frequency of mahjong, chess or cards
+e_social_sport_social_club	Frequency of sports or social club
+e_social_help_others	Frequency of unpaid help to relatives, friends or neighbours
+e_social_volunteer	Frequency of volunteering or charity
+e_social_insurance_premium	Annual social health insurance premium
+e_health_insurance_any	Any health insurance
+s_individual_920a616a0	Cash held by couple
+s_individual_02532385a	Credit card debt
+s_household_7bbc1e48c	Current market value of home
+s_individual_b30968b29	Currently owed wages by employer
+s_pension_c34067bd7	Currently receiving old-age allowance
+s_housing_broadband	Dwelling has broadband
+s_work__7036b3c51	Employer provides accident insurance
+s_work__4c11ce35e	Employer provides supplementary commercial health insurance
+s_pension_5f04578fe	Enrolled in government-institution or employee basic pension
+s_pension_841e9cb4d	Enrolled in or receiving commercial pension insurance
+s_pension_a4904942d	Enrolled in or receiving employer supplementary pension
+s_pension_7042f704d	Enrolled in or receiving land-expropriation pension
+s_pension_22cd134b5	Ever bought life insurance
+s_individual_2f04e5ee8	Ever defrauded
+s_household_c5e50e476	Household engaged in crop farming or forestry in the past year
+s_household_1cd51a785	Household home-grown farm produce
+s_income_adequacy	Household income adequacy for expenses
+s_pension_6b6e08e75	Household land ever expropriated
+s_household_b80c6c431	Household member ran own or private business in the past year
+s_household_bce69e80d	Household owns property other than current home
+s_household_3f334ed99	Household receives minimum living allowance
+s_hukou	Hukou type
+s_household_3f0eade13	Mortgage used to buy, build or renovate home
+s_household_ef0acca37	Number of other properties owned by household
+s_individual_708c03610	Outstanding personal loans owed to individuals
+s_household_d7b832ac4	Ownership of current home
+s_household_663b08837	Pays rent for current home
+s_individual_0b68ea196	Personal deposits in financial institutions
+e_private_health_insurance	Private health insurance
+s_pension_income_any	Receives pension income
+s_household_8b9ae7072	Rent below market price
+s_wage_income_year	Reported personal annual wage income
+s_living_standard	Self-rated living standard
+s_individual_05b6aa2a3	Self-rated living standard relative to neighbours or villagers
+s_individual_b3ccd75d5	Share of own financial assets under own control
+e_social_health_insurance	Social health insurance
+e_social_insurance_scheme_2020	Social health insurance type (2020, six categories)
+s_social_pension_coverage	Social pension insurance
+e_health_binary_coalesce_f4ec99b17	Supplementary medical insurance coverage
+s_individual_a58071733	Targeted by fraud attempt in the past year
+s_individual_a45f7a360	Total outstanding loans
+s_household_d30988c55	Weekly household food spending (including home-grown food)
+s_household_6b5ac5486	Weekly household spending on eating out
+s_household_59ed08d75	Weekly household spending on purchased food
+s_household_ffc5fdf96	Weekly value of home-grown food consumed by household
+s_work__6793614ff	Current form of employment
+s_work__f82cbec75	Current type of employment contract
+s_work__4f632c4d8	Daily hours of own farm work
+s_work__c5d029d3b	Days per week of own farm work
+s_work__9577383e0	Employer type
+s_work__abfd23788	Employer type of first job
+s_work__ab7d445aa	Ever had a work interruption
+s_work__c1384f3e1	Ever worked in a state-owned or collective unit
+s_farm_work_10days	Farm work over 10 days in the year
+s_work__016ea3f13	Hired for farm work for at least 10 days (2018)
+s_work__8d7b3d4c7	Holds multiple non-farm jobs
+s_work__c3f2283ec	Industry of current employer
+s_work__a3a8d3545	Industry of most recent job
+s_work__1a01ed365	Industry of self-employment
+s_work__c2bb3f4b7	Labour contract duration
+s_work__f7f9d4ac0	Looked for work last month
+s_work__2795424ed	Main working method in own farm work
+s_work__bd4ddf8e6	Months of own farm work in the past year
+s_nonfarm_work_month	Non-farm work last month
+s_work__3fe5038f1	Own farm work for at least 10 days (2013)
+s_work__2252f32ba	Own farm work for at least 10 days (2015)
+s_work__d99f72df6	Reported professional title category
+s_retirement_processed	Retired or early-retired
+s_self_employed_days_week	Self-employment days per week
+s_self_employed_hours_day	Self-employment hours per day
+s_work__baf13c607	Supervises staff at work
+s_work__ff7287776	Type of retirement
+s_work__f34bc220b	Usual daily working hours in the past year
+s_work__25dd17a15	Usual working days per week in the past year
+s_work__e83d37350	Wage payment method
+s_work__ffa5045b5	Worked for other farm households for at least 10 days (2013)
+s_work__15c98d871	Written labour contract with current or dispatching employer
+s_toilet_distance	Distance to nearest toilet
+e_smoking_quit_age	Age at smoking cessation
+e_smoking_start_age	Age at starting regular smoking
+e_beer_last_bottles	Beer intake on last occasion
+e_health_continuous_coalesce_a36e0ed6a	Wine or rice wine per occasion (liang)
+e_spirits_last_liang	Spirits on last occasion (liang)
+s_community_35bfc8991	Distance to village clinic
+s_community_4354e3f46	Distance to township health centre
+s_community_62742af21	Distance to nearest industrial pollution source

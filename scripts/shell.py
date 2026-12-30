@@ -64,7 +64,7 @@ nav = '<a href="#about" aria-current="page">About</a>'
 nav += "".join(f'<a href="#atlas-loading" data-atlas-tab="{escape(tab)}">{escape(tab)}</a>' for tab in tabs)
 nav += '<a href="#downloads">Downloads</a>'
 cohorts = json.loads((ROOT / "src/data/cohorts.json").read_text())
-results = "".join(f'<li><a href="research/data/{c["id"]}_associations.csv.gz" download>{c["name"]} associations (CSV, gzip)</a></li>' for c in cohorts)
+results = "".join(f'<li><a href="research/data/{c["id"]}_associations.csv.gz?v={c["version"]}" download>{c["name"]} associations (CSV, gzip)</a></li>' for c in cohorts)
 catalog = json.loads((SITE / "research/publications.json").read_text())
 publication_version = sha256((SITE / "research/publications.json").read_bytes()).hexdigest()[:16]
 figure_links = ''

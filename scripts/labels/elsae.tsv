@@ -1,0 +1,986 @@
+evarname	evardesc
+e_ed2dbd62c5ef	(D) Physical activity summary
+e_f9cc71bbb015	(D) Physical activity summary
+e_device_overall_mean_tst_min	ASLEEP total night sleep time
+e_device_sleepoverallavg	BBAA 24-hour sleep/time in bed
+e_682a768c8581	Derived: Time respondent went to sleep yesterday - 24 hour clock
+e_32110d9d948b	Derived: Time respondent woke up yesterday - 24 hour clock
+e_device_cadence95thadjuststepsmin	Device-measured 95th percentile cadence
+e_device_stepsdayavgadjusted	Device-measured daily steps
+e_device_lightoverallavg	Device-measured light activity time
+e_device_moderatevigorousoverallavg	Device-measured moderate-to-vigorous activity time
+e_device_accoverallavg	Device-measured overall acceleration
+e_device_cadencepeak1adjuststepsmin	Device-measured peak 1-minute cadence
+e_device_cadencepeak30adjuststepsmin	Device-measured peak 30-minute cadence
+e_device_sedentaryoverallavg	Device-measured sedentary time
+e_nut_MET	Diet: Physical activity METs.min/day
+e_8cbdd87e0093	Exercise class used in last 3 months
+e_cc4e322e21f1	Exercise class used in last three months
+e_b4a0423867ee	Sleep: frequency doze off/nap in morning or afternoon
+e_e3f843aefd9c	Sleep: number of hours on average week night
+e_cd669a4792ee	r10ltactx_e:w10 R Freq light phys activ
+e_dda322acc6cf	r10mdactx_e:w10 R Freq moderate phys activ
+e_a50f2295b4bc	r10vgactx_e:w10 R Freq vigorous phys activ
+e_7f110dcc1499	r10walkex:w10 r walked or exercised yesterday
+e_71954e454fe1	r10walkexmn:w10 minutes r walked or exercised yesterday
+e_3c909713dfe2	r10wtchtv:w10 r watched tv yesterday
+e_9bd87a2f5e02	r10wtchtvmn:w10 minutes r watched tv yesterday
+e_nut_alco	Diet: Alcohol
+e_nut_alcohol_beercider	Diet: Beer, lager or cider
+e_nut_alcohol_wine_red	Diet: Red wine
+e_nut_alcohol_wine_rose	Diet: Rosé wine (include sparkling)
+e_nut_alcohol_wine_fort	Diet: Sherry, fortified wine or port
+e_nut_alcohol_spirits	Diet: Spirits e.g. vodka, whisky, gin, rum
+e_nut_alcoh_tot	Diet: Total alcoholic drinks intake glasses/day
+e_nut_alcohol_wine_white	Diet: White wine (include sparkling)
+e_nut_mean_wine	Diet: Wine portion/day
+e_bf71be45b55b	Glasses of wine the respondent had in the last 7 days
+e_ceb6d4c16d8a	Glasses of wine the respondent had in the last 7 days
+e_cb0290255f0f	How often had alcoholic drinks in last 12 months
+e_4b965c7bb989	How often respondent has had an alcoholic drink during the last 12 months
+e_06b6225d11c6	How often respondent has had an alcoholic drink during the last 12 months
+e_9f16f1c53618	How often the respondent has had an alcoholic drink during the last 12 months
+e_f37373f797f6	How often the respondent has had an alcoholic drink during the last 12 months
+e_1f1aa2d6874b	In the past 12 months have you taken an alcoholic drink ? {frequency}.
+e_6f585d04f591	Measures of spirits the respondent had in the last 7 days
+e_c72edf9984da	Measures of spirits the respondent had in the last 7 days
+e_8ed0840fad21	Number of glasses of spirits drunk on heaviest day
+e_cd89da2d6d30	Number of glasses of wine drunk on heaviest day
+e_783d235fe68f	Number of glasses of wine the respondent had last in the last 7 days
+e_7852039e52bb	Number of measures of spirit the respondent had last in the last 7 days
+e_fd10705cb72a	Number of pints of beer the respondent had last in the last 7 days
+e_15cecbdab768	Number of pints of normal beer drunk on heaviest day
+e_279d9e8cc751	Pints of beer lager or cider the respondent had in the last 7 days
+e_925073592adf	Pints of beer the respondent had in the last 7 days
+e_fd89f0bcf065	Whether respondent drunk normal beer on the heaviest day
+e_71a4ba4c5c6a	Whether respondent drunk spirits on the heaviest day
+e_ce31bd8bfb4e	Whether respondent drunk strong beer on the heaviest day
+e_87d307e49420	Whether respondent drunk wine on the heaviest day
+e_a787dd4e688d	r10drink:w10 R ever drinks any alcohol
+e_5e973df4f4aa	r10drinkd_e:w10 R # days/week drinks
+e_e13ecb858a04	Access to facilities: how respondent finds getting to Post Office
+e_d1b4a7e0733a	Access to facilities: how respondent finds getting to a bank/cash point
+e_66b2962ad003	Access to facilities: how respondent finds getting to local shops
+e_b65401c7f2ab	Access to facilities: how respondent finds getting to supermarket
+e_71003953b68b	Access to facilities: jow respondent finds getting to shopping centre
+e_876a832fd44e	How do you find getting to the Post office
+e_4d47d87c8bbf	How do you find getting to the Shopping Centre
+e_8ad161d84dfb	How do you find getting to the Supermarket
+e_603f89776507	How do you find getting to the bank or cash point
+e_571fae3e6acd	How do you find getting to your Local Shops
+e_11fe0e20b824	How easy is it for the respondent to get to: Bank or cash point
+e_f4290e97eb3d	How easy is it for the respondent to get to: Corner shop
+e_db3611cfa394	How easy is it for the respondent to get to: Medium or large supermarket
+e_d847947ef7bc	How easy is it for the respondent to get to: Post Office
+e_b98f030cc673	How easy is it for the respondent to get to: Shopping centre
+e_0d3c4222436c	Merged var - reason respondent does not use public transport: is too expensive
+e_4a84c0663573	Merged var - reason respondent does not use public transport: it is infrequent
+e_4c3386ce6e67	Merged var - reason respondent does not use public transport: it is unreliable
+e_87cd51950d38	Merged var - reason respondent does not use public transport: none is available
+e_92ce5a2d765c	Reasons for not using public transport: does not go where they want to (merged)
+e_bc4c02fa6158	Reasons for not using public transport: does not go where they want to (merged)
+e_f477644fa5ac	Reasons for not using public transport: it is infrequent (merged)
+e_17b04a9f1463	Reasons for not using public transport: it is too expensive (merged)
+e_049ee52c0f2c	Reasons for not using public transport: it is unreliable (merged)
+e_6e335441c98f	Reasons for not using public transport: none is available (merged)
+e_geo_qimd	Area deprivation quintile of residence
+e_baf18bbb362c	Feels part of this area
+e_9bd9658b2948	If you were in trouble there are lots of people in this area who would help you/…
+e_a778d65b6663	If you were in trouble, there are lots of people in this area who would help you…
+e_beb8034379d1	If you were in trouble, there are lots of people in this area who would help you…
+e_5bb89d4a3919	Most people in this area are friend
+e_e18935f4537e	Most people in this area are friendly
+e_f0d625582030	Most people in this area are friendly/Most people in this area are unfriendly
+e_d78e39591bb7	Most people in this area can be trusted
+e_40268abb012b	Most people in this area can be trusted
+e_4aa57fec5aa5	Most people in this area can be trusted/Most people in this area can~t be truste…
+e_7ca09e8b7093	People in this area will take advantage
+e_edee64ef16db	People in this area will take advantage of you
+e_70e3b6566c55	People in this area will take advantage of you/People in this area will always t…
+e_dbdeb74fb032	Respondent really feels part of this area
+e_3c74bf8dde2e	r1nsocosum:w1 r's neighborhood social cohesion summary mean score
+e_nut_calcium	Diet/supplement: Calcium supplement
+e_nut_folic_acid	Diet/supplement: Folic acid supplement
+e_nut_glucosamine	Diet/supplement: Glucosamine/chondroitin supplement
+e_nut_iron	Diet/supplement: Iron supplement
+e_nut_diet_low_calorie	Diet/supplement: Low calorie / weight controlled diet
+e_nut_magnesium	Diet/supplement: Magnesium supplement
+e_nut_cookoil_olive	Diet/supplement: Olive oil
+e_nut_diet_vegetarian	Diet/supplement: Vegetarian diet (no meat, no poultry and no fish)
+e_nut_vit_a	Diet/supplement: Vit_A supplement
+e_nut_vit_b12	Diet/supplement: Vit_B12 supplement
+e_nut_vit_b6	Diet/supplement: Vit_B6 supplement
+e_nut_vit_c	Diet/supplement: Vit_C supplement
+e_nut_vit_d	Diet/supplement: Vit_D supplement
+e_nut_vit_e	Diet/supplement: Vit_E supplement
+e_nut_vit_minl_multi	Diet/supplement: Vit_Minl_Multi supplement
+e_nut_vit_multi	Diet/supplement: Vit_Multi supplement
+e_nut_vit_multi_iron	Diet/supplement: Vit_Multi_Iron supplement
+e_nut_vitamins_ny	Diet/supplement: Vitamins_Ny supplement
+e_nut_zinc	Diet/supplement: Zinc supplement
+e_nut_alco_pct	Diet: Alcohol %energy
+e_nut_fruit_apple	Diet: Apple
+e_nut_veg_avocado	Diet: Avocado
+e_nut_meat_bacon	Diet: Bacon
+e_nut_fruit_banana	Diet: Banana
+e_nut_fish_battered	Diet: Battered fish
+e_nut_veg_bakedbeans	Diet: Beans (baked beans)
+e_nut_veg_broadbeans	Diet: Beans (broad beans)
+e_nut_veg_greenbeans	Diet: Beans (green, French, runner)
+e_nut_meat_beef	Diet: Beef (e.g. roast, steak, mince, curry, burger)
+e_nut_veg_beetroot	Diet: Beetroot
+e_nut_fruit_berry	Diet: Berries e.g. raspberries, strawberries, blueberries, blackcurrants
+e_nut_cheese_blue	Diet: Blue cheese (e.g. Stilton)
+e_nut_cereal_bran	Diet: Bran cereals (e.g. bran flakes, All Bran)
+e_nut_bread_roll	Diet: Bread roll, bap, burger bun, hotdog roll, bagel
+e_nut_fish_breaded	Diet: Breaded fish (e.g. fish fingers) or fish cakes
+e_nut_veg_broccoli	Diet: Broccoli
+e_nut_veg_butternut	Diet: Butternut squash
+e_nut_veg_cabbagekale	Diet: Cabbage, greens, kale
+e_nut_cake	Diet: Cake, muffin, flapjack, brownie, pecan pie
+e_nut_ca	Diet: Calcium
+e_nut_cof_capp	Diet: Cappuccino
+e_nut_carboh	Diet: Carbohydrate
+e_nut_carboh_pct	Diet: Carbohydrate %energy
+e_nut_drink_fizzy	Diet: Carbonated (fizzy) drinks
+e_nut_carequ	Diet: Carotene
+e_nut_veg_carrots	Diet: Carrots (fresh, frozen, raw, cooked)
+e_nut_soup_canned	Diet: Carton / pouch / canned soup
+e_nut_veg_cauli	Diet: Cauliflower
+e_nut_veg_celery	Diet: Celery
+e_nut_cerealbar	Diet: Cereal bars
+e_nut_cheesecake	Diet: Cheesecake
+e_nut_snack_cheesybis	Diet: Cheesy biscuits (e.g. Mini Cheddars, Tuc)
+e_nut_fruit_cherry	Diet: Cherries
+e_nut_poultry	Diet: Chicken or turkey (e.g. roast, drumsticks, curry)
+e_nut_poultry_friedbcrumb	Diet: Chicken or turkey in breadcrumbs or deep fried (e.g. nuggets, KFC)
+e_nut_choc_bar	Diet: Chocolate bars (e.g. Crunchie, Snickers)
+e_nut_biscuit_choc	Diet: Chocolate biscuits (e.g. choc chip cookies, chocolate digestive biscuits)
+e_nut_biscuit_choccov	Diet: Chocolate covered biscuits (e.g. Penguin)
+e_nut_choc_sweets	Diet: Chocolate sweets (e.g. Roses, Milk Tray)
+e_nut_chocyog_raisin	Diet: Chocolate/yogurt covered raisins
+e_nut_veg_saladmayo	Diet: Coleslaw or other salad vegetables in mayonnaise (e.g. waldorf salad)
+e_nut_cheese_cottage	Diet: Cottage cheese
+e_nut_veg_courgette	Diet: Courgette
+e_nut_grains_couscous	Diet: Couscous
+e_nut_bread_crisp	Diet: Crackers, crispbread, rice cakes, corn cakes (e.g. Ryvita)
+e_nut_snack_crisps	Diet: Crisps (e.g. Walkers, Sensations, Doritos, Hula Hoops).
+e_nut_croissant	Diet: Croissant
+e_nut_crumble	Diet: Crumble topping (e.g. fruit crumble, vegetable crumble)
+e_nut_veg_cucumber	Diet: Cucumber
+e_nut_dessert_milkpuds	Diet: Custard, rice pudding, semolina pudding, blancmange
+e_nut_smoothie_dairy	Diet: Dairy/yogurt based smoothie
+e_nut_danish_pastry	Diet: Danish pastry
+e_nut_double_crust	Diet: Double crust pie (e.g. slice of a large pie, a whole small pie or pasty)
+e_nut_doughnut	Diet: Doughnuts
+e_nut_soup_powder	Diet: Dried / powdered soup (e.g. Cup-a-Soup)
+e_nut_egg_swich	Diet: Egg in sandwiches (made with or without mayonnaise)
+e_nut_energy_kcal	Diet: Energy kcal/day
+e_nut_engfib	Diet: Englyst fibre
+e_nut_cof_espresso	Diet: Espresso
+e_nut_fat_pct	Diet: Fat %energy
+e_nut_cheese_feta	Diet: Feta
+e_nut_cof_filter	Diet: Filter/Americano/Cafetière
+e_nut_fish_tot	Diet: Fish intake portion/day
+e_nut_folt	Diet: Folate
+e_nut_foodwt	Diet: Food weight
+e_nut_sug_pct	Diet: Free sugar %energy
+e_nut_fruitcake	Diet: Fruit cake
+e_nut_drink_squash	Diet: Fruit drinks, J20, squash or cordial
+e_nut_fruit_tot	Diet: Fruit intake portion/day
+e_nut_smoothie_fruit	Diet: Fruit smoothie
+e_nut_fruit_veg_tot	Diet: Fruit&Veg intake portion/day
+e_nut_veg_garlic	Diet: Garlic
+e_nut_bread_garlic	Diet: Garlic bread
+e_nut_cheese_goat	Diet: Goat's cheese
+e_nut_fruit_grapefruit	Diet: Grapefruit
+e_nut_fruit_grapes	Diet: Grapes
+e_nut_tea_green	Diet: Green tea
+e_nut_meat_ham	Diet: Ham, Parma ham, salami, pastrami, cured meats
+e_nut_cheese_hard	Diet: Hard cheese (e.g. Cheddar, Parmesan)
+e_nut_tea_herbal	Diet: Herbal or fruit tea (infusion)
+e_nut_soup_homemade	Diet: Home-made soup
+e_nut_drink_hotchoc	Diet: Hot chocolate or other milk-based drinks (including Horlicks)
+e_nut_cof_sugar	Diet: How much sugar did you add to your coffee (per drink)?
+e_nut_tea_sugar	Diet: How much sugar did you add to your tea / infusion (per drink)?
+e_nut_cof_artf_swt	Diet: How much sweetener (e.g. Canderel) did you add (per drink)?
+e_nut_tea_artf_swt	Diet: How much sweetener (e.g. Canderel) did you add (per drink)?
+e_nut_icecream	Diet: Ice-cream (including individual ice-creams such as choc-ice, cornets)
+e_nut_cof_instant	Diet: Instant coffee
+e_nut_fe	Diet: Iron
+e_nut_meat_lamb	Diet: Lamb or mutton (e.g. roast, chops, stew, burger)
+e_nut_bread_large_bap	Diet: Large sandwich bap, stotty, pitta bread
+e_nut_cof_latte	Diet: Latte
+e_nut_veg_leek	Diet: Leeks
+e_nut_veg_lettuce	Diet: Lettuce
+e_nut_meat_liverpate	Diet: Liver or liver pâté
+e_nut_fish_lobcrab	Diet: Lobster or crab
+e_nut_drink_diethotchoc	Diet: Low calorie hot chocolate drinks
+e_nut_drink_lowcal	Diet: Low calorie or diet drinks (e.g. fizzy, squash)
+e_nut_cheese_hard_lof	Diet: Low fat hard cheese (e.g. Edam, reduced fat Cheddar)
+e_nut_cheese_spread_lof	Diet: Low fat spreadable cheese
+e_nut_sweets_diet	Diet: Low sugar / sugar free sweets (hard and soft)
+e_nut_mg	Diet: Magnesium
+e_nut_fruit_mango	Diet: Mango
+e_nut_meat_tot	Diet: Meat intake portion/day
+e_nut_fruit_melon	Diet: Melon
+e_nut_drink_milk	Diet: Milk (excluding milkshakes)
+e_nut_choc_milk	Diet: Milk chocolate
+e_nut_fruit_mixed	Diet: Mixed fruit
+e_nut_veg_sidesalad	Diet: Mixed side salad
+e_nut_veg_mixed	Diet: Mixed vegetables (e.g. frozen mixed veg)
+e_nut_cheese_mozzarella	Diet: Mozzarella
+e_nut_cereal_muesli	Diet: Muesli
+e_nut_veg_mushrooms	Diet: Mushrooms
+e_nut_bread_naan	Diet: Naan bread
+e_nut_nut_seed_tot	Diet: Nuts and seeds total portion/day
+e_nut_mean_nut_seed_healthy	Diet: Nuts and seeds unsalted no peanut portion/day
+e_nut_oatcakes	Diet: Oat cakes
+e_nut_fish_oily	Diet: Oily fish (e.g. salmon, tinned salmon, herring, mackerel, sardines, fresh tuna steak)…
+e_nut_snack_olives	Diet: Olives
+e_nut_egg_omelet	Diet: Omelettes or scrambled egg
+e_nut_veg_onion	Diet: Onion (red, white, pickled, shallots, spring)
+e_nut_fruit_orange	Diet: Orange
+e_nut_fruit_satsuma	Diet: Orange-like small fruits e.g. satsuma, clementine, mandarin
+e_nut_meat_other	Diet: Other (e.g. duck, goose, kidney)
+e_nut_veg_pulses	Diet: Other beans (kidney beans/chick peas/butter beans etc) or lentils
+e_nut_grains_other	Diet: Other cooked grains such as bulgur wheat, millet or pearl barley
+e_nut_fruit_dried	Diet: Other dried fruit e.g. raisins, apple rings, cranberries (not with breakfast cereal)…
+e_nut_drink_purejuice	Diet: Other pure fruit / vegetable juice
+e_nut_cereal_sweet	Diet: Other sweetened cereals (e.g. Ricicles, Honey Nut Cornflakes, Coco Pops)
+e_nut_vegalt_other	Diet: Other vegetarian alternative (e.g nut roast)
+e_nut_indian_snack	Diet: Pakora, onion bhaji, samosa
+e_nut_pancake_crepe	Diet: Pancake, crêpe
+e_nut_veg_parsnip	Diet: Parsnip
+e_nut_pasta_white	Diet: Pasta, white / noodles
+e_nut_pasta_brown	Diet: Pasta, wholemeal
+e_nut_fruit_peach	Diet: Peach, nectarine
+e_nut_snack_saltedpeanuts	Diet: Peanuts, roasted/salted
+e_nut_snack_unsaltedpeanuts	Diet: Peanuts, unsalted (monkey nuts)
+e_nut_fruit_pear	Diet: Pear
+e_nut_veg_peas	Diet: Peas (frozen, fresh, tinned)
+e_nut_veg_pepper_bell	Diet: Peppers (sweet)
+e_nut_fruit_pineapple	Diet: Pineapple
+e_nut_pizza	Diet: Pizza
+e_nut_cereal_plain	Diet: Plain cereals (e.g. Cornflakes, Rice Krispies, Special K)
+e_nut_choc_dark	Diet: Plain / dark chocolate
+e_nut_fruit_plum	Diet: Plum
+e_nut_polyfat_pct	Diet: Polyunsaturated Fat %energy
+e_nut_polyfod	Diet: Polyunsaturated fat
+e_nut_meat_pork	Diet: Pork (e.g roast, chops, sweet and sour)
+e_nut_cereal_porridge	Diet: Porridge, hot oat cereal (e.g. Ready Brek)
+e_nut_k	Diet: Potassium
+e_nut_potato_boil	Diet: Potatoes (baked, boiled)
+e_nut_potato_fried	Diet: Potatoes (fried, chips, wedges, roast)
+e_nut_potato_mashed	Diet: Potatoes (mashed)
+e_nut_fish_prawns	Diet: Prawns
+e_nut_prot	Diet: Protein
+e_nut_prot_pct	Diet: Protein %energy
+e_nut_fruit_prunes	Diet: Prunes
+e_nut_pulse_tot	Diet: Pulse intake portion/day
+e_nut_drink_grapefruit	Diet: Pure grapefruit juice
+e_nut_drink_orange	Diet: Pure orange juice
+e_nut_vegalt_quorn	Diet: Quorn
+e_nut_red_meat	Diet: Red and processed meat intake portion/day
+e_nut_ret	Diet: Retinol
+e_nut_rice_brown	Diet: Rice, brown
+e_nut_rice_white	Diet: Rice, white
+e_nut_tea_rooibos	Diet: Rooibos / Redbush tea (e.g. Tick Tock)
+e_nut_snack_saltednuts	Diet: Salted/roasted nuts (e.g. almonds, cashews, pistachios)
+e_nut_bread_baguette	Diet: Sandwich baguette, ciabatta, panini, or sub
+e_nut_satfat_pct	Diet: Saturated Fat %energy
+e_nut_satfod	Diet: Saturated fat
+e_nut_meat_sausage	Diet: Sausage
+e_nut_snack_savourybis	Diet: Savoury crispbread/corn cake snacks (e.g. Snack-a-Jack, flavoured Ryvita) snack size…
+e_nut_scone	Diet: Scone (plain, fruit, cheese), cobbler
+e_nut_egg_scotch	Diet: Scotch egg
+e_nut_pancake_blini	Diet: Scotch pancake, blini, American style pancake
+e_nut_snack_seeds	Diet: Seeds (e.g. sunflower, pumpkin, linseeds)
+e_nut_fish_shell	Diet: Shellfish (e.g. mussels, scallops)
+e_nut_single_crust	Diet: Single crust pie/flan (pastry base or pastry top, e.g. quiche)
+e_nut_bread_sliced	Diet: Sliced bread
+e_nut_cheese_soft	Diet: Soft cheese (e.g. Brie)
+e_nut_soft_drink_tot	Diet: Soft drink portion/day
+e_nut_dessert_soya	Diet: Soya ice cream, soya yogurt, other soya dessert
+e_nut_veg_spinach	Diet: Spinach
+e_nut_spongepuds	Diet: Sponge pudding
+e_nut_cheese_spread	Diet: Spreadable cheese (e.g. cream cheese)
+e_nut_veg_sprouts	Diet: Sprouts
+e_nut_tea_black	Diet: Standard tea (e.g. Tetley, PG Tips, Assam, Darjeeling)
+e_nut_star	Diet: Starch
+e_nut_starch_pct	Diet: Starch %energy
+e_nut_fruit_stewed	Diet: Stewed / cooked fruit e.g. apple, rhubarb, plums
+e_nut_biscuit_sweet	Diet: Sweet biscuits (e.g. digestive, shortbread, ginger nut)
+e_nut_veg_sweetpot	Diet: Sweet potatoes
+e_nut_veg_sweetcorn	Diet: Sweetcorn (tinned or frozen, or corn on the cob)
+e_nut_cereal_oatcrunch	Diet: Sweetened oat crunch type cereal (e.g. Jordans Country Crisp, chocolate nut clusters)…
+e_nut_sweets	Diet: Sweets (hard and soft, e.g. peppermints, toffees, fudge, fruit flavoured sweets)…
+e_nut_fish_tinnedtuna	Diet: Tinned tuna
+e_nut_veg_tomato_tinned	Diet: Tomatoes, cooked or tinned
+e_nut_veg_tomato_fresh	Diet: Tomatoes, fresh
+e_nut_dairy_tot	Diet: Total dairy intake portion/day
+e_nut_egg_tot	Diet: Total egg intake portion/day
+e_nut_fat	Diet: Total fat
+e_nut_grain_tot	Diet: Total grain intake portion/day
+e_nut_legume_tot	Diet: Total legume intake portion/day
+e_nut_totsug	Diet: Total sugars
+e_nut_veg_turnip	Diet: Turnip or swede
+e_nut_snack_unsaltednuts	Diet: Unsalted nuts (e.g. almonds, cashews, walnuts)
+e_nut_mean_veg_potato_tot	Diet: Vegetables and potatoes portion/day
+e_nut_veg_tot	Diet: Vegetables intake portion/day
+e_nut_vegalt_burger	Diet: Vegetarian sausage / burger
+e_nut_vitb12	Diet: Vitamin B12
+e_nut_vitb6	Diet: Vitamin B6
+e_nut_vitc	Diet: Vitamin C
+e_nut_vitd	Diet: Vitamin D
+e_nut_vite	Diet: Vitamin E
+e_nut_drink_water	Diet: Water (e.g. still, fizzy, tap)
+e_nut_veg_watercress	Diet: Watercress
+e_nut_choc_white	Diet: White chocolate
+e_nut_fish_white	Diet: White fish (e.g. cod, haddock, fish pie)
+e_nut_egg_whole	Diet: Whole eggs (e.g. fried, boiled, poached)
+e_nut_wholegrain_tot	Diet: Wholegrain intake portion/day
+e_nut_cereal_wwheat	Diet: Wholewheat cereals (e.g. Weetabix, Shredded Wheat, Shreddies)
+e_nut_yogurt	Diet: Yogurt (plain or flavoured)
+e_nut_drink_milkbased	Diet: Yogurt drinks, flavoured milk or milkshakes
+e_nut_yorkshirepud	Diet: Yorkshire pudding
+e_e6d03adf7f1a	Drug: whether take Vitamin D supplements
+e_efe326dda2d0	How often the respondent eats out of the house
+e_bd166f6b6dc4	(D) Age finished education (consolidated)
+e_e2c7cbbb834f	Activities during last month: attended a formal educational or training course
+e_559a0ab80a65	Age FIRST experienced parents arguing or fighting very often
+e_5e1eaaf46f12	Age father finished education
+e_6d0c6cb17f6e	Age mother finished education
+e_532cda654361	Father (figure) appeared to understand my problems and worries
+e_25aedd192195	Father (figure) let me do the things I liked doing
+e_6d1b08cc18dc	Father (figure) liked me to make my own decisions
+e_caa2c6a8aed6	Father (figure) made me feel I was not wanted
+e_fba2aa3650e9	Father (figure) seemed emotionally cold to me
+e_c5de26d6a197	Father (figure) tried to make me dependent on him
+e_1c4e2388e13d	Father (figure) was overprotective of me
+e_ea0112ca2585	Mother (figure) appeared to understand my problems and worries
+e_7decb447bb35	Mother (figure) let me do the things I liked doing
+e_69fc6c170388	Mother (figure) liked me to make my own decisions
+e_c1d47a0708f0	Mother (figure) made me feel I was not wanted
+e_b0079d31879b	Mother (figure) seemed emotionally cold to me
+e_6bb5165cb19d	Mother (figure) tried to make me dependent on her
+e_b49a3c4c6bb6	Mother (figure) was overprotective of me
+e_8d32b1e56a9f	Number of books in home when aged 10
+e_f9bd3d6e7347	Other residences: been fostered with another family
+e_596ab75ed514	Other residences: evacuated during world war 2
+e_72e5a1684bb9	Other residences: lived in a children's home
+e_2a15ae5a81ea	Qualification: Recognised Trade Apprenticeship completed (merged)
+e_8476a0a75b73	Rel of people lived with aged 10: adopted/step/foster/half brother(s)/sister(s)
+e_0ca1b71bc52e	Relationships of people lived with when aged 10: adopted/step/foster father
+e_10116c8a5a63	Relationships of people lived with when aged 10: adopted/step/foster mother
+e_09b72dcda129	Relationships of people lived with when aged 10: grandparent(s)
+e_1d09def9f989	Relationships of people lived with when aged 10: natural brother(s)/sister(s)
+e_1ff5dd76e7d6	Relationships of people lived with when aged 10: natural father
+e_2a123124e060	Relationships of people lived with when aged 10: natural mother
+e_b0d16562c9f8	Relationships of people lived with when aged 10: other non-relative(s)
+e_f9f2cedf8bd0	Relationships of people lived with when aged 10: other relative(s)
+e_098f578ac812	Taken part in formal education or training in the last 12 months?
+e_2b9c8cd8d4ab	Whether mentored aged 14-25 by someone outside immediate family about personal r…
+e_f08867bfa8f7	Whether mentored aged 14-25 by someone outside immediate family about personal r…
+e_a75cd4d11d0d	Whether obtained qualifications since last interview
+e_9f99525c30f7	Whether resided outside of the uk for 6 months or more
+e_36ca1eaba368	Whether when aged <16 either parents unemp for over 6mths when wanted to work
+e_884c4c4fd55a	Whether when aged <16 ever separated from mother for 6 months or more
+e_aa8f137fbab7	Whether when aged <16 parents argue or fight very often
+e_8bd78ee835a8	Whether when aged <16 parents drunk/took drugs/had mental health problems
+e_7f4c4a9171b8	Whether when aged <16 parents ever permanently separated or divorced
+e_89a6248833e3	Whether when aged <16 was physically abused by your parents
+e_0805a5f9a7c9	educational qualification - info merged from current and previous waves
+e_c1843e73b3fc	main carer's job in childhood - info from current and past waves
+e_2131f3ad02b9	who lived with in childhood - info from current & past waves
+e_dc223cac7907	(D) Total number of children inside the household
+e_500a112b94b4	(D) Total number of children outside the household
+e_4c3de0b52a98	Computed: whether respondent has a child in the household (from HH grid)
+e_7aed2295b8f9	Computed: whether respondent has a child outside the household (from HH grid)
+e_0e3ef2c4f709	Computed: whether respondent has a grandchild in the household (from HH grid)
+e_c2c413d3738d	Computed: whether the father of the respondent is in the household (from HH grid)…
+e_0f4f2ad36c86	Computed: whether the mother of the respondent is in the household (from HH grid)…
+e_f5271b853c0d	How close is the respondent's relationship with their spouse/partner
+e_2bda5e1eed70	How close the respondent~s relationship to their spouse/partner is
+e_5cb379dd35a6	How many children the respondent has a close relationship with
+e_664708a57a98	How many children the respondent thinks they have a close relationship with
+e_657431aae853	How many other relatives the resondent has a close relationship with
+e_3a451bd83fc9	How often the respondent meets up with other family members
+e_1c41d6e68fb1	How often the respondent meets up with other relatives
+e_1389aa93a9af	How often the respondent meets up with their children on average
+e_f34f50d4a70b	How often the respondent meets up with their friends
+e_6ef9a2725b36	How often the respondent sends or receives text messages from other family membe…
+e_a7bb1c3de8fb	How often the respondent sends or receives text messages to/from other relatives…
+e_f9fdcf9accb2	How often the respondent sends or receives text messages to/from their children
+e_8be576880130	How often the respondent sends or receives text messsages to/from their friends
+e_e10bbf592b89	How often the respondent speaks on phone with other relatives
+e_182ebedcf3e5	How often the respondent speaks on the phone to other family members
+e_1b58940f59b0	How often the respondent speaks on the phone to their children
+e_3ff28709cdd6	How often the respondent speaks with other relatives on the phone
+e_9ad565e0dc29	How often the respondent speaks with their friends on the phone
+e_892c7ecd6d51	How often the respondent writes to or emails other family members
+e_1e5b88cdb470	How often the respondent writes to or emails other relatives
+e_1822713cfae5	How often the respondent writes to or emails other relatives
+e_e6cfb5378bb2	How often the respondent writes to or emails their children
+e_d4ff5ec45a0d	How often the respondent writes to or emails their friends
+e_b96e2c148713	Time taken to get to where nearest child lives
+e_fb6babf6aa51	Time taken to get to where nearest grandchild lives
+e_f3829af6211d	Whether been in long-term non-cohabiting relationship
+e_f8fe6ebb9d51	Whether respondent has a grandchild in the household
+e_d3b892cbee94	Whether the respondent has any friends
+e_d15a7827f35a	Whether the respondent has any other immediate family
+e_b2f958e89d44	h10coresd:w10 Any Child co-resides
+e_67555eb1dee2	h10kidu14:w10 # children in hh under age 14
+e_33b838fe5036	h10kidu6:w10 # children in hh under age 6
+e_6634ae0f6acc	h10lvnear:w10 Any child lives w/in 30 min
+e_4bcd163be6ad	household type
+e_47b6f7b2e720	marital status - couple1 combined with dimar
+e_a4bc1158e3aa	number of adults in HH
+e_d2a4d6b609f4	number of children in HH
+e_716633bd3446	number of children in HH aged 0-13
+e_63b5073f3e97	number of children in HH aged 14-18
+e_565d62a64086	number of grandchildren living in the household
+e_1950c4bc9ebc	number of grandchildren or great-grandchildren inside or outside the household
+e_2a8a80920394	number of people in HH (adults + children)
+e_4f943b36b0f0	r10child:w10 R Number of living children
+e_fc6d9997d5ee	r10dadliv:w10 R father alive
+e_27f56a4da303	r10dau:w10 R Number of living daughters
+e_2d26c3c032df	r10fcnt1m:w10 R any monthly contact w/ friend in person/phone/email
+e_b76a42038c41	r10fcnt:w10 R any weekly contact w/ friend in person/phone/email
+e_331add26dfac	r10fcntf:w10 R any weekly contact w/ friend in person
+e_86e4929a8ce9	r10fcntpm:w10 R any weekly contact w/ friend phone/email
+e_5753e6c8f5fc	r10grchilda:w10 R number of grandchildren/great-grandchildren
+e_ef6400f83382	r10kcnt1m:w10 R any monthly contact w/ children in person/phone/email
+e_7a372af5cd31	r10kcnt:w10 R any weekly contact w/ children in person/phone/email
+e_f7f673c6fc85	r10kcntf:w10 R any weekly contact w/ children in person
+e_554b250f9b31	r10kcntpm:w10 R any weekly contact w/ children-phone/email
+e_7f54e958e7c1	r10livpar:w10 R Number of living parents
+e_e9cb54181add	r10livsib:w10 R Number of living siblings
+e_1527936f7b1c	r10mcurln:w10 r length of current marriage
+e_dfd3ae25160d	r10mdiv:w10 r # times divorced
+e_e7d6c8ace80f	r10mlen:w10 r length of longest marriage
+e_6c5d8243258a	r10momliv:w10 R mother alive
+e_c7785736260c	r10mrct:w10 r # marriages
+e_6f14ea290ad6	r10mstath:w10 r marital status
+e_c0539227baba	r10mwid:w10 r # times widowed
+e_3bc3c46cd500	r10rcnt1m:w10 R any monthly contact w/ relative in person/phone/email
+e_2f58e6f63255	r10rcnt:w10 R any weekly contact w/ relative in person/phone/email
+e_474ad63b5b00	r10rcntf:w10 R any weekly contact w/ relative in person
+e_f619377c64ef	r10rcntpm:w10 R any weekly contact w/ relative-phone/email
+e_141c7541ed54	r10rfcnt:w10 R any weekly contact w/ relative or friend in person/phone/email
+e_d8e91c76eef5	r10son:w10 R Number of living sons
+e_692f54050c32	Access to facilities: how respondent finds getting to GP
+e_1c0aa84c6eb3	Access to facilities: how respondent finds getting to chiropodist
+e_68c3010fae5a	Access to facilities: how respondent finds getting to optician
+e_884e79946466	How do you find getting to the Chiropodist
+e_4afd02ad9379	How do you find getting to the Optician
+e_c8d2fac3129f	How do you find getting to your General Practitioner
+e_fadb5c315355	How easy is it for the respondent to get to: Chiropodist
+e_9d6da96407bb	How easy is it for the respondent to get to: General practitioner (GP)
+e_77bb1d479b3f	How easy is it for the respondent to get to: Optician
+e_33f31e1550b7	Accommodation facilities: central heating
+e_a0e071504e42	Accommodation facilities: cold running water supply
+e_a2a6ff776cb5	Accommodation facilities: fixed bath
+e_2422aa796cfc	Accommodation facilities: hot running water supply
+e_96ef2679b601	Accommodation facilities: inside toilet
+e_1756885ea74f	Do you have any form of central heating in your accommodation?
+e_4b8ee44f2a61	Do you keep any household pets inside your house/flat?
+e_eea0085121e9	Keeps pets inside house/flat: Bird
+e_35bbababeaa9	Keeps pets inside house/flat: Cat
+e_3dff53f61a4a	Keeps pets inside house/flat: Dog
+e_21e985e996b8	Keeps pets inside house/flat: Other furry pets
+e_c60b39bc646d	Keeps pets inside house/flat: Other non-furry pets
+e_eed56b9e7efd	Number of bedrooms of residence lived in when aged 10
+e_7bc11881a2d3	Number of people lived in residence when aged 10
+e_5361d250dac4	People would be afraid to walk alone after dark in this area
+e_80efc7c94aed	People would be afraid to walk alone in the dark
+e_8d840d9142cb	People would be afraid to walk alone in this area after dark/People feel safe wa…
+e_a35f6e476764	Problems in accommodation - bad condensation problem (merged var)
+e_ed89f65da71f	Problems in accommodation - bad condensation problem (merged var)
+e_5b492e797c67	Problems in accommodation - electrical or plumbing problems (merged var)
+e_933552a4817d	Problems in accommodation - electrical or plumbing problems (merged var)
+e_8d793326a452	Problems in accommodation - insects, mice or rats (merged var)
+e_44a7d7428122	Problems in accommodation - rot and decay (merged var)
+e_ab97b35c5fb1	Problems in accommodation - rot and decay (merged var)
+e_b915dfd50370	Problems in accommodation - shortage of space (merged var)
+e_92a64038a52c	Problems in accommodation - too cold in winter (merged var)
+e_ac8dd9ae8bc8	Problems in accommodation - too dark/not enough light (merged var)
+e_9030fa7e1fd1	Problems in accommodation - water leaks from roof/gutters/windows (merged var)
+e_b8c82279a650	Respondent has a bird
+e_5898223baea8	Respondent has a cat
+e_0ba889cd5e9e	Respondent has a dog
+e_bd41cf51651b	Respondent has other furry pets
+e_2c6175017b37	This area is kept very clean
+e_8faa05825a07	This area is kept very clean
+e_6f76900dd58b	This area is kept very clean/This area is always full of litter and rubbish
+e_geo_urindewr_2001	Urban-rural classification (2001 definition)
+e_geo_urindewr_2011	Urban-rural classification (2011 definition)
+e_6f98e8ed68c3	Vandalism and graffiti are a big problem in this area
+e_d422c88a9575	Vandalism and graffiti are a big problem in this area
+e_2f48838b234c	Vandalism and graffiti are a big problem in this area/There is no problem with v…
+e_995857cff403	hh10mobmod:w10 whether HH has mobility modifications
+e_f3200b500d36	hh10numrma:w10 HH number of rooms (not incl. kitchen, baths, lets, sublets)
+e_a23993902e3e	r1npdisum3:w1 r's neighborhood physical disorder summary mean score
+e_02499ff164d9	Age(s) of person/people looked after: 0-15 years
+e_9c8c79adac9a	Age(s) of person/people looked after: 16-64 years
+e_53df22c7fa27	Age(s) of person/people looked after: 65 years plus
+e_38df0c76da39	Ever provided long-term care to disabled/impaired relative or friend
+e_bc3701f7243b	Frequency of activity with grandchildren: helped with homework
+e_0923dc85db4a	Frequency of activity with grandchildren: leisure activities
+e_03c01cae30d2	Frequency of activity with grandchildren: looking after when they are ill
+e_f93b2577fe63	Frequency of activity with grandchildren: prepared meals
+e_efde916398df	Frequency of activity with grandchildren: staying overnight without parents
+e_14456fec8769	Frequency of activity with grandchildren: taken or collected from nursery, playg…
+e_7e4d2205cd7b	Hours spent helping the person aged 16-64 in the last week
+e_2a30540834a6	Hours spent helping the person aged 65 or over in the last week
+e_c42ec0d4930c	Looked after grandchildren: During school holidays
+e_84cf96308aa6	Looked after grandchildren: During school terms - weekdays
+e_c813440d37f8	Looked after grandchildren: During school terms - weekends
+e_06e40575045c	Looked after grandchildren: Throughout the whole year
+e_9c1ef29b3fac	Looked after her/his friend or neighbour (merged)
+e_8f0549a496c5	Looked after her/his parent (merged)
+e_ca5eadc90e89	Looked after her/his parent in law (merged)
+e_e50fe4e012d0	Money given to grandchild(ren)
+e_9d07c5348dbc	Money given to own child(ren)
+e_a553f0f39f6a	Number of days looked after grandchild: throughout whole year
+e_19345b6e2b58	Number of hours per day looked after grandchildren: throughout whole year
+e_886e3c6147dc	Total number of people looked after in past week
+e_2d33f053bf23	Unpaid help: babysitting or caring for children
+e_2a6b19e260f9	Unpaid help: providing personal care for someone who is sick or frail
+e_da022532c53b	Whether lives with the person(s) he/she cared for
+e_df4b6de9c1e8	Whether looked after their grandchildren without parents present in the last 12
+e_1d01d7b10375	Whether there is anyone not living with the respondent who they look after
+e_1278c8c050b3	h10gany:w10 Any transfers given
+e_ef012916dd9b	h10tcany:w10 Any transfers given to children/grandchildren
+e_537af0965c00	h10tfany:w10 Any transfers given to other non-relatives
+e_0b086398c0d3	h10toany:w10 Any transfers given to other relatives
+e_0fe826d4b96f	r10gcare1m:w10 r provided any informal care last month
+e_469403b0bf7c	r10gcare1w:w10 r provided any informal care last week
+e_60e60dfb70fe	r10gcarehpw:w10 # hours r provided care last week
+e_4bd2a3f0e65a	r10gcaresck:w10 r provides informal care to long-term sick/disabled person
+e_b3e9c662ddcc	r10gcaresckhpw:w10 hours/week r provides care to long-term sick/disabled people
+e_6e573e885f89	r10gcaresckn:w10 # long-term sick/disabled people r provides care to
+e_0eb58174488b	r10gccare1w:w10 r provided informal care to children last week
+e_b747007ee111	r10gfcare1w:w10 r provided informal care to non-relatives last week
+e_6d6de6583d67	r10gkcare1w:w10 r provided informal care to grandchildren last week
+e_be99d13b39f8	r10gkcaren1w:w10 # grandchildren r provided informal care to last week
+e_eab30a5e9685	r10grcare1w:w10 r provided informal care to relatives last week
+e_25e78c723dee	r10gscare1w:w10 r provided informal care to spouse last week
+e_997a2c5d04f0	Activities respondent used internet for in last 3 months: Creating, uploading or sharing content (YouTube, blogging or Flickr)…
+e_b41c29840bfb	Activities respondent used internet for in last 3 months: Games
+e_045b0fc3e928	Activities respondent used internet for in last 3 months: News/Newspaper/blog websites…
+e_5a79413267a8	Activities respondent used internet for in last 3 months: Searching for information for learning, research, fact finding…
+e_7bd7ad5afbf0	Activities respondent used internet for in last 3 months: Sending/receiving emails…
+e_d56c40f64e5f	Activities respondent used internet for in last 3 months: Use social networking sites (Facebook, Twitter, MySpace)…
+e_c02774000f21	Creating, uploading or sharing content (YouTube, blogging or Flickr)
+e_720371dde45b	Devices respondent has accessed the internet on: Desktop computer
+e_b8efbceffcc6	Devices respondent has accessed the internet on: Laptop computer
+e_de496e0562f1	Devices respondent has accessed the internet on: Smartphone (e.g iPhone, Blackberry)…
+e_ac4df0c2a649	Devices respondent has accessed the internet on: Tablet computer (e.g. iPad, Samsung Galaxy Tab)…
+e_ad2b44c227e9	Devices used for internet access: desktop computer
+e_b1c4e3312b79	Devices used for internet access: desktop computer
+e_3c1cefa4f3d9	Devices used for internet access: laptop computer
+e_8aa891c51e7f	Devices used for internet access: laptop computer
+e_019375cbdd25	Devices used for internet access: smartphone (e.g. iPhone, Android phone)
+e_0cd0cfa8e887	Devices used for internet access: smartphone (e.g. iPhone, Android phone)
+e_01f85b1d25cd	Devices used for internet access: tablet computer (e.g. iPad, Samsung Galaxy Tab…
+e_d46a747dbf8f	Devices used for internet access: tablet computer (e.g. iPad, Samsung Galaxy Tab…
+e_842b89610c2f	Games
+e_f6aa37d91e89	How often respondent uses a taxi
+e_4dc7ac8607ad	How often respondent uses public transport
+e_4673f5836be3	Internet activities in last 3 months: creating, uploading or sharing content (Yo…
+e_e2f3ae69fcc4	Internet activities in last 3 months: creating, uploading or sharing content (Yo…
+e_749dceb93a72	Internet activities in last 3 months: finding information on health-related issu…
+e_675ab9eba2bb	Internet activities in last 3 months: games
+e_dc2f91fae483	Internet activities in last 3 months: games
+e_bc77513684e2	Internet activities in last 3 months: listening to music (Spotify, Apple Music)
+e_ec3047f8a970	Internet activities in last 3 months: making video calls or voice calls (using a…
+e_f0ae70009e95	Internet activities in last 3 months: news/newspaper/blog websites
+e_3fdb8f2989ae	Internet activities in last 3 months: playing online games
+e_46915a50cfa1	Internet activities in last 3 months: reading e-books
+e_e84cf5139e84	Internet activities in last 3 months: reading news/newspaper/blog websites
+e_a56865c15858	Internet activities in last 3 months: searching for information for learning, re…
+e_be4cda236d7d	Internet activities in last 3 months: searching for information for learning, re…
+e_324bbe85f618	Internet activities in last 3 months: sending/receiving emails
+e_984adebd063b	Internet activities in last 3 months: sending/receiving emails
+e_86cc85895330	Internet activities in last 3 months: streaming TV/videos/radio (BBC iPlayer, Ne…
+e_cb3213a7edb1	Internet activities in last 3 months: telephoning/video calls (via webcam) over
+e_eca6db5a873e	Internet activities in last 3 months: telephoning/video calls (via webcam) over
+e_606212ce248b	Laptop or Desktop computer
+e_258d2029c048	News/Newspaper/blog websites
+e_cd22e47b65ed	On average, how often do you use the internet or email?
+e_a7ad8231b193	Respondent has a hobby or pastime
+e_fd2e9b42933e	Respondent reads a daily newspaper
+e_d2ec5acb6352	Searching for information for learning, research, fact finding
+e_742336a448d2	Sending/receiving emails
+e_46b13aca497e	Smartphone (e.g iPhone, Blackberry)
+e_381815a526aa	Tablet computer (e.g. iPad, Samsung Galaxy Tab)
+e_7d30fbdbcd09	Times used bus travel pass in past month
+e_520dc50e4c88	Times used bus travel pass in past month
+e_29b30f54350e	Types of transport used: door-to-door community transport e.g. dial-a-ride
+e_35e189e661c0	Types of transport used: door-to-door community transport e.g. dial-a-ride
+e_a19375785c65	Use social networking sites (Facebook, Twitter, MySpace)
+e_22c9ab1452f1	Whether respondent aged 65+ uses door-to-door community transport eg dial-a-ride…
+e_ce8deec3272f	Whether respondent aged 65+ uses door-to-door community transport eg dial-a-ride…
+e_e5c7b3111ed5	Whether respondent drives this car or van themselves
+e_6b675b207e62	Whether respondent drives this car or van themselves
+e_9150f6eeb5d6	r10trvlcom:w10 r traveled or commuted yesterday
+e_bc5ed0b8e044	r10trvlcommn:w10 minutes r traveled or commuted yesterday
+e_f7957fd6f836	Age FIRST experienced a major fire, flood, earthquake or other natural disaster
+e_cba27de0c1ca	Do you use any other forms of heating - electric fire (merged var)
+e_4b65d7b8771d	Do you use any other forms of heating - gas fire (merged var)
+e_fd5cf645cdde	Do you use any other forms of heating - open fire (merged var)
+e_9489328eaa1a	Ever experienced a major fire, flood, earthquake or other natural disaster
+e_9923aff1b71c	Fuels used in household for heating or other purpose - coal/smokeless fuel (merged var)…
+e_efef7d547a08	Fuels used in household for heating or other purpose - coal/smokeless fuel (merged var)…
+e_07886d5e6835	Fuels used in household for heating or other purpose - electricity (merged var)
+e_4ef67abac36a	Fuels used in household for heating or other purpose - mains gas (merged var)
+e_a37f70384a96	Fuels used in household for heating or other purpose - mains gas (merged var)
+e_0a0ccec48c45	Fuels used in household for heating or other purpose - oil (merged var)
+e_aacb9cf2ccfb	Fuels used in household for heating or other purpose - oil (merged var)
+e_2d6bccf5705e	Fuels used in household for heating or other purpose - paraffin/bottled gas (merged var)…
+e_c14682361b0d	Fuels used in household for heating or other purpose - paraffin/bottled gas (merged var)…
+e_5726b149931f	Fuels used in household for heating or other purpose - wood (merged var)
+e_965c2a6294e2	Fuels used in household for heating or other purpose - wood (merged var)
+e_ca9682a26eaf	Problems in accommodation - insects, mice or rats (merged var)
+e_17ccb29f6830	Problems in accommodation - noise from neighbours (merged var)
+e_fbea71e83b8c	Problems in accommodation - other street noise (merged var)
+e_c84cb39f72db	Problems in accommodation - pollution, grime (merged var)
+e_aa646a23e116	Problems in accommodation - rising damp (merged var)
+e_cb0317871c3e	Problems in accommodation - too cold in winter (merged var)
+e_db90befe9f21	What is the central heating fuelled by?
+e_1c3955f083fa	Whether use any other forms of heating: electric fire (merged)
+e_ecc67b6f3a5c	Whether use any other forms of heating: electric fire (merged)
+e_192f05ea8791	Whether use any other forms of heating: gas fire (merged)
+e_c809926c75c8	Whether use any other forms of heating: gas fire (merged)
+e_6ed09ad85984	hh10clnheat:w10 whether HH uses clean central heating fuel
+e_c3c095a412fb	Do you smoke cigarettes or roll ups?
+e_f43b22f98f37	If ever stopped smoking for 6 months or more
+e_1cd36d777076	Number of cigarettes smoke per weekday
+e_53f588563b19	Number of cigarettes smoke per weekend day
+e_e0c93cdf34aa	Number of years smoked on most days
+e_d231e17ae565	Smoking: whether ever used an e-cigarette
+e_89d945a30ab1	Type of nicotine product smokes
+e_fde71b69f4d8	Type of smoker: has at least one cigarette an hour
+e_530fdfa45be5	Type of smoker: smokes because i crave it
+e_a253a0f48623	Type of smoker: smokes certain times of the day as part of routine
+e_5c09e30da559	Type of smoker: smokes socially
+e_14337d15bf02	r10smokev:w10 R smoke ever
+e_f35792f9b5a8	whether current smoker
+e_5dca8c07c696	(D) Number of organisations
+e_f59e394e3282	How often do you do any voluntary work?
+e_e0d8dd7263df	How often goes to the cinema
+e_210fb02bd30b	How often goes to the theatre, a concert or the opera
+e_c7e342f4885a	How often over the last 12 months has volunteered through group/ club/organisati…
+e_bc2533d21be5	How often over the past 12 months has given unpaid help to other people as an in…
+e_83f765c687da	How often the respondent goes to an art gallery or museum
+e_a9e180dcd031	How often the respondent goes to the cinema
+e_08e34aadaf08	How often the respondent goes to the theatre, a concert or the opera
+e_abd280a902d9	How often, if at all, do you go to the cinema?
+e_ed2020024a13	How often, if at all, do you go to the theatre, a concert or the opera?
+e_123e414bddce	I have gone on a daytrip or outing in the last 12 months
+e_3c773b6f6b51	Money given to charity
+e_7412b9ca44dc	Organisational membership: member of a sports clubs, gym, or exercise class
+e_041d6eb2e177	Respondent has gone on a daytrip or outing in the last 12 months
+e_38d57b532a19	Respondent is NOT a member of any organisations, clubs or societies
+e_951d51aaf31c	Respondent is a member of a church or other religious group
+e_b933a3582940	Respondent is a member of a political party, trade union or environmental groups…
+e_609aca38a407	Respondent is a member of charitable associations
+e_4c97be6c878e	Respondent is a member of education, arts or music groups or evening classes
+e_91e6481397f5	Respondent is a member of social clubs
+e_de3cebab8dcc	Respondent is a member of sports clubs, gyms, exercise classes
+e_aaa7bc6a9a07	Respondent is a member of tenants groups, resident groups, neighbourhoold watch
+e_8f074e1d65d5	Respondent is not a member of any organisations, clubs or societies
+e_72cb68f3af1e	The respondent considers themselves active in organised religion
+e_3c9f04f6dea8	Unpaid help: keeping in touch with someone who can't get out and about
+e_fcdac826f820	Unpaid help: transporting or escorting someone
+e_c8da1d0ed8ba	Whether has gone on a daytrip or outing in last 12 months
+e_92877dc170f1	Whether has gone on a daytrip or outing in last 12 months
+e_0ccf627471c8	Whether is a member of a church or other religious group
+e_c33d5b2b7911	Whether is a member of a political party, trade union or environmental groups
+e_c4d0210b4d49	Whether is a member of charitable associations
+e_89a09e445baa	Whether is a member of education, arts or music groups or evening classes
+e_90fb0cc170e8	Whether is a member of social clubs
+e_7bb6ab6e962b	Whether is a member of sports clubs, gyms, exercise classes
+e_1313e5dfdb33	Whether is a member of sports clubs, gyms, exercise classes
+e_9bf1efc29fef	Whether is a member of tenants groups, resident groups, neighbourhoold watch
+e_bd571d8380f3	Whether volunteered: befriending or mentoring people
+e_a210f77de923	Whether volunteered: education/teaching/coaching
+e_f26c28e5d9e9	Whether volunteered: leading group/being member of committee
+e_7849cc0fd175	Whether volunteered: organising or helping to run activity or event
+e_8f794e08a1c4	Whether volunteered: other practical help such as shopping
+e_0c48021ec2b2	Whether volunteered: providing information/counselling
+e_216a0761b22c	Whether volunteered: raising money/taking part in sponsored events
+e_6036623a460f	Whether volunteered: visiting people
+e_f54ca16842d7	r10socyr:w10 R participate in social activities
+e_c32588d77029	Age FIRST experienced a very close friend/relative at risk of death/died
+e_daae6c71a576	Age FIRST lost a very close friend/relative in war or military service
+e_b02a6ae2783f	Age FIRST witnessed accident/violent act were someone killed/seriously wounded
+e_a03b2b2441db	Ever been a victim of serious physical attack or assault
+e_8cce58e5ea50	Ever been a victim of sexual assault (including rape or harassment)
+e_7ca4511044d3	Ever fired a weapon in combat or been fired upon
+e_fd6c40ce4a61	Ever lost a very close friend/relative in war or military service
+e_c2ec43248815	Ever witnessed the serious injury/death of someone in war or military action?
+e_8f6c5025a5ee	Had v close friend/relative at risk of death/died due to illness/serious accid
+e_549b231778b7	How often other relatives make too many demands on the respondent
+e_32cc36f81951	Witnessed accid/violent act when person was killed/seriously wounded (not war)
+e_54d6e2060622	r10dcage:w10 r discrimination reason: age
+e_54147b4727b5	r10dcaprnc:w10 r discrimination reason: other aspect of your physical appearance…
+e_b12ce175b0d9	r10dcdstat:w10 r discrimination reason: physical disability
+e_4b106fa4c6d0	r10dcethrarl:w10 r discrimination reason: ethnicity, race or religion
+e_8b91cac9607c	r10dcfinan:w10 r discrimination reason: financial status
+e_0e737411e00b	r10dcgendr:w10 r discrimination reason: gender
+e_e204b18fea04	r10dcreas_e:w10 r's number reasons for discrimination 9-item score
+e_2d44b41bb241	r10dcsxori:w10 r discrimination reason: sexual orientation
+e_28a442bb7e88	r10dcwegt:w10 r discrimination reason: weight
+e_1557e367c844	r10dscrim5:w10 r's discrimination summary mean score
+e_08c1e3589398	r10fcritze:w10 how much friends criticize r
+e_4a08fcffe321	r10fdemand:w10 friends put too many demands on r
+e_9a140bf3432a	r10fgetnev:w10 friends gets on r's nerves
+e_15f550a32455	r10fletdow:w10 friends let r down when counting on them
+e_2f6a6b649e15	r10fopenup:w10 r can open up their worries to friends
+e_0c60343cfa06	r10frely:w10 r can rely on friends for a serious problem
+e_fc3d1bd7439c	r10fsupport6:w10 r's lack of friends support 6-item score
+e_dda0dd11f626	r10fsupport:w10 r's lack of friends support 7-item score
+e_105617696af5	r10fustdfe:w10 r thinks friends understand the way they feel
+e_ceaf27450b5a	r10harass:w10 r was threatened or harassed
+e_73e81a5297d1	r10kcritze:w10 how much children criticize r
+e_6219e576db7c	r10kdemand:w10 children put too many demands on r
+e_c1b0f54b9463	r10kgetnev:w10 children get on r's nerves
+e_667da877f49c	r10kletdow:w10 children let r down when counting on them
+e_557128d09294	r10kopenup:w10 r can open up their worries to children
+e_cf6aa7da1e13	r10krely:w10 r can rely on children for a serious problem
+e_f872d206be38	r10ksupport6:w10 r's lack of children support 6-item score
+e_5aeaae0331d2	r10ksupport:w10 r's lack of children support 7-item score
+e_ada7c68722a6	r10kustdfe:w10 r thinks children understand the way they feel
+e_da97f4e3f7cc	r10lsrspct:w10 r was treated with less courtesy or respect
+e_9e147bdfb791	r10notsmrt:w10 people act as if r is not clever
+e_7be614568b7b	r10ocritze:w10 how much other family members criticize r
+e_1e4e4c18b5cb	r10odemand:w10 other family members put too many demands on r
+e_9750878c0445	r10ogetnev:w10 other family members get on r's nerves
+e_1bc1cb93598f	r10oletdow:w10 other family members let r down when counting on them
+e_a9d3a8dc150f	r10oopenup:w10 r can open up their worries to other family members
+e_e0b0fc8c104c	r10orely:w10 r can rely on other family members for a serious problem
+e_328354e8aeaa	r10osupport6:w10 r's lack of other family members support 6-item score
+e_01e3907d7ee0	r10osupport:w10 r's lack of other family members support 7-item score
+e_797fea75c409	r10oustdfe:w10 r thinks other family members understand the way they feel
+e_11d95ae8a832	r10prsrvc:w10 r received poorer service than other people at restaurants/stores
+e_ddd27961349d	r10prtrmt:w10 r received poorer service from doctors or hospitals
+e_2cb2902e086f	r10scritze:w10 how much spouse criticizes r
+e_fa3313a71246	r10sdemand:w10 spouse puts too many demands on r
+e_dce9a014174e	r10sgetnev:w10 spouse gets on r's nerves
+e_f9b115c7332b	r10sletdow:w10 spouse let r down when counting on
+e_b00f61a14c40	r10sopenup:w10 r can open up their worries to spouse
+e_96d06b3b1205	r10srely:w10 r can rely on spouse for a serious problem
+e_bf7e4fc32413	r10ssupport6:w10 r's lack of spouse support 6-item score
+e_377963c636b9	r10ssupport:w10 r's lack of spouse support 7-item score
+e_44c5c582e1c3	r10support:w10 whether r received adequate support in difficult situations
+e_113959262eea	r10sustdfe:w10 r thinks spouse understands the way they feel
+e_ef90d992948c	r10tmself:w10 r spent time home by themself yesterday
+e_606dbac7e2de	r10tmselfmn:w10 minutes r spent home by themself yesterday
+e_fbe332600d4b	r5dcrace:w5 r discrimination reason: race
+e_c5242dbd1fc7	Activities stopped by having too little money: buying first choice of food items…
+e_abc724636e7a	Activities stopped by having too little money: buying first choice of food items…
+e_e26cab6c2fa0	Activities stopped by having too little money: having friends/family round for f…
+e_64bbaf002c17	Activities stopped by having too little money: having friends/family round for f…
+e_7d70bf945be5	Activities stopped by having too little money: paying fares or transport costs
+e_e8b655565257	Activities stopped by having too little money: paying fares or transport costs
+e_38444218aa3f	Activities stopped by having too little money: repairing/replacing broken elec g…
+e_b5c86854804e	Activities stopped by having too little money: repairing/replacing broken elec g…
+e_6c921d318d34	Age FIRST experienced severe financial hardship
+e_044bc1c54732	Amount received from inheritance or bequest
+e_cf94a87b051f	Amount received from redundancy payment
+e_a2aec6ce0ebe	At the present time do you have an internet connection
+e_a768287c5837	BU equivalised annuitised income - summary var
+e_4ede2a4ee823	BU equivalised asset income - summary var
+e_36c04ecd4d97	BU equivalised benefit income - summary var
+e_3f0b70201fbf	BU equivalised employment income - summary var
+e_12772277f4c5	BU equivalised self-employment income - summary var
+e_a962224e8483	BU equivalised state pension income - summary var
+e_5e32f8eb57a3	BU equivalised total income - summary var
+e_77700e8762b1	BU primary housing mortgage debt - summary var
+e_50f5c9cf7d04	BU tot annuitised income (priv pen + oth annuity income) - summary var
+e_18bd50e4fb66	BU total asset income - summary var
+e_3679bcc5bb90	BU total benefit income - summary var
+e_ca41966c102d	BU total financial debt - summary var
+e_df3e068814be	BU total gross financial wealth - summary var
+e_46c7b8ad0a4c	BU total gross non-housing wealth - summary var
+e_68c1cbeda882	BU total gross primary housing wealth - summary var
+e_ad0431441052	BU total investments - summary var
+e_4957cfa82fc7	BU total net (non-pension) wealth - summary var
+e_a3a0161679c9	BU total net employment income - summary var
+e_f7b4af52ce8d	BU total net financial wealth - summary var
+e_45d10238219a	BU total net income - summary var
+e_f3908f634c98	BU total net non-housing wealth - summary var
+e_14edbf60d8f6	BU total net physical wealth - summary var
+e_e20b300e5b9d	BU total net primary housing wealth - summary var
+e_8e56f12cbacf	BU total net self-employment income - summary var
+e_d42e15158f8c	BU total savings - summary var
+e_48541eb0786c	BU total state pension income - summary var
+e_671105c484d1	Been behind with mortgage/rent in last 12 months
+e_abfb43e4032f	Been behind with mortgage/rent in last 12 months
+e_04327617548e	Benefits receiving now: respondent Income Support (merged var)
+e_c7efb7efa123	Benefits receiving now: respondent Job-Seeker's Allowance (merged var)
+e_558822b15de5	Benefits receiving now: respondent Working Tax Credit (merged var)
+e_f92ee6082c4d	Computed: whether respondent and their partner keep finances separate
+e_8d4e5eeb1ae2	Current loans (respondent or spouse): hire purchase agreements
+e_36cfa0238ec7	Current loans (respondent or spouse): loan from a money lender or tally man
+e_94259b2af6ae	Current loans (respondent or spouse): personal loans
+e_eecab791774c	Did you (or your spouse) receive a Winter Fuel Payment in the last year?
+e_12f1b1639c28	Difficulties paying for accommodation - last 12 mths
+e_c511d82e292c	Difficulties paying for accommodation - last 12 mths
+e_b15b03343fe9	Do you (or your spouse) currently owe any money on credit or store cards?
+e_8c842cfe4e34	Do you have use of a car or van when you need one (either as a passenger or driv…
+e_091202f63f29	Durables owned - computer
+e_c0747f5fbd3a	Durables owned - computer
+e_e72cd4a0cf1e	Ever experienced severe financial hardship
+e_f6770ba6455f	Food respondent bought didn't last and they couldn't afford to get more
+e_1d41f6f2675d	Has bus travel pass
+e_e3014c595eca	Have meals ever had to be cut or skipped as there was not enough money for food
+e_3ea8ad7d6be2	How often they find they have too little money to spend on their needs
+e_44d87e922b8e	How often were meals cut or skipped completely
+e_906619260f15	How well off they are compared to most of their friends
+e_95a95f94a39d	How well off they are compared to other people nearby
+e_cd5451141241	How well off they are compared to their close work colleagues
+e_cb112447b341	I own a mobile phone
+e_dce024968377	In the last 12 months have you ever found yourself more than two months behind w…
+e_71902a3e7832	In your household who has the final say in big financial decisions?
+e_9b812bee6a8e	Lump sums received by respondent (or spouse) in last yr: inheritance/bequest
+e_8a3c2eff0337	Lump sums received by respondent (or spouse) in last yr: redundancy payout
+e_dc5e947514f4	Lump sums received by respondent (or spouse) in last yr: substantial gift
+e_695563a5cc24	Reason for not using the internet more: IT skills not good enough
+e_4d20df6ede1c	Reason for not using the internet more: doesn't have access to good enough equip…
+e_d7ecbb34e753	Reason for not using the internet more: doesn't have good enough access to broad…
+e_24053a9e0cb4	Receives housing benefit
+e_d972fdf7bdf7	Respondent couldn't afford to eat balanced meals
+e_37792fa8e59d	Respondent owns a mobile phone
+e_5528f355a597	Self-perceived (subjective) social status
+e_75324209c96f	Whether find has too little money to spend on their needs
+e_19e490d67e88	Whether has an internet connection at present
+e_aea6e8f10efb	Whether has an internet connection at present
+e_3547b02c9621	Whether has bus travel pass
+e_e493ea3b61d7	Whether has bus travel pass
+e_34277c996e92	Whether having too little money means cannot pay fares or transport costs
+e_8f2e987a15f4	Whether having too little money means cannot repair/replace broken elec goods
+e_833d6d614c63	Whether having too little money stops them buying first choice of food items
+e_0cf5cdd3a1b0	Whether having too little money stops them having friends/family round for food
+e_6ec6dbcbce4c	Whether owns a mobile phone
+e_988b153e9444	Whether owns a mobile phone
+e_5b811804031e	Whether receiving council tax benefit or rebate, to help pay council tax
+e_db94cd4fbeaf	Whether respondent (or partner) ever received a substantial gift (>£1,000)
+e_b0b944ded0a6	Whether respondent (or spouse) currently owe any money on credit or store cards
+e_d2f59c0823c4	Whether respondent (or spouse) currently owe any money on credit or store cards
+e_d4b28d323751	Whether respondent has use of car or van when needed, as a driver or a passenger…
+e_d1cc189446b7	Whether respondent has use of car or van when needed, as a driver or a passenger…
+e_4ad757b64feb	Who has the final say in big financial decisions
+e_4bc7b8d65cef	Who has the final say in big financial decisions
+e_814a88a213a5	Who has the final say in big financial decisions
+e_8fb879a4fa55	Who has the final say in big financial decisions
+e_a13fe2287fba	Who has the final say in big financial decisions
+e_ae65e182ffcf	Who has the final say in big financial decisions
+e_ecd5c34d974b	Who has the final say in big financial decisions
+e_eeb246ae6c2b	Who has the final say in big financial decisions
+e_fa81d67a4a79	currently a member of private pension scheme (cont/rec/ret rights)
+e_81d57fa295fd	deprivation index: number of items reported at exrele
+e_abc1a3a8635b	h10absns:w10 assets: business
+e_8fc7a005a1c0	h10achck:w10 assets: current,savings acct
+e_706051805712	h10arles:w10 assets: other real estate
+e_7420094c405c	h10hownrnt:w10 whether own home
+e_586f7d51d692	h10itrent:w10 income: rental income from other property (after tax)
+e_07ac94949e55	h10ittrest:w10 income: interest income from financial assets (after tax)
+e_f49b79d1aba2	hh10cfood1m:w10 hhold total monthly food consumption
+e_307ec33c08a9	hh10cfoodi:w10 hhold weekly food consumption in house
+e_617818aabc73	hh10cfoodo1m:w10 hhold monthly food consumption outside house
+e_74349bb5f44d	hh10cperc:w10 per capita household consumption
+e_ecb5b0e53312	hh10crent:w10 hhold monthly rent
+e_74b74ac37ef3	hh10ctot:w10 hhold total annual consumption
+e_f666c395b87d	hh10cutil:w10 hhold monthly utility/fuel
+e_bc7943b8ad01	how is respondent (and partner) getting along financially these days (iafcon)
+e_ed3c3870ef7b	r10hiltc_e:w10 R has long term care ins
+e_28558e9a9ba2	r10hipriv:w10 R covered by private health insurance
+e_c602347892c4	r10igxfr:w10 income: r other gov transfers
+e_e81b7664664a	r10isret:w10 income: r public old-age pension
+e_93136663096b	r10jcpen:w10 r any pension from current job
+e_f7f8ead6bfca	r10lifein:w10 R covered by life insurance
+e_8b98192e0de2	r10peninc:w10 r current receiving private pension income
+e_165a9d1f18d2	r10pubpen:w10 r receives public pension
+e_3d8574ac5687	r10twgihr:w10 r Imputed Wage Rate-Hrly, after tax
+e_3eaec626efdf	r10twgiwk:w10 r Imputed Wage Rate-Wkly, after tax
+e_150efcfe1132	respondent tot annuitised inc (priv pen + oth annuity income) - summary var
+e_db9dc19f7c25	respondent total benefit income - summary var
+e_c0fa6ca4bd43	respondent total net employment income - summary var
+e_27dfa6e68481	respondent total net self-employment income - summary var
+e_9bafe8c65ca4	whether is a social renter
+e_a8dee6fde89c	(D) Combined NS-SEC 8 category classification (individual)
+e_c08239874720	Description of work as an employee
+e_81a5f8825859	Do you currently earn any money from any work apart from your main job or any wo…
+e_2c2caa890066	Duration of travel time in minutes between home and the work place
+e_cb3bcafab4df	Level of worry about job security
+e_e7deb65851bf	Mode of travel to the work place
+e_46079ae1a861	Number of weeks of paid leave taken in the last 12 months
+e_2f575e70faa4	Reasons for leaving previous employer (merged var): job was too tiring/stressful…
+e_bc65b7fcc794	Reasons for leaving previous employer: company went out of business/site closed
+e_ed74c75b661a	Reasons for leaving previous employer: made redundant/dismissed/had no choice
+e_3ae0428a07e4	Reasons for stopping work (merged var): company went out of business/site closed…
+e_5a434f48393b	Reasons for stopping work (merged var): made redundant/dismissed/had no choice
+e_d26c9440295a	Reasons for stopping work (merged var): work was too tiring/stressful
+e_c078a30f503e	Respondents main place of work
+e_69ec57eb8cd0	Special working hours arrangements available in this job: annualised hours contr…
+e_136d44831eaa	Special working hours arrangements available in this job: flexible working hours…
+e_e2a4d79c3a44	Special working hours arrangements available in this job: on-call working
+e_2d0baf718f81	Special working hours arrangements available in this job: term-time working
+e_601d63b7da19	Special working hours arrangements available in this job: zero hours contract
+e_ee74c16206d0	Whether directly supervise or directly responsible for any other people
+e_cd33dd940f92	Whether earns money from other jobs (occasional work/work apart from main job)
+e_81ebec03d689	Whether ever left job due to company closing down
+e_a77b965bfb9a	Whether feels their job is physically demanding
+e_a9e5585808e6	Whether feels their job promotion prospects are poor
+e_cbab888e23aa	Whether feels their job security is poor
+e_43e0342cfe9f	Whether feels their salary is adequate
+e_c22715226c86	Whether feels they have the opportunity to develop new skills
+e_518766082155	Whether feels they have to work very fast
+e_e4d9a38466dd	Whether feels under constant pressure due to a heavy workload
+e_c164f9033f5c	Whether receives the recognition they deserve in their work
+e_825eea783aad	Whether respondent feels they have little freedom to decide how to do their work…
+e_88ee28a8178a	Working full time or part time
+e_37c53262793a	ever worked
+e_36b6e8b81007	in general At work, I feel I have control over what happens in most situations
+e_e0cd53c30fb7	r10demand:w10 whether r's job is physically demanding
+e_e8f4ee938592	r10deserve:w10 whether r received deserved recognition from work
+e_4bfe516fd8b4	r10earlyret:w10 R took early retirement
+e_16ffbfe45d20	r10fsize_e:w10 r firm size
+e_f5b242585de2	r10jhours:w10 r Hours worked/week main job
+e_c669c5531c09	r10jihome:w10 r work from home in cur job
+e_0bbc776a93fa	r10jobsum:w10 r's job stress summary mean score
+e_3425df8c845c	r10johrs:w10 r Freq work outside regular work hrs in cur job
+e_345347a4a2c2	r10jphysl:w10 r Level of phys effort required in cur job
+e_04ff5340cba8	r10jweeks_e:w10 r Weeks worked/year
+e_cac740bf1b13	r10looknwk:w10 r looking for new job (if in labor force)
+e_7e71b36950e1	r10ltlfree:w10 whether r has very little freedom to do work
+e_edce1495bbae	r10nskills:w10 whether r has the opportunity to develop new skills
+e_81d67addeb4e	r10oretwrk:w10 R had opportunity to work past retirement
+e_9d39479e45e6	r10promot:w10 whether r's job promotion prospects are poor
+e_51aa3442d786	r10salary:w10 whether r's salary is adequate
+e_92a0778acea5	r10secure:w10 whether r's job security is poor
+e_5c560803f6b5	r10slfemp:w10 r Whether Self-Employed
+e_0d1d5d5a69eb	r10soc2000:w10 r cur job occup/2000 soc coding
+e_1718e9a13daf	r10timepre:w10 whether r is under constant time pressure due to a heavy workload…
+e_b72cab812682	r10unemp:w10 =1 if r is unemployed
+e_a7ae57414985	r10work:w10 R working for pay
+e_235bc7afae42	r10workfast:w10 whether r has to work very fast
+e_775ff8de2db3	r1jcten:w1 r Current Job Tenure
+e_63e1ec35c383	r1oeret:w1 R offered early retirement
+e_72a49f245066	self reported emp status
+e_706e7c9d1d25	Local vandalism and graffiti
+e_4fdfd9a6d756	Neighbourhood cleanliness
+e_6022a71457a5	Safety walking alone locally
+e_912881b6e402	Smoking status (past or current)
+e_nut_cereal_sugar	Sugar or sweet spreads added per bowl of cereal or porridge
+e_nut_cereal_artf_swt	Sweetener added per bowl of cereal or porridge
+e_28792b4a03e7	Age at retirement
+e_04b641beae94	Neighbourhood belonging
+e_dcd2301169ef	Trust in neighbours
+e_b02fb702ac1a	Friendliness of neighbours
+e_89789a8d58d6	Willingness of neighbours to help
+e_d8bd5fb407a3	Fairness of neighbours
+e_6c8d5bd5c177	Age at first providing long-term care

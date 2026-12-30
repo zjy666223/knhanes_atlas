@@ -1,0 +1,86 @@
+pvarname	pvardesc
+p_hip	Hip circumference
+p_bmi	Measured body mass index
+p_height	Measured height
+p_sitting_height	Measured sitting height
+p_weight	Measured weight
+p_waist	Waist circumference
+p_whtr	Waist-to-height ratio
+p_whr	Waist-to-hip ratio
+p_crp	C-reactive protein
+p_ferritin	Ferritin
+p_fibrinogen	Fibrinogen
+p_haemoglobin	Haemoglobin
+p_mch	Mean corpuscular haemoglobin
+p_wbc	White blood cell count
+p_dbp	Diastolic blood pressure
+p_fev1_modern	FEV1 (new device)
+p_fev1_old	FEV1 (old device)
+p_fev1_fvc_old	FEV1/FVC (same blow)
+p_fvc_modern	Forced vital capacity (new device)
+p_fvc_old	Forced vital capacity (old device)
+p_map	Mean arterial pressure
+p_pef_old	Peak expiratory flow (old device)
+p_pulse_pressure	Pulse pressure
+p_pulse	Resting heart rate
+p_sbp	Systolic blood pressure
+p_verbf	Animal naming fluency
+p_gad7	Anxiety (GAD-7)
+p_autondx5	CASP autonomy (five items)
+p_cntrlndx6	CASP control (six items)
+p_plsrndx4	CASP pleasure (four items)
+p_slfrlndx4	CASP self-realization (four items)
+p_casp19	CASP-19 total score
+p_dlrc	Delayed word recall
+p_cesd	Depressive symptoms (CES-D 8)
+p_cfexind	Executive function index
+p_cfind	Global cognition index
+p_ifs_execnn	IFS executive function index
+p_ifs_nright	IFS numeracy correct answers
+p_ifs_memtotb	IFS short memory index
+p_imrc	Immediate word recall
+p_cfaccur	Letter cancellation accuracy
+p_ncorrect	Letter cancellation correct
+p_nrowclm	Letter cancellation items completed
+p_nmissed	Letter cancellation missed
+p_lsatsc	Life satisfaction scale mean
+p_lnlys5	Loneliness scale mean (five items)
+p_lnlys	Loneliness scale mean (four items)
+p_lnlys3	Loneliness scale mean (three items)
+p_cfmeind	Memory function index
+p_series_common3	Number series correct (three common items)
+p_numer_e	Numeracy test score
+p_ghq12	Psychological distress (GHQ-12)
+p_orient	Time orientation total score
+p_tr20	Total word recall
+p_vitamin_d	25-hydroxyvitamin D
+p_glucose	Fasting glucose
+p_hba1c	Glycated haemoglobin (HbA1c)
+p_hdl	HDL cholesterol
+p_igf1	Insulin-like growth factor 1
+p_ldl	LDL cholesterol
+p_nonhdl	Non-HDL cholesterol
+p_tc	Total cholesterol
+p_tc_hdl	Total cholesterol to HDL ratio
+p_tg_hdl	Triglyceride to HDL ratio
+p_triglycerides	Triglycerides
+p_grip_dominant	Dominant-hand grip strength
+p_chr5sec	Five-times chair rise time
+p_grip_left	Left-hand grip strength
+p_grip_max	Maximum grip strength
+p_chrnum	Number of chair rises completed
+p_iadltot2_e	Number of nine IADL difficulties
+p_iadltot1_e	Number of seven IADL difficulties
+p_adltot6	Number of six ADL difficulties
+p_nagi10	Number of ten mobility difficulties
+p_leg_closed	One-leg stand time (eyes closed)
+p_leg_open	One-leg stand time (eyes open)
+p_grip_right	Right-hand grip strength
+p_chr10sec	Ten-times chair rise time
+p_gait_speed	Usual gait speed
+p_adlwa	Wallace three-item ADL count
+p_shlt	Self-rated health
+p_sight	Self-rated eyesight
+p_hearing	Self-rated hearing
+p_slfmem	Self-rated memory
+p_balancea	Highest balance test level

@@ -1,0 +1,95 @@
+pvarname	pvardesc
+p_bmi	Body mass index
+p_dbp	Diastolic blood pressure
+p_height	Height
+p_knee_height	Knee height
+p_pulse	Resting pulse rate
+p_sbp	Systolic blood pressure
+p_arm_length	Upper arm length
+p_waist	Waist circumference
+p_weight	Weight
+p_crp	C-reactive protein
+p_cystatin_c	Cystatin C
+p_hba1c	Glycated haemoglobin (HbA1c)
+p_hematocrit	Haematocrit
+p_hemoglobin	Haemoglobin
+p_mcv	Mean corpuscular volume
+p_platelets	Platelet count
+p_wbc	White blood cell count
+p_glucose	Blood glucose
+p_bun	Blood urea nitrogen
+p_creatinine	Creatinine
+p_hdl	HDL cholesterol
+p_ldl	LDL cholesterol
+p_non_hdl	Non-HDL cholesterol
+p_total_cholesterol	Total cholesterol
+p_tc_hdl_ratio	Total cholesterol to HDL ratio
+p_tg_hdl_ratio	Triglyceride to HDL ratio
+p_triglycerides	Triglycerides
+p_uric_acid	Uric acid
+p_mean_arterial_pressure	Estimated mean arterial pressure
+p_pulse_pressure	Pulse pressure
+p_three_word_delayed	Delayed three-word recall
+p_delayed_recall_single	Delayed word recall (single-trial procedure)
+p_delayed_recall_multi	Delayed word recall (three learning trials)
+p_cesd10	Depressive symptoms score (CESD-10)
+p_episodic_memory_single	Episodic memory mean score (single-trial word recall)
+p_immediate_recall	First immediate word recall
+p_cognition21_single	Global cognition score (single-trial learning)
+p_three_word_immediate	Immediate three-word recall
+p_mmse_total	MMSE total cognition score
+p_mental_intactness11	Mental intactness total score
+p_proxy_decline_signs	Number of proxy-reported cognitive decline signs
+p_number_series_start	Number series reasoning score (starting items)
+p_object_naming	Object naming score
+p_proxy_iqcode	Proxy-reported cognitive change mean score
+p_serial7	Serial sevens correct
+p_place_orientation	Spatial orientation score
+p_three_command	Three-step command score
+p_time_orientation	Time orientation
+p_frailty32	32-item frailty index (harmonized)
+p_mobility9_count	Number of difficulties in nine activities
+p_peak_flow	Maximum peak expiratory flow
+p_waist_height_ratio	Waist-to-height ratio
+p_chair_stand_time	Five-times chair stand time
+p_grip_relative	Grip strength normalized to body weight
+p_grip	Maximum grip strength
+p_grip_left	Maximum left-hand grip strength
+p_grip_right	Maximum right-hand grip strength
+p_adl_count	Number of ADL difficulties
+p_iadl_count	Number of IADL difficulties
+p_balance_semi_tandem	Semi-tandem stand time
+p_balance_full_tandem	Tandem stand time (capped at 30 s)
+p_gait_speed	Usual gait speed
+p_chair_stand_completed	Completed five chair stands
+p_function_indoor_walk	Difficulty walking indoors
+p_function_telephone	Difficulty using a telephone
+p_function_bathing	Difficulty bathing
+p_function_bed_transfer	Difficulty getting in or out of bed
+p_function_continence	Difficulty maintaining continence
+p_function_dressing	Difficulty dressing
+p_function_eating	Difficulty eating
+p_function_toileting	Difficulty using the toilet
+p_function_cooking	Difficulty cooking
+p_function_housework	Difficulty doing housework
+p_function_medication	Difficulty taking medication
+p_function_money	Difficulty managing money
+p_function_shopping	Difficulty shopping
+p_self_rated_health	Self-rated health
+p_distance_vision	Distance vision
+p_hearing	Hearing
+p_near_vision	Near vision
+p_mobility_01	Difficulty running 1 km
+p_mobility_02	Difficulty walking 1 km
+p_mobility_03	Difficulty walking 100 m
+p_mobility_04	Difficulty standing up
+p_mobility_05	Difficulty climbing stairs
+p_mobility_06	Difficulty stooping or kneeling
+p_mobility_07	Difficulty raising arms
+p_mobility_08	Difficulty lifting heavy objects
+p_mobility_09	Difficulty picking up a coin
+p_phrase_repeat	Correct phrase repetition
+p_read_command	Correct execution of written command
+p_sentence	Correct sentence production
+p_drawing	Correct figure copying
+p_self_rated_memory	Self-rated memory

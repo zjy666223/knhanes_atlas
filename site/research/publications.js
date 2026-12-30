@@ -135,7 +135,7 @@
         preview.append(full);
         status.textContent = 'Loading figure…';
       } else {
-        actions.append(link('Download complete workbook', catalog.workbook.file, catalog.workbook.sha256, 'Supplementary_Tables_KNHANES.xlsx'));
+        actions.append(link('Download atlas workbook', catalog.workbook.file, catalog.workbook.sha256, 'Supplementary_Tables_KNHANES.xlsx'));
         status.textContent = 'Loading complete table…';
         let data = cachedId === item.id ? cachedTable : null;
         if (!data) {

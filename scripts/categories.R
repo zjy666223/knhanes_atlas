@@ -79,3 +79,4 @@ group_en <- c(
   '疾病负担'='Disease burden', '综合健康指标'='Composite health indices', '认知与心理'='Cognition & mental health',
   '认知与情绪'='Cognition & mood', '身体功能'='Physical function', '身体功能与日常活动'='Physical function & daily activities')
 to_group <- function(x) { y <- unname(group_en[x]); stopifnot(!anyNA(y)); y }
+group_en <- c(group_en, '其他身体功能'='Other physical function','口腔健康'='Oral health','基本日常活动（ADL）'='Activities of daily living','工具性活动（IADL）'='Instrumental activities of daily living','总体健康'='General health','感官功能'='Sensory function','慢病分项'='Chronic conditions','残疾分项'='Disabilities','活动能力分项'='Mobility','疼痛部位与程度'='Pain location and severity','跌倒与骨折'='Falls and fractures','其他疾病史'='Other medical history','跌倒与损伤'='Falls and injuries','疼痛'='Pain','自评健康'='Self-rated health')

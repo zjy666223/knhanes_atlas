@@ -1,14 +1,14 @@
 {
   "name": "knhanes_atlas",
-  "built_utc": "2026-12-14T09:05:49.190380+00:00",
+  "built_utc": "2026-12-30T02:04:16.580784+00:00",
   "format": "Shinylive for R",
-  "application_sha256": "efda5f16b29e9eac480d54daeaeeb31312d82a445d543070fed4d8caabb20ee2",
-  "homepage_sha256": "e382299ae9c39bf7be901d6470cea813c2a90878c06d319cafcf38407670317b",
+  "application_sha256": "f66d0fb923461f71090c48507401bc3f7ee7a029d175717b44acff716a700092",
+  "homepage_sha256": "5868951b6ef222e6725999b3212130c1c4dcf2baab2a253999a8c2194f267859",
   "loader_sha256": "a6f7f024bd3b211e3bb2a428281cfded4a2654d92cde29716ee7e1133e84d90c",
   "publications": {
     "figures": 20,
-    "tables": 16,
-    "catalog_sha256": "a9d00248e15cc8ea80ac875eee80b7449d61c17c848ec11e9607b8162065e42a"
+    "tables": 14,
+    "catalog_sha256": "12affed8648118c534df5eaa787fb995f5ee4a0b190f5654dd30a19cb9b742b3"
   },
   "runtime_sha256": "5df459fb222d332e358cf08e4019c0e114398579ed8c62242bfcceeda81222ba",
   "package_archives": [
@@ -422,37 +422,37 @@
       "id": "knhanes",
       "name": "KNHANES",
       "design": "Cross-sectional",
-      "pairs": 48202,
-      "coefficients": 63159,
+      "pairs": 47721,
+      "coefficients": 62298,
       "exposures": 509,
       "phenotypes": 177,
-      "pair_BY": 9688,
-      "pair_bonferroni": 4942,
-      "version": "e4b4f1e85cbe7002"
+      "pair_BY": 9461,
+      "pair_bonferroni": 4788,
+      "version": "453bca4d1bf4b75f"
     },
     {
       "id": "charls",
       "name": "CHARLS",
       "design": "Longitudinal",
-      "pairs": 14000,
-      "coefficients": 19215,
-      "exposures": 315,
-      "phenotypes": 69,
-      "pair_BY": 271,
-      "pair_bonferroni": 120,
-      "version": "19ed64139627276c"
+      "pairs": 21234,
+      "coefficients": 28478,
+      "exposures": 324,
+      "phenotypes": 94,
+      "pair_BY": 590,
+      "pair_bonferroni": 206,
+      "version": "10afa9d1b789c639"
     },
     {
       "id": "elsa",
       "name": "ELSA",
       "design": "Longitudinal",
-      "pairs": 46825,
-      "coefficients": 65253,
-      "exposures": 975,
-      "phenotypes": 82,
-      "pair_BY": 1767,
-      "pair_bonferroni": 901,
-      "version": "abe938b59661885b"
+      "pairs": 49772,
+      "coefficients": 68098,
+      "exposures": 985,
+      "phenotypes": 85,
+      "pair_BY": 1962,
+      "pair_bonferroni": 992,
+      "version": "fcf93e8e1882519e"
     }
   ]
 }

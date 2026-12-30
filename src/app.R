@@ -48,13 +48,13 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
         div(class="variable-map", `data-src`=paste0("data/variable_map.json?v=", map_version),
           p("Variable groups of each atlas are listed in the E and P catalogs.")),
         h2("Overview"),
-        p("This site presents three exposure–phenotype association atlases: a cross-sectional atlas of Korean adults (KNHANES) and two longitudinal atlases of middle-aged and older adults in China (CHARLS) and England (ELSA). Each atlas tests every eligible exposure against every quantitative phenotype in a single-exposure model and corrects for multiple testing with the Benjamini–Yekutieli (BY) and Bonferroni procedures."),
+        p("This site presents three exposure–phenotype association atlases: a cross-sectional atlas of Korean adults (KNHANES) and two longitudinal atlases of middle-aged and older adults in China (CHARLS) and England (ELSA). Each atlas tests eligible exposure–phenotype pairs in a single-exposure model and corrects for multiple testing with the Benjamini–Yekutieli (BY) and Bonferroni procedures."),
         cohort_table,
         h2("Using the atlas"),
         p("Choose a cohort at the top of the page, then browse by phenotype, exposure or exposure group. Search the selectors, switch plot tabs, sort and search the summary tables, or download the results. The exposure and phenotype catalogs list all analysed variables of the selected cohort."),
         h2("Analysis definitions"),
         tags$ul(lapply(seq_len(nrow(cohorts)), function(i) tags$li(tags$b(cohorts$name[i]), ": ", cohorts$model[i], ". ", cohorts$sig_note[i]))),
-        p("Phenotypes are standardized, so coefficients are in phenotype standard deviations per exposure contrast. In the longitudinal atlases each participant contributes the earliest eligible exposure measurement and the next valid phenotype measurement. Model comparison plots show the comparison model on the x axis and the main model on the y axis. ΔR² is the additional variance explained by the exposure beyond covariates; it is reported for all three atlases."),
+        p("Coefficients are in standard deviations for quantitative phenotypes and log odds for binary and ordinal phenotypes. In the longitudinal atlases each participant contributes the earliest eligible exposure measurement and the next valid phenotype measurement. Model comparison plots show the comparison model on the x axis and the main model on the y axis. ΔR² denotes the increment beyond covariates in R² for quantitative outcomes and pseudo-R² for binary or ordinal outcomes."),
         p("Exposures and phenotypes of all three atlases are grouped by the exposome domains of Vermeulen et al. (Science 2020). In CHARLS and ELSA the subdomains of the variable catalogues were merged into exposure groups and organ-system phenotype groups that follow the KNHANES atlas. Variable labels and categories of CHARLS and ELSA were translated into English from those catalogues."),
         h2("Data and software"),
         p(a("ZJR analysis software", href="https://github.com/zjy666223/ZJR")),
@@ -73,7 +73,7 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
             tabsetPanel(type = "tabs",
                 tabPanel("-log(P) vs. Exposure Group", plot_hint(FALSE), iplot("by_phenotype_manhattan_plot"),
                          p(class="plot-note", "Each row is an exposure group, ordered by its strongest association; each point is one exposure coefficient.")),
-                tabPanel("Effect Sizes", plotOutput("by_phenotype_effect_size", height="auto"), p(class="plot-note", "Absolute standardized coefficients by exposure group.")),
+                tabPanel("Effect Sizes", plotOutput("by_phenotype_effect_size", height="auto"), p(class="plot-note", "Absolute coefficients by exposure group.")),
                 tabPanel("R^2", plotOutput("by_phenotype_r2_plot", height="420px")),
                 tabPanel("-log(P) vs. Effect Size", plot_hint(), iplot("by_phenotype_volcano_plot", "480px", zoom=TRUE),
                          p(class="plot-note", "Shaded background: all coefficients of the same phenotype category.")),
@@ -152,13 +152,13 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
     h1("Results, figures and tables"),
     h3("Summary results"),
     tags$ul(lapply(seq_len(nrow(cohorts)), function(i)
-      tags$li(a(paste(cohorts$name[i], "associations (CSV, gzip)"), href=paste0("research/data/", cohorts$id[i], "_associations.csv.gz"), download=NA)))),
+      tags$li(a(paste(cohorts$name[i], "associations (CSV, gzip)"), href=paste0("research/data/", cohorts$id[i], "_associations.csv.gz?v=",cohorts$version[i]), download=NA)))),
     p(a("Browse all figures and tables", href="research/index.html", target="_blank")),
-    h3("Study figures"),
+    h3("Archived figures · before pair exclusions"),
     selectInput("figure", "Select a figure", choices=setNames(seq_len(nrow(figure_files)),figure_files$title)),
     uiOutput("figure_preview"),
-    h3("KNHANES study tables"),
-    p(a("Download complete workbook", href="research/tables/Supplementary_Tables_KNHANES.xlsx", download="Supplementary_Tables_KNHANES.xlsx")),
+    h3("Three-cohort tables"),
+    p(a("Download atlas workbook", href="research/tables/Supplementary_Tables_KNHANES.xlsx", download="Supplementary_Tables_KNHANES.xlsx")),
     selectInput("publication_table", "Select a table", choices=setNames(seq_len(nrow(table_files)), paste(table_files$label, table_files$title, sep=" · "))),
     uiOutput("publication_table_preview")
   ))
@@ -236,7 +236,7 @@ plot_adjusted_r2_cdf <- function(to_plot) {
     scale_x_log10(breaks=10^(-5:-1), labels=c("≤0.001%", "0.01%", "0.1%", "1%", "10%")) +
     scale_y_continuous(labels=scales::label_percent()) +
     scale_color_manual(values=sig_colors, breaks=names(sig_colors), labels=unname(sig_labels), drop=FALSE) +
-    study_theme() + xlab("Additional variance explained by the exposure (ΔR², log scale)") + ylab("Cumulative share of pairs")
+    study_theme() + xlab("Increment in R² or pseudo-R² (log scale)") + ylab("Cumulative share of pairs")
 }
 
 volcano_data <- function(rows, target) {
@@ -256,7 +256,7 @@ plot_volcano <- function(pts, bg=NULL, zoom=NULL, label_col="evardesc") {
   if (nrow(top)) p <- p + geom_text(data=top, aes(label=short(.data[[label_col]], 28)), size=3.4, vjust=-.9,
     color=study_colors[["ink"]], check_overlap=TRUE)
   if (!is.null(zoom)) p <- p + coord_cartesian(xlim=zoom$x, ylim=zoom$y)
-  p + study_theme() + xlab("Standardized coefficient β (SD per contrast)") + ylab("−log10 P (capped at 20)")
+  p + study_theme() + xlab("Coefficient β per contrast") + ylab("−log10 P (capped at 20)")
 }
 
 estimate_data <- function(rows, target) {
@@ -317,7 +317,7 @@ plot_effect_size_box <- function(to_plot) {
   ggplot(to_plot, aes(y=ecategory, x=abs(estimate), fill=sig_levels, color=sig_levels)) +
     geom_boxplot(outlier.size=.8, outlier.alpha=.5, alpha=.35, linewidth=.45, width=.72,
       position=position_dodge2(preserve="single")) +
-    ylab(NULL) + xlab("Absolute standardized coefficient |β|") +
+    ylab(NULL) + xlab("Absolute coefficient |β|") +
     study_sig_fill() + study_sig_color() + guides(color="none") + study_theme() +
     theme(panel.grid.major.y=element_blank(), axis.text.y=element_text(size=11.5, color=study_colors[["ink"]]))
 }
@@ -330,7 +330,7 @@ plot_context <- function(to_plot, focus) {
   ggplot(to_plot, aes(y=cat_subcat, x=estimate, fill=col)) +
     geom_vline(xintercept=0, color="#9AA6B2", linewidth=.4, linetype="dashed") +
     geom_density_ridges(scale=1.8, alpha=.9, color="white", linewidth=.35, rel_min_height=.005) +
-    study_theme() + ylab(NULL) + xlab("Standardized coefficient β (BY q < 0.05)") + study_context_fill() +
+    study_theme() + ylab(NULL) + xlab("Coefficient β (BY q < 0.05)") + study_context_fill() +
     theme(legend.position="none", panel.grid.major.y=element_blank(), axis.text.y=element_text(size=11.5, color=study_colors[["ink"]]))
 }
 
