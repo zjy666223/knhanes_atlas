@@ -13,6 +13,8 @@ def build():
     catalog = json.loads((SITE / 'publications.json').read_text())
     figures, tables = catalog['figures'], catalog['tables']
     version = sha256((SITE / 'publications.json').read_bytes()).hexdigest()[:16]
+    (ROOT / 'src/data/publication_versions.json').write_text(json.dumps({
+        'catalog': version, 'workbook': catalog['workbook']['sha256'][:16]}) + '\n')
     contents = []
     for group in ['Main figures', 'Extended Data figures', 'Supplementary figures', 'Cross-cohort figures', 'Tables', 'Supplementary tables']:
         items = [item for item in figures + tables if item['group'] == group]

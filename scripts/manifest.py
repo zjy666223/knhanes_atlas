@@ -36,7 +36,7 @@ manifest = {
     "active_package_archives": active_packages,
     "startup_package_bytes": sum((SITE / "shinylive/webr" / p).stat().st_size for p in active_packages),
     "cohorts": [{k: c[k] for k in ("id", "name", "design", "pairs", "coefficients", "exposures",
-                 "phenotypes", "pair_BY", "pair_bonferroni", "version")} for c in cohorts],
+                 "phenotypes", "pair_BY", "pair_bonferroni", "coefficient_BY", "coefficient_bonferroni", "version")} for c in cohorts],
 }
 (SITE / "build.json").write_text(json.dumps(manifest, indent=2) + "\n")
 files = [p for p in SITE.rglob("*") if p.is_file() and not any(x.startswith("._") for x in p.parts)]

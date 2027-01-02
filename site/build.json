@@ -1,14 +1,14 @@
 {
   "name": "knhanes_atlas",
-  "built_utc": "2026-12-30T02:04:16.580784+00:00",
+  "built_utc": "2027-01-02T15:21:45.943608+00:00",
   "format": "Shinylive for R",
-  "application_sha256": "f66d0fb923461f71090c48507401bc3f7ee7a029d175717b44acff716a700092",
-  "homepage_sha256": "5868951b6ef222e6725999b3212130c1c4dcf2baab2a253999a8c2194f267859",
+  "application_sha256": "44879776d63e0a79aa560ff49fbe4e2677622ea45d012809240155cb98314fa0",
+  "homepage_sha256": "a4e21d4708b814fba47e8c08d4f67c99108570d57b09b62d266053809eea6bf0",
   "loader_sha256": "a6f7f024bd3b211e3bb2a428281cfded4a2654d92cde29716ee7e1133e84d90c",
   "publications": {
-    "figures": 20,
+    "figures": 21,
     "tables": 14,
-    "catalog_sha256": "12affed8648118c534df5eaa787fb995f5ee4a0b190f5654dd30a19cb9b742b3"
+    "catalog_sha256": "dc2648ea9c05bf7a0b6ba012b4520d90e65a99d4f77f18bb13f544fd1fa3260c"
   },
   "runtime_sha256": "5df459fb222d332e358cf08e4019c0e114398579ed8c62242bfcceeda81222ba",
   "package_archives": [
@@ -423,12 +423,14 @@
       "name": "KNHANES",
       "design": "Cross-sectional",
       "pairs": 47721,
-      "coefficients": 62298,
+      "coefficients": 62829,
       "exposures": 509,
       "phenotypes": 177,
-      "pair_BY": 9461,
-      "pair_bonferroni": 4788,
-      "version": "453bca4d1bf4b75f"
+      "pair_BY": 9527,
+      "pair_bonferroni": 4860,
+      "coefficient_BY": 10186,
+      "coefficient_bonferroni": 5022,
+      "version": "19245d06e1c57f7a"
     },
     {
       "id": "charls",
@@ -438,9 +440,11 @@
       "coefficients": 28478,
       "exposures": 324,
       "phenotypes": 94,
-      "pair_BY": 590,
-      "pair_bonferroni": 206,
-      "version": "10afa9d1b789c639"
+      "pair_BY": 582,
+      "pair_bonferroni": 242,
+      "coefficient_BY": 644,
+      "coefficient_bonferroni": 282,
+      "version": "913387a04180306e"
     },
     {
       "id": "elsa",
@@ -450,9 +454,11 @@
       "coefficients": 68098,
       "exposures": 985,
       "phenotypes": 85,
-      "pair_BY": 1962,
-      "pair_bonferroni": 992,
-      "version": "fcf93e8e1882519e"
+      "pair_BY": 2029,
+      "pair_bonferroni": 1013,
+      "coefficient_BY": 2338,
+      "coefficient_bonferroni": 993,
+      "version": "88174ee47cf45504"
     }
   ]
 }

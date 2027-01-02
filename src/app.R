@@ -20,6 +20,8 @@ cohorts <- jsonlite::fromJSON("data/cohorts.json")
 cohort_choices <- setNames(cohorts$id, paste0(cohorts$name, " (", cohorts$design, ")"))
 figure_files <- jsonlite::fromJSON("data/figures.json")
 table_files <- jsonlite::fromJSON("data/tables.json")
+release <- jsonlite::fromJSON("data/publication_versions.json")
+research_page <- paste0("research/index.html?v=", release$catalog)
 fmt <- function(x) format(x, big.mark=",", scientific=FALSE, trim=TRUE)
 # Interactive plot output: hover cards, click to open, optional drag-to-zoom.
 iplot <- function(id, height="auto", zoom=FALSE) {
@@ -48,14 +50,14 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
         div(class="variable-map", `data-src`=paste0("data/variable_map.json?v=", map_version),
           p("Variable groups of each atlas are listed in the E and P catalogs.")),
         h2("Overview"),
-        p("This site presents three exposure–phenotype association atlases: a cross-sectional atlas of Korean adults (KNHANES) and two longitudinal atlases of middle-aged and older adults in China (CHARLS) and England (ELSA). Each atlas tests eligible exposure–phenotype pairs in a single-exposure model and corrects for multiple testing with the Benjamini–Yekutieli (BY) and Bonferroni procedures."),
+        p("This site presents three exposure–phenotype association atlases: a cross-sectional atlas of participants in the Korean national survey (KNHANES) and two longitudinal atlases of middle-aged and older adults in China (CHARLS) and England (ELSA). Each atlas tests eligible exposure–phenotype pairs in a single-exposure model and corrects for multiple testing with the Benjamini–Yekutieli (BY) and Bonferroni procedures."),
         cohort_table,
         h2("Using the atlas"),
-        p("Choose a cohort at the top of the page, then browse by phenotype, exposure or exposure group. Search the selectors, switch plot tabs, sort and search the summary tables, or download the results. The exposure and phenotype catalogs list all analysed variables of the selected cohort."),
+        p("Choose a cohort at the top of the page, then browse by phenotype, exposure or exposure group. Search the selectors, switch plot tabs, sort and search the summary tables, or download the results. Counts in the overview and sidebars refer to exposure–phenotype pairs. Each regression coefficient has its own P value and adjusted significance. A categorical exposure can contribute several coefficients to one pair."),
         h2("Analysis definitions"),
         tags$ul(lapply(seq_len(nrow(cohorts)), function(i) tags$li(tags$b(cohorts$name[i]), ": ", cohorts$model[i], ". ", cohorts$sig_note[i]))),
-        p("Coefficients are in standard deviations for quantitative phenotypes and log odds for binary and ordinal phenotypes. In the longitudinal atlases each participant contributes the earliest eligible exposure measurement and the next valid phenotype measurement. Model comparison plots show the comparison model on the x axis and the main model on the y axis. ΔR² denotes the increment beyond covariates in R² for quantitative outcomes and pseudo-R² for binary or ordinal outcomes."),
-        p("Exposures and phenotypes of all three atlases are grouped by the exposome domains of Vermeulen et al. (Science 2020). In CHARLS and ELSA the subdomains of the variable catalogues were merged into exposure groups and organ-system phenotype groups that follow the KNHANES atlas. Variable labels and categories of CHARLS and ELSA were translated into English from those catalogues."),
+        p("Coefficients are in standard deviations for quantitative phenotypes and log odds for binary and ordinal phenotypes. In the longitudinal atlases each participant contributes the earliest eligible exposure measurement and the next valid phenotype measurement. Model comparison plots show the comparison model on the x axis and the main model on the y axis. In CHARLS, indoor walking difficulty was measured at follow-up only and is excluded from the baseline comparison. ΔR² denotes the increment beyond covariates in R² for quantitative outcomes and pseudo-R² for binary or ordinal outcomes."),
+        p("Exposures and phenotypes of all three atlases are grouped by the exposome domains of Vermeulen et al. (Science 2020). The variable map and browser use the groups in Supplementary Tables 2 and 3."),
         h2("Data and software"),
         p(a("ZJR analysis software", href="https://github.com/zjy666223/ZJR")),
         p(a("Data and figure downloads", href="#", onclick="$('a[data-value=\"Downloads\"]').tab('show');return false;"))
@@ -78,7 +80,7 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
                 tabPanel("-log(P) vs. Effect Size", plot_hint(), iplot("by_phenotype_volcano_plot", "480px", zoom=TRUE),
                          p(class="plot-note", "Shaded background: all coefficients of the same phenotype category.")),
                 tabPanel("Globe", plotOutput("by_phenotype_globe_plot", height="560px"),
-                        p(class="plot-note", "Nodes are exposure measurements associated with the phenotype (Bonferroni). Edges show exposure correlations with |r| > 0.25 and Bonferroni P < 0.05; up to 100 strongest edges are displayed. Available for KNHANES."),
+                        p(class="plot-note", "Nodes are measurements of exposures with Bonferroni-significant pair tests for the selected phenotype. Edges show exposure correlations with |r| > 0.25 and Bonferroni P < 0.05; up to 100 strongest edges are displayed. Available for KNHANES."),
                         h3("Globe Abbreviation Legend"),
                          DTOutput("by_phenotype_globe_legend_table")),
                 tabPanel("Model comparison", plot_hint(), iplot("by_phenotype_estimate_plot", "480px", zoom=TRUE))
@@ -86,7 +88,7 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
             h3("Summary Statistics"),
             reactableOutput("by_phenotype_table"),
             downloadButton("by_phenotype_table_download", "Download Summary Statistics"),
-            h3("Similar Phenotypes"), p("Association-profile Pearson correlation; coefficients with P ≥ 0.10 set to zero, with at least 20 shared coefficients."),
+            h3("Similar Phenotypes"), p("Pearson correlation across at least 20 shared exposure contrasts. Coefficients with P ≥ 0.10 are set to zero. Missing estimates are excluded."),
             reactableOutput("exposure_corr_table")
         )
     ),
@@ -111,7 +113,7 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
                h3("Summary Statistics"),
                reactableOutput("by_exposure_table"),
                downloadButton("by_exposure_table_download", "Download Summary Statistics"),
-               h3("Similar Exposures"), p("Association-profile similarity. Profiles are defined for each exposure contrast."),
+               h3("Similar Exposures"), p("Pearson correlation across at least 20 shared phenotypes for each exposure contrast. Coefficients with P ≥ 0.10 are set to zero. Missing estimates are excluded."),
                reactableOutput("phenotype_corr_table")
              )
     ),
@@ -153,12 +155,12 @@ ui <- navbarPage("Exposome–Phenome Atlas", id = "main_nav",
     h3("Summary results"),
     tags$ul(lapply(seq_len(nrow(cohorts)), function(i)
       tags$li(a(paste(cohorts$name[i], "associations (CSV, gzip)"), href=paste0("research/data/", cohorts$id[i], "_associations.csv.gz?v=",cohorts$version[i]), download=NA)))),
-    p(a("Browse all figures and tables", href="research/index.html", target="_blank")),
-    h3("Archived figures · before pair exclusions"),
+    p(a("Browse all figures and tables", href=research_page, target="_blank")),
+    h3("Figures"),
     selectInput("figure", "Select a figure", choices=setNames(seq_len(nrow(figure_files)),figure_files$title)),
     uiOutput("figure_preview"),
     h3("Three-cohort tables"),
-    p(a("Download atlas workbook", href="research/tables/Supplementary_Tables_KNHANES.xlsx", download="Supplementary_Tables_KNHANES.xlsx")),
+    p(a("Download atlas workbook", href=paste0("research/tables/Supplementary_Tables_KNHANES.xlsx?v=",release$workbook), download="Supplementary_Tables_KNHANES.xlsx")),
     selectInput("publication_table", "Select a table", choices=setNames(seq_len(nrow(table_files)), paste(table_files$label, table_files$title, sep=" · "))),
     uiOutput("publication_table_preview")
   ))
@@ -180,7 +182,8 @@ tip_html <- function(rows, title, sub, action) {
   paste0("<div class='tt-title'>", esc(title), "</div><div class='tt-sub'>", esc(sub), "</div>",
     "<div class='tt-contrast'>", esc(rows$comparison), "</div><table>",
     "<tr><td>β (95% CI)</td><td>", sprintf("%.3f (%.3f, %.3f)", rows$estimate, rows$ci_low, rows$ci_high), "</td></tr>",
-    "<tr><td>P</td><td>", fmt_p(rows$p.value), "</td></tr><tr><td>BY q</td><td>", fmt_p(rows$q), "</td></tr>", r2,
+    "<tr><td>P</td><td>", fmt_p(rows$p.value), "</td></tr><tr><td>Coefficient BY q</td><td>", fmt_p(rows$q), "</td></tr>",
+    "<tr><td>Pair BY q</td><td>", fmt_p(rows$pair_q), "</td></tr>", r2,
     "<tr><td>N</td><td>", format(rows$n, big.mark=","), "</td></tr></table>",
     "<div class='tt-sig sig-", as.integer(rows$sig_levels), "'>", unname(sig_labels[as.character(rows$sig_levels)]), "</div>",
     "<div class='tt-action'>", action, "</div>")
@@ -260,7 +263,7 @@ plot_volcano <- function(pts, bg=NULL, zoom=NULL, label_col="evardesc") {
 }
 
 estimate_data <- function(rows, target) {
-  rows <- rows |> filter(!is.na(estimate_alt))
+  rows <- rows |> filter(!is.na(estimate_alt), pvarname != "p_function_indoor_walk")
   validate(need(nrow(rows) > 0, "No model comparison available for this selection."))
   with_tips(rows, target) |> mutate(x=estimate_alt, y=estimate) |> arrange(sig_levels)
 }
@@ -282,7 +285,7 @@ reactable_tibble <- function(meta_obj) {
   meta_obj |> transmute(p_description=pvardesc, e_description=evardesc, comparison,
     effect.size=estimate, ci_low, ci_high, r.squared=r2,
     p.value, BY=q, Bonferroni=bonferroni_p, sig_levels=as.character(sig_levels),
-    total_sample_size=n, n_years, exposure_id=evarname, phenotype_id=pvarname, pair_id)
+    total_sample_size=n, n_years, exposure_id=evarname, phenotype_id=pvarname, pair_id, pair_p, pair_BY_q=pair_q, pair_bonferroni_p)
 }
 
 sig_badge <- function(value) {
@@ -308,7 +311,8 @@ reactable_summary_stats <- function(meta_obj) {
       Bonferroni=colDef(show=FALSE),sig_levels=colDef(name="Significance",minWidth=150, cell=sig_badge),
       total_sample_size=colDef(name="N",format=colFormat(separators=TRUE)),
       n_years=colDef(name="Years",show=any(!is.na(display$n_years))),
-      exposure_id=colDef(show=FALSE),phenotype_id=colDef(show=FALSE),pair_id=colDef(show=FALSE)))
+      exposure_id=colDef(show=FALSE),phenotype_id=colDef(show=FALSE),pair_id=colDef(show=FALSE),
+      pair_p=colDef(show=FALSE),pair_BY_q=colDef(show=FALSE),pair_bonferroni_p=colDef(show=FALSE)))
 }
 
 plot_effect_size_box <- function(to_plot) {
@@ -384,7 +388,7 @@ server <- function(input, output, session) {
       d <- D()
       q <- pending()
       sel_p <- if (!is.null(q$phenotype) && q$phenotype %in% d$pvars$pvarname) q$phenotype else if ("p_bmi" %in% d$pvars$pvarname) "p_bmi" else d$pvars$pvarname[1]
-      top_e <- d$assoc |> filter(pair_sig_levels == "Bonf.<0.05") |> count(evarname, sort=TRUE)
+      top_e <- d$assoc |> filter(pair_bonferroni_p < 0.05) |> distinct(pair_id, evarname) |> count(evarname, sort=TRUE)
       sel_e <- if (!is.null(q$exposure) && q$exposure %in% d$evars$evarname) q$exposure else if (nrow(top_e)) top_e$evarname[1] else d$evars$evarname[1]
       sel_g <- if (!is.null(q$group) && q$group %in% d$groups) q$group else d$groups[1]
       updateSelectInput(session, "pvarname", choices=setNames(d$pvars$pvarname, d$pvars$pvardesc_selector), selected=sel_p)
@@ -432,8 +436,8 @@ server <- function(input, output, session) {
       card <- function(value, label, cls="") div(class=paste("stat-card", cls), div(class="stat-value", value), div(class="stat-label", label))
       div(class="stat-cards",
         card(fmt(nrow(pairs)), "pairs tested"),
-        card(fmt(sum(pairs$pair_sig_levels != "> BY & Bonf.")), "BY q < 0.05", "by"),
-        card(fmt(sum(pairs$pair_sig_levels == "Bonf.<0.05")), "Bonferroni", "bonf"),
+        card(fmt(sum(pairs$pair_q < 0.05)), "BY q < 0.05", "by"),
+        card(fmt(sum(pairs$pair_bonferroni_p < 0.05)), "Bonferroni", "bonf"),
         if (any(!is.na(pairs$r2))) card(sprintf("%.2f%%", 100 * max(pairs$r2, na.rm=TRUE)), "largest ΔR²"))
     }
     output$pheno_stats <- renderUI(stat_cards(P_rows()))
@@ -502,13 +506,13 @@ server <- function(input, output, session) {
     output$by_phenotype_globe_plot <- renderPlot({
       d <- D()
       validate(need(!is.null(d$edges), paste0("Exposure correlation networks are not available for ", info()$name, ".")))
-      ids <- P_rows() |> filter(sig_levels == "Bonf.<0.05") |> pull(evarname) |> unique()
+      ids <- P_rows() |> filter(pair_bonferroni_p < 0.05) |> pull(evarname) |> unique()
       validate(need(length(ids) > 0, "No exposures pass the Bonferroni threshold for this phenotype."))
       exposome_globe_plot(globe_data(d, ids))
     })
     output$by_phenotype_globe_legend_table <- renderDT({
       d <- D(); req(!is.null(d$edges))
-      ids <- P_rows() |> filter(sig_levels == "Bonf.<0.05") |> pull(evarname) |> unique()
+      ids <- P_rows() |> filter(pair_bonferroni_p < 0.05) |> pull(evarname) |> unique()
       legend <- globe_data(d, ids)$nodes |> select(Abbreviation=abbr, Exposure=label, Category=category)
       datatable(legend, rownames=FALSE, class="compact", options=list(pageLength=10))
     })
@@ -607,8 +611,8 @@ server <- function(input, output, session) {
       req(input$publication_table)
       t <- table_files[as.integer(input$publication_table),]
       tagList(p(a("Download Excel", href=paste0("research/", t$file, "?v=", substr(t$sha256, 1, 16)), download=t$source_file), " · ",
-        a("Open table preview", href=paste0("research/index.html#", t$id), target="_blank")),
-        tags$iframe(`data-atlas-src`=paste0("research/index.html?embedded=1#", t$id), title=t$label,
+        a("Open table preview", href=paste0(research_page, "#", t$id), target="_blank")),
+        tags$iframe(`data-atlas-src`=paste0(research_page, "&embedded=1#", t$id), title=t$label,
           style="width:100%;height:800px;border:0;", loading="lazy"))
     })
 }

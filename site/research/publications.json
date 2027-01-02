@@ -5,117 +5,131 @@
       "group": "Main figures",
       "kind": "figure",
       "label": "Figure 1",
-      "title": "Archive · Study design and analytical workflow",
-      "legend": [],
+      "title": "Study design and analytical workflow",
+      "legend": [
+        "The vibration-of-effects panel retains the earlier estimates."
+      ],
       "file": "figures/Figure_1.png",
       "preview": "figures/Figure_1.png",
       "source_file": "Figure 1.png",
-      "sha256": "3fd17ea75a3d5610092ab902db020ce4bcd3a3bab41d16c4a1210a3c27b14dd9",
-      "preview_sha256": "3fd17ea75a3d5610092ab902db020ce4bcd3a3bab41d16c4a1210a3c27b14dd9"
+      "sha256": "aa4d58267571b8ec12c17fc2037fd51e234c3e57b51e4d0650b3c06688474759",
+      "preview_sha256": "aa4d58267571b8ec12c17fc2037fd51e234c3e57b51e4d0650b3c06688474759"
     },
     {
       "id": "figure-2",
       "group": "Main figures",
       "kind": "figure",
       "label": "Figure 2",
-      "title": "Archive · Exposure–phenotype associations across phenotype groups",
-      "legend": [],
+      "title": "Exposure–phenotype associations by category",
+      "legend": [
+        "Counts refer to regression coefficients. Categorical exposures can contribute multiple contrasts."
+      ],
       "file": "figures/Figure_2.pdf",
       "preview": "figures/Figure_2.png",
       "source_file": "Figure 2.pdf",
-      "sha256": "c726f8fd84ddd40fd91739d62cd565375042f375104ec10662ecaa04bc957360",
-      "preview_sha256": "c7aef298b90958903add64e21e7acbe4b8c264661ac2ce62ccc457020222bd81"
+      "sha256": "b9a31a4287592320da1447f51554d6d19d90d0adfcfa47f498c6874b11c7df7b",
+      "preview_sha256": "a568c63d5c4e90d702b3ff90c0777e245624cb802370460d60bfb1348d784937"
     },
     {
       "id": "figure-3",
       "group": "Main figures",
       "kind": "figure",
       "label": "Figure 3",
-      "title": "Archive · Atlas of standardized exposure–phenotype coefficients",
+      "title": "Atlas of adjusted exposure–phenotype coefficients",
       "legend": [],
       "file": "figures/Figure_3.pdf",
       "preview": "figures/Figure_3.png",
       "source_file": "Figure 3.pdf",
-      "sha256": "8bfee4a71e8d9c6c67a974bc2f39dafcb34126a073ba3b6ca95eb27e2b837fb7",
-      "preview_sha256": "e65ae00d3a38a8686a84ba8cec3155d960acb8c2bc101f5d1b39b496351d0802"
+      "sha256": "b857af6fa0872f79a9783bd7d8fa8bf91b1b67737e4a65c0eaf5a180a237a129",
+      "preview_sha256": "8be0abc3c661d3c8fb6e8df442e9d93d8325ed621206c7acf9a52a6f7b2c120e"
     },
     {
       "id": "figure-4",
       "group": "Main figures",
       "kind": "figure",
       "label": "Figure 4",
-      "title": "Archive · Variance in phenotypes explained by single exposures",
-      "legend": [],
+      "title": "Variance explained by single and multiple exposures",
+      "legend": [
+        "Incremental R² measures the gain in explained variance over the covariate-only model."
+      ],
       "file": "figures/Figure_4.pdf",
       "preview": "figures/Figure_4.png",
       "source_file": "Figure 4.pdf",
-      "sha256": "3c0985166b93f0145c30a2cb62241e457f01987bb94051d90174e983a453888d",
-      "preview_sha256": "ed8ddab2b57bbc7b2728b36dbf48b15bec71c0f0ffac1522e7448cfc9037a0dd"
+      "sha256": "ef704f1c6793901c4fb00103d6b49e34b79d9d93d215ab7ef4b718438c14e528",
+      "preview_sha256": "4474adaa64f36b7c96f8dbb7e43a70efc5246a3602fc8fd754ae9c5b48bf400d"
     },
     {
       "id": "figure-5",
       "group": "Main figures",
       "kind": "figure",
       "label": "Figure 5",
-      "title": "Archive · Exposure correlation networks",
-      "legend": [],
+      "title": "Correlation networks of exposures associated with BMI or HbA1c",
+      "legend": [
+        "For each phenotype, the ten Bonferroni-significant exposures with the highest incremental R² were selected. Ribbons show partial correlations between exposures."
+      ],
       "file": "figures/Figure_5.pdf",
       "preview": "figures/Figure_5.png",
       "source_file": "Figure 5.pdf",
-      "sha256": "718660e8c6828396626424a69a78f3ccb4dda72f332e8cf3243d439ee786ae7b",
-      "preview_sha256": "42bea30987bc381819f53999926cb3c8681d737e9f9ee7fb14f61e8869aa1df1"
+      "sha256": "7edcfc165f8375c4446665d482cdd2f4bc5b352bbef314a16e6fc1fecf620fea",
+      "preview_sha256": "76041e1753b1be9258acfb512c831d0eb596f84d0fa51f07e1a7686edc2b5dcb"
     },
     {
       "id": "extended-1",
       "group": "Extended Data figures",
       "kind": "figure",
       "label": "Extended Data Figure 1",
-      "title": "Archive · Atlas construction workflow",
-      "legend": [],
+      "title": "Atlas construction and statistical analysis",
+      "legend": [
+        "The vibration-of-effects panel retains the earlier estimates."
+      ],
       "file": "figures/Figure_Extended_1.pdf",
       "preview": "figures/Figure_Extended_1.png",
       "source_file": "Figure Extended 1.pdf",
-      "sha256": "d0a095d1bf3c05747c055dfb853a006a4dbb01a5375076fb38cfb02a35b7fe77",
-      "preview_sha256": "e26354d615ecc46660deaec8dc6fa64cc36dadb286e56577e7723390db5f5ebd"
+      "sha256": "bf4a2a0b8028fa6c3bb9805af9663aa3f17751bf9c2704ae61fd9113ca3e5b9c",
+      "preview_sha256": "208b773170ee09ea4ca8d7fbb695e6c3495260222e7d6231d0b3f6f9224cde3a"
     },
     {
       "id": "extended-2",
       "group": "Extended Data figures",
       "kind": "figure",
       "label": "Extended Data Figure 2",
-      "title": "Archive · Correlations between exposure and phenotype association profiles",
+      "title": "Correlations between exposure and phenotype association profiles",
       "legend": [],
       "file": "figures/Figure_Extended_2.pdf",
       "preview": "figures/Figure_Extended_2.png",
       "source_file": "Figure Extended 2.pdf",
-      "sha256": "0af437fe0e82b1ed25db152b477fb9935b579d87e948bec723a91c3828028ee9",
-      "preview_sha256": "98aa25654f9717c6b9f93d0432d8b8e028b0b063ba54ae756dd9468ad20b520b"
+      "sha256": "cdebebad647028dc8920caa487cbd8c425f9d72da1c346d10b259124526e5c08",
+      "preview_sha256": "da39161cc95af543c8b704e2d398cbd1b6daa69e798d64702432db169f447e00"
     },
     {
       "id": "extended-3",
       "group": "Extended Data figures",
       "kind": "figure",
       "label": "Extended Data Figure 3",
-      "title": "Archive · Annual recurrence of associations",
-      "legend": [],
+      "title": "Annual recurrence of exposure–phenotype associations",
+      "legend": [
+        "Recurrence counts survey years with nominal P < 0.05 among years with an estimable coefficient."
+      ],
       "file": "figures/Figure_Extended_3.pdf",
       "preview": "figures/Figure_Extended_3.png",
       "source_file": "Figure Extended 3.pdf",
-      "sha256": "00ee2257f2cb0f49ec8ba43cfd4620531df3c02c6b0634e5ca59e3e48572e542",
-      "preview_sha256": "9fd07a8dbc791f8fbd050d929be0df957fc8fff626cecb955c334b77581f97f2"
+      "sha256": "c5e85abafee3560d60f28ce5553e8c78ebfe96fec588b1dc80c3bb6d5900403e",
+      "preview_sha256": "93299455305973648edcf22dbe737034d27032da19f1385da12c3e8e44abc215"
     },
     {
       "id": "extended-4",
       "group": "Extended Data figures",
       "kind": "figure",
       "label": "Extended Data Figure 4",
-      "title": "Archive · Age-dependent associations",
-      "legend": [],
+      "title": "Age-dependent associations",
+      "legend": [
+        "Exposure effects at ages 40 and 70 are compared using exposure-by-age interaction models."
+      ],
       "file": "figures/Figure_Extended_4.pdf",
       "preview": "figures/Figure_Extended_4.png",
       "source_file": "Figure Extended 4.pdf",
-      "sha256": "7ba423014e572affea35717542b470ca1d428d27ef0b53c498bd0cb0b065b287",
-      "preview_sha256": "62b7ab4f64a87c7012463ab94e1431cfe5cb4419cf2f9efe5176d7bffb42e8b5"
+      "sha256": "2610f4df844fe5a307d50f111625d906e9efe0cec314fd2c92756fd751f55060",
+      "preview_sha256": "714f06eeeb16e8fe6c1b6075e922fd32951db3f0a28e6b4fd7f36aaf6aa27479"
     },
     {
       "id": "extended-5",
@@ -135,104 +149,121 @@
       "group": "Extended Data figures",
       "kind": "figure",
       "label": "Extended Data Figure 6",
-      "title": "Archive · Sensitivity of coefficients to covariate adjustment",
+      "title": "Sensitivity of association estimates to covariate adjustment",
       "legend": [],
       "file": "figures/Figure_Extended_6.pdf",
       "preview": "figures/Figure_Extended_6.png",
       "source_file": "Figure Extended 6.pdf",
-      "sha256": "ad681d5a5c8cd0c39d2ab376790c3ffb77451ec358ea23006de0cda537e86c37",
-      "preview_sha256": "9ecb5a414f13c7d1fac8e3e4a46b5361ff89d5c650dcb1db29196d42330c48ff"
+      "sha256": "726423feb75eaefea5caab64a2a9aef124a54d5967bac8efac2518214c9971a6",
+      "preview_sha256": "c90c329023a7f67288d22b21cec5e9b889432c27fd2506f7962e2cd561c9eb81"
     },
     {
       "id": "extended-7",
       "group": "Extended Data figures",
       "kind": "figure",
       "label": "Extended Data Figure 7",
-      "title": "Archive · Exposome and polygenic-score increments in explained variance",
-      "legend": [],
+      "title": "Incremental variance explained by exposures and polygenic scores",
+      "legend": [
+        "The comparison uses exposure models in KNHANES and polygenic scores in UK Biobank."
+      ],
       "file": "figures/Figure_Extended_7.pdf",
       "preview": "figures/Figure_Extended_7.png",
       "source_file": "Figure Extended 7.pdf",
-      "sha256": "2eccfabe5253c30f15546f8348a9975512ea067b4c548614fc77aafd1a7a6875",
-      "preview_sha256": "ee8964bc7989ee356dfddaa084514c412d9710596cecfd444863a0f9d5923ae5"
+      "sha256": "addf1d6c4f9094bd6d67804a2fe06380ee13d886f1482c9971b10ba509de5768",
+      "preview_sha256": "dc7698a4cd9684f01713982074280490adc056d352c5b8c561da04a8c6d32d46"
     },
     {
       "id": "extended-8",
       "group": "Extended Data figures",
       "kind": "figure",
       "label": "Extended Data Figure 8",
-      "title": "Archive · Association concordance across dietary and biomarker measurements",
+      "title": "Agreement between dietary and biomarker associations",
       "legend": [],
       "file": "figures/Figure_Extended_8.pdf",
       "preview": "figures/Figure_Extended_8.png",
       "source_file": "Figure Extended 8.pdf",
-      "sha256": "0f2f8d877adc66cf675719d2c9add50a58f85d258af4143f1458116f783c8e02",
-      "preview_sha256": "8e715152599044347820a0eba0c2eed55f1bf0d8ff0361b79d3b578db324e2a9"
+      "sha256": "c09daf481045e9defd0edcbf6f004732f9f84dcf3a6901bec4cf308242922c06",
+      "preview_sha256": "68d92bb2969d32979dff3150bcdef5f509234d42e75e9bd354773022b2b115ea"
+    },
+    {
+      "id": "extended-9",
+      "group": "Extended Data figures",
+      "kind": "figure",
+      "label": "Extended Data Figure 9",
+      "title": "Correlations between exposures associated with FEV₁",
+      "legend": [
+        "The 20 exposures were selected by incremental R² among Bonferroni-significant associations with FEV₁. Ribbons show Bonferroni-significant partial correlations with |r| > 0.25 between exposures."
+      ],
+      "file": "figures/Figure_Extended_9.pdf",
+      "preview": "figures/Figure_Extended_9.png",
+      "source_file": "Figure Extended 9.pdf",
+      "sha256": "0fb9aa627f317f3a67831dc1bcf40c8940543a28f4cc4b87730056356ba29637",
+      "preview_sha256": "f39231630f685cb54ca4addaa57380187dd547734ff3bef3aae93b5f2be5312c"
     },
     {
       "id": "supplementary-1",
       "group": "Supplementary figures",
       "kind": "figure",
       "label": "Supplementary Figure 1",
-      "title": "Archive · Demographic composition of annual samples",
+      "title": "Demographic composition of annual survey samples",
       "legend": [],
       "file": "figures/Figure_Supplementary_1.pdf",
       "preview": "figures/Figure_Supplementary_1.png",
       "source_file": "Figure Supplementary 1.pdf",
-      "sha256": "fbc2cbd90e51e14a8b515e748576a0ca197579f1eb7376675daea831ccaf2656",
-      "preview_sha256": "8ca8df7f5dee05e1d798f65d154efa81d6541fdce0437434331707e5288fd0da"
+      "sha256": "3eb26606acf52b96ad24f2e0cc27303c5001b462b11e07caca8421f876c61fc4",
+      "preview_sha256": "a03e847f5b86a1626b81171508e6d40d8d61a0b3cfc2d50ef50e18eb3e84aa5d"
     },
     {
       "id": "supplementary-2",
       "group": "Supplementary figures",
       "kind": "figure",
       "label": "Supplementary Figure 2",
-      "title": "Archive · Distributions of association P values",
+      "title": "Distributions of association P values by exposure and phenotype category",
       "legend": [],
       "file": "figures/Figure_Supplementary_2.pdf",
       "preview": "figures/Figure_Supplementary_2.png",
       "source_file": "Figure Supplementary 2.pdf",
-      "sha256": "bb846948e905a69bcaae20d79ee074698b42c29ed372c5ace2336db76be24c78",
-      "preview_sha256": "894ed001871b37b250544bde3f5b6c46b226f44cc13a905b6b2203fe5570ad7b"
+      "sha256": "6f26276b3d8e4ffdae356abe9e1f4309b2b3d3ab99997c5d987421f60e8639ee",
+      "preview_sha256": "622e4e3cfe3e19bff43a01eb1f52a62b0e5e4a6367c6e0e6e1da911c1bbefa96"
     },
     {
       "id": "supplementary-3",
       "group": "Supplementary figures",
       "kind": "figure",
       "label": "Supplementary Figure 3",
-      "title": "Archive · Exposure associations and shared profiles for glycated haemoglobin",
+      "title": "Exposure associations and shared profiles for glycated haemoglobin",
       "legend": [],
       "file": "figures/Figure_Supplementary_3.pdf",
       "preview": "figures/Figure_Supplementary_3.png",
       "source_file": "Figure Supplementary 3.pdf",
-      "sha256": "d834cb8a737bef4201b460724f78d227da1e72b3ad651c3b3883218487f40cf4",
-      "preview_sha256": "37a454d395e8cf9564ab23b6edfd5c745389dd0e6b80e44e006bf883032c7fc3"
+      "sha256": "f2a45b70c9256599e750b6dc15e150ee9e203d8a1e879634c7a80ffe79ac2894",
+      "preview_sha256": "3430fac9893c8509a2cf9f750ab6ad110f4503cb06e361b03935a59ba6a6671f"
     },
     {
       "id": "supplementary-4",
       "group": "Supplementary figures",
       "kind": "figure",
       "label": "Supplementary Figure 4",
-      "title": "Archive · Association statistics by exposure category",
+      "title": "Between-year heterogeneity by exposure category",
       "legend": [],
       "file": "figures/Figure_Supplementary_4.pdf",
       "preview": "figures/Figure_Supplementary_4.png",
       "source_file": "Figure Supplementary 4.pdf",
-      "sha256": "0dd31799524034578d04b71af4eca9142b502147922f58eaa7843d53858b71e3",
-      "preview_sha256": "c9a0a16f3e8d7aaccccf27735a970f3a378147eeb0b8a3bbc31806c21c903018"
+      "sha256": "48dcacf706653f461d151079303a8498cb6475200eba64711d597f7638a4fa83",
+      "preview_sha256": "704e9ff94068c5bb00a36babc42cf60d7bd15ec5bce087ef7c96e216c2005852"
     },
     {
       "id": "supplementary-5",
       "group": "Supplementary figures",
       "kind": "figure",
       "label": "Supplementary Figure 5",
-      "title": "Archive · Changes in coefficients after full covariate adjustment",
+      "title": "Differences between fully and minimally adjusted coefficients",
       "legend": [],
       "file": "figures/Figure_Supplementary_5.pdf",
       "preview": "figures/Figure_Supplementary_5.png",
       "source_file": "Figure Supplementary 5.pdf",
-      "sha256": "ca9778735a6707fb46166eac0590bf5d14c69a7ffeb953c7a7adb8085eb8ae9d",
-      "preview_sha256": "6aeb2fdaf02969472057c31f3accbafb8be2568af6b2712c6f3a1e65ed8f409c"
+      "sha256": "6c91457273cfd576d6efd0cca41ce9e143eda828d4a571a53ad073135405c2a2",
+      "preview_sha256": "4e49559ed5ec77f7f4df6b6ae6d69de6c788797dfefd2cd95fa3dcc50dafd65a"
     },
     {
       "id": "supplementary-6",
@@ -252,13 +283,15 @@
       "group": "Cross-cohort figures",
       "kind": "figure",
       "label": "Cross-cohort Figure",
-      "title": "Archive · Associations replicated across KNHANES, CHARLS and ELSA",
-      "legend": [],
+      "title": "Replication of exposure–phenotype associations across KNHANES, CHARLS and ELSA",
+      "legend": [
+        "Panel a shows BY-significant pairs in each model. The cross-cohort comparison uses longitudinal models without baseline phenotype adjustment."
+      ],
       "file": "figures/Figure_Cross-cohort.pdf",
       "preview": "figures/Figure_Cross-cohort.png",
       "source_file": "Figure Cross-cohort.pdf",
-      "sha256": "24554873e650b3e26f4a5a87a36d3e72e6324e773fb8817e6f9f91c72f5670f2",
-      "preview_sha256": "547e0265f23516f5d5d8fb39eea20c6f581310cba3dbc6fb6c321e0f193ab1d8"
+      "sha256": "0a0a8c24d21388c00ca0f7b78ceeb98d49b091f533e41a76bde41b0979e9f7a2",
+      "preview_sha256": "4131294de545af9bce2fc958df18c573cbb8b901e836d200d5d74ae4dbf166a3"
     }
   ],
   "tables": [
@@ -270,9 +303,9 @@
       "title": "KNHANES and the reference study",
       "file": "tables/Table 1.xlsx",
       "source_file": "Table 1.xlsx",
-      "sha256": "e595271026b1cd289089bfa5588d8ab5bca1981a3a479a92ca8a6536c92893f6",
+      "sha256": "c4837de7211545809066308d68ded176de21cb11204793c10faadc7e4ade229e",
       "data": "tables/Table 1.json",
-      "data_sha256": "114ad8ceb94721410c2945be0c2986644e54c5133bad3adfeaac5c7a94b7890c",
+      "data_sha256": "5adc4eba1d0f59177618942b1feff0b218ce63a1550cdc9afbe4607daa9771b7",
       "rows": 26,
       "sections": 1,
       "legend": []
@@ -285,10 +318,10 @@
       "title": "Association coefficients in the three atlases",
       "file": "tables/Table S1.xlsx",
       "source_file": "Table S1.xlsx",
-      "sha256": "bccbc73e42aeea1b428272f06cbe18bd3402589624e92565747f8ee8fd65792d",
+      "sha256": "f94d2ef1c570468106199d0f03313ce4c9af2dba1932f004278eff4fa67f4bfd",
       "data": "tables/Table S1.json",
-      "data_sha256": "f15586a2c9d38ecf9b967ae7f555dbbca30fbfedd62ebd03bb560c4b5284bd9e",
-      "rows": 158874,
+      "data_sha256": "985f24a5c95168074b454dad07a9ce09607ec2ec13989d77c960c13ba5a6a856",
+      "rows": 159405,
       "sections": 1,
       "legend": []
     },
@@ -300,7 +333,7 @@
       "title": "Exposure catalogue",
       "file": "tables/Table S2.xlsx",
       "source_file": "Table S2.xlsx",
-      "sha256": "8790d89ee47449ad941abbe149e6481c103d033beb3c148a2b6407b4d3255499",
+      "sha256": "59ed943002de029b760581dbb4e8d91e7fa29f3b9b89fe4b383718482e7b7ca0",
       "data": "tables/Table S2.json",
       "data_sha256": "4adfd9f9c4c848e370b241a369fcdac90200eaa2ed799d61fe2fc5a3549d35c9",
       "rows": 1818,
@@ -315,9 +348,9 @@
       "title": "Phenotype catalogue",
       "file": "tables/Table S3.xlsx",
       "source_file": "Table S3.xlsx",
-      "sha256": "7a853d5e849a52c072c9ad81444b6a728b870714159e68231bf03ddd8bd878bf",
+      "sha256": "261d13fa866c687f0731ceb1e4a7cf568cb4eac326494cd7ac590e35185ae9b1",
       "data": "tables/Table S3.json",
-      "data_sha256": "b44c72efce864f1f23bbd8365cfbed1fc78ea14136a4ce573d834fef78ded206",
+      "data_sha256": "e5933ed4ce4119fecd803b63a0b2a26264655635892a30f1f29574d503ee1657",
       "rows": 356,
       "sections": 1,
       "legend": []
@@ -330,7 +363,7 @@
       "title": "Exposure counts by group",
       "file": "tables/Table S4.xlsx",
       "source_file": "Table S4.xlsx",
-      "sha256": "737086d3f4eeceb417124e587f83f5c872b255f7f97642df221f1eb32729c327",
+      "sha256": "e62687c284115f4298cd60120a45b40b76ee284eb27f7354dab473f02a8a7f79",
       "data": "tables/Table S4.json",
       "data_sha256": "37e32d608bb4bcc295423da1bb33fa562bf14ec6639fade40e0c4cb088012b41",
       "rows": 21,
@@ -345,7 +378,7 @@
       "title": "Phenotype counts by group",
       "file": "tables/Table S5.xlsx",
       "source_file": "Table S5.xlsx",
-      "sha256": "1f716580f49e7c1368f03e38ac3592291140bf44f569061f7b9351ec0fd4a420",
+      "sha256": "3273beb5e00c729265f5d9f3cef9b40a92cc05474d9d787d9819f3a501f5b718",
       "data": "tables/Table S5.json",
       "data_sha256": "9fc0882e461624754de174b8fd7b91859fad552f0a7c7a3639c62d0c963c74a3",
       "rows": 22,
@@ -360,9 +393,9 @@
       "title": "Joint contributions of broad and narrow exposure sets",
       "file": "tables/Table S6.xlsx",
       "source_file": "Table S6.xlsx",
-      "sha256": "062b57510fbbcdbe303a35493c9bfa0a62f335e93ca10fb6e75ef132a7e19e76",
+      "sha256": "f3a60580638791b5c887c21d81f38fe489f055832c9a0bf0733f4442fbec1d1d",
       "data": "tables/Table S6.json",
-      "data_sha256": "b2b54fabb909a1eae927a17d93efc13ba400e0a8ec225074caa5368f906e97fb",
+      "data_sha256": "859b94c783ad8304ec1f2ea16fdc1f68ea2a24e70800870f1790660bb8ada676",
       "rows": 356,
       "sections": 1,
       "legend": []
@@ -375,11 +408,11 @@
       "title": "Repeated 24-hour dietary recalls",
       "file": "tables/Table S7.xlsx",
       "source_file": "Table S7.xlsx",
-      "sha256": "2cb2c2b88ba93980b93e7a02d836b52ed333381fb8ca04dbf28d7f4ac3ce5678",
+      "sha256": "14f3e48c2dd526700f9205554a55d562861147096a86c0ba0d02dec623fd6c76",
       "data": "tables/Table S7.json",
-      "data_sha256": "a87aafd9c664e7aaef7079c9276f2cf6b404145c369c603c7866a4b9e44c6d62",
-      "rows": 8510,
-      "sections": 1,
+      "data_sha256": "1f0065f4b0053bb4130c0df3504e37be2fd68ae0eb2d684c65a715ea59c2649c",
+      "rows": 8504,
+      "sections": 4,
       "legend": []
     },
     {
@@ -390,7 +423,7 @@
       "title": "Total cholesterol models",
       "file": "tables/Table S8.xlsx",
       "source_file": "Table S8.xlsx",
-      "sha256": "838126096b09060da13d04db745493dbee680de1430a2c0aba972ef8f6798682",
+      "sha256": "9ee8d23e144afae748ec0168e8dd01a6c5b54602df855fd157a52b30c760fe63",
       "data": "tables/Table S8.json",
       "data_sha256": "90f5dbe0dd4c454bd0e3fd05296d83de583f45955cd3d2837555893a022a2a5e",
       "rows": 58,
@@ -405,10 +438,10 @@
       "title": "Exposure information complementarity",
       "file": "tables/Table S9.xlsx",
       "source_file": "Table S9.xlsx",
-      "sha256": "c5685418782521e22b5628537930f625020e2aa0c18d2a08107d6b8780f34bdf",
+      "sha256": "9cb28ffe406018519be501b55a637c9db81037e19f2a29fff4a2112ef9f5d0c9",
       "data": "tables/Table S9.json",
-      "data_sha256": "c16a598e6d3fc452ec7f8535aa13dbd58dadb67600e758e1ba34114285043b6b",
-      "rows": 58805,
+      "data_sha256": "b9c3dde11229b26950e058b21a65b439c07679966d972426c79aaa94c6260d2c",
+      "rows": 61327,
       "sections": 3,
       "legend": []
     },
@@ -420,11 +453,11 @@
       "title": "Ageing measures and memory",
       "file": "tables/Table S10.xlsx",
       "source_file": "Table S10.xlsx",
-      "sha256": "a07226254727cee79c18d0225731cc1e3ebb2eebeb3952c94791cce80b7f038e",
+      "sha256": "3cb5a85a2122db6d389f20ac8b94c8f5f45f9cb9394d93d6b1eb28cb87d4bdd3",
       "data": "tables/Table S10.json",
-      "data_sha256": "634307a0f3bdc11b5e355d399c8fe5a0cbd193870f364cf89ca3cd5520a74eca",
-      "rows": 22458,
-      "sections": 3,
+      "data_sha256": "9b20fe7e0ce0d3510899d97e1d0555e4e2b83f62b06dd73a8046446047eb8d06",
+      "rows": 22228,
+      "sections": 31,
       "legend": []
     },
     {
@@ -435,7 +468,7 @@
       "title": "Indoor air exposures",
       "file": "tables/Table S11.xlsx",
       "source_file": "Table S11.xlsx",
-      "sha256": "03c34531ff3d9eb70e24af8322826d3dfffacbe28d22d49b179f14c76f4116e4",
+      "sha256": "91087f992a497c343d87ce0abe342032029791a63ff63cdc5d84c043334de1bd",
       "data": "tables/Table S11.json",
       "data_sha256": "c16314cab7cb85e88f8243f58fa8c34e4dd56012f2235833fc364d413f7e8132",
       "rows": 47,
@@ -450,7 +483,7 @@
       "title": "Indoor air study phenotypes",
       "file": "tables/Table S12.xlsx",
       "source_file": "Table S12.xlsx",
-      "sha256": "7f17cd6ab9f758ee358f3cc08d165b365ef88f260c50e1987236c0d6a0675070",
+      "sha256": "ddfec3ebb41069c8b4b5f7c46a2db760c0580196e989a7b09ca55a10a7319726",
       "data": "tables/Table S12.json",
       "data_sha256": "8f0c96010a4b361ef6ab764e7c40b5400f43277e2a6dd5a02c245ae2980e2e8b",
       "rows": 34,
@@ -462,7 +495,7 @@
       "group": "Supplementary tables",
       "kind": "table",
       "label": "Supplementary Table 13",
-      "title": "Vibration of effects",
+      "title": "Archive · Vibration of effects",
       "file": "tables/Table S13.xlsx",
       "source_file": "Table S13.xlsx",
       "sha256": "f5789077f63cb3e054e4361799e7a31ef9fe4011c69e2117b815e999c3d0def0",
@@ -475,6 +508,6 @@
   ],
   "workbook": {
     "file": "tables/Supplementary_Tables_KNHANES.xlsx",
-    "sha256": "fc77d5bda91ae0a8ae52b1518d9f2c4731adc7e2acab8b864b87527629369ce8"
+    "sha256": "c14ef6715661b66315efe8aad41f47f14dd7fe59afe8d87f338e5d903fb4919f"
   }
 }

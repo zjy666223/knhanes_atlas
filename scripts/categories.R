@@ -58,7 +58,7 @@ category_en <- c(
   '社会'='Social', '生活方式'='Lifestyle', '物理化学环境'='Physical and chemical environment', '生态系统'='Ecosystem', '生物响应'='Biological response')
 stopifnot(!anyDuplicated(names(category_en)))
 # Exposome domains of Vermeulen et al., Science 2020 (names as in the KNHANES atlas).
-science_en <- c('社会'='Social', '生活方式'='Lifestyle', '生态系统'='Ecosystems', '物理化学环境'='Physical\u2013chemical',
+science_en <- c('社会环境'='Social', '社会'='Social', '生活方式'='Lifestyle', '生态系统'='Ecosystems', '物理化学环境'='Physical\u2013chemical',
   '内部化学环境'='Internal chemical environment', '生物响应'='Biological exposure and response')
 to_science <- function(x) { y <- unname(science_en[x]); stopifnot(!anyNA(y)); y }
 to_en <- function(x) { y <- unname(category_en[x]); stopifnot(!anyNA(y)); y }
@@ -80,3 +80,12 @@ group_en <- c(
   '认知与情绪'='Cognition & mood', '身体功能'='Physical function', '身体功能与日常活动'='Physical function & daily activities')
 to_group <- function(x) { y <- unname(group_en[x]); stopifnot(!anyNA(y)); y }
 group_en <- c(group_en, '其他身体功能'='Other physical function','口腔健康'='Oral health','基本日常活动（ADL）'='Activities of daily living','工具性活动（IADL）'='Instrumental activities of daily living','总体健康'='General health','感官功能'='Sensory function','慢病分项'='Chronic conditions','残疾分项'='Disabilities','活动能力分项'='Mobility','疼痛部位与程度'='Pain location and severity','跌倒与骨折'='Falls and fractures','其他疾病史'='Other medical history','跌倒与损伤'='Falls and injuries','疼痛'='Pain','自评健康'='Self-rated health')
+
+# Additional S2/S3 group names.
+group_en <- c(group_en, '住房与居住环境'='Housing', '膳食摄入'='Diet', '身体活动与久坐'='Activity & sitting',
+  '睡眠'='Sleep', '预防保健'='Preventive care', '其他行为'='Other behaviors', '社会经济状况'='Socioeconomic status',
+  '工作与就业'='Work & employment', '社会关系与心理社会压力'='Social relationships & psychosocial stress',
+  '膳食补充剂'='Supplements', '肾功能生化指标'='Kidney chemistry', '血脂'='Lipids', '葡萄糖与胰岛素'='Glucose & insulin',
+  '体格与肌力'='Body size & strength', '血压与脉搏'='Blood pressure & pulse', '肺功能'='Lung function',
+  '血糖指标'='Glycemic indices', '肾功能与尿液'='Kidney & urine', '心理健康'='Mental health',
+  '认知功能'='Cognition', '激素'='Hormones', '维生素D状态'='Vitamin D status', '铁状态'='Iron status')
